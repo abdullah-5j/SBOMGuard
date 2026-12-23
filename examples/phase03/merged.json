@@ -1,0 +1,53 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "components": [
+    {
+      "type": "library",
+      "name": "runtime",
+      "version": "1",
+      "purl": "pkg:generic/runtime@1",
+      "bom-ref": "runtime-a",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "runtime",
+      "version": "1",
+      "purl": "pkg:generic/runtime@1",
+      "bom-ref": "runtime-b",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "helper",
+      "version": "1",
+      "bom-ref": "helper"
+    }
+  ],
+  "services": [
+    {
+      "name": "api",
+      "version": "1",
+      "bom-ref": "api"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "api",
+      "dependsOn": [
+        "runtime-a"
+      ]
+    }
+  ]
+}

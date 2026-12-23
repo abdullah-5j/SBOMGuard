@@ -1,0 +1,147 @@
+{
+  "candidate_sha256": "3cd67715664935b9613249c4ff5f7cff99812926f530945a8f894104aaf85221",
+  "paired_matches": [
+    {
+      "input": "npm-integrity",
+      "case": "clean",
+      "pointer": "/metadata/component"
+    },
+    {
+      "input": "npm-integrity",
+      "case": "lost",
+      "pointer": "/metadata/component"
+    },
+    {
+      "input": "npm-integrity",
+      "case": "redirect",
+      "pointer": "/metadata/component"
+    },
+    {
+      "input": "npm-integrity",
+      "case": "dangling",
+      "pointer": "/metadata/component"
+    }
+  ],
+  "challenges": [
+    {
+      "case": "rewritten root ID",
+      "expected": "/metadata/component",
+      "selected": "/metadata/component",
+      "status": "contextual"
+    },
+    {
+      "case": "root moved to top level",
+      "expected": null,
+      "selected": null,
+      "status": "ambiguous"
+    },
+    {
+      "case": "unanchored equal IDs",
+      "expected": null,
+      "selected": null,
+      "status": "ambiguous"
+    },
+    {
+      "case": "qualifier conflict",
+      "expected": null,
+      "selected": null,
+      "status": "missing"
+    },
+    {
+      "case": "root with competing occurrence",
+      "expected": null,
+      "selected": null,
+      "status": "ambiguous"
+    },
+    {
+      "case": "missing local reference",
+      "expected": null,
+      "selected": null,
+      "status": "ambiguous"
+    },
+    {
+      "case": "name only",
+      "expected": null,
+      "selected": null,
+      "status": "ambiguous"
+    },
+    {
+      "case": "source competition",
+      "expected": null,
+      "selected": null,
+      "status": "ambiguous"
+    },
+    {
+      "case": "duplicate output ID",
+      "expected": null,
+      "selected": null,
+      "status": "blocked"
+    },
+    {
+      "case": "reordered parent",
+      "expected": "/components/1/components/0",
+      "selected": "/components/1/components/0",
+      "status": "contextual"
+    },
+    {
+      "case": "changed parent",
+      "expected": null,
+      "selected": null,
+      "status": "ambiguous"
+    },
+    {
+      "case": "digest enrichment",
+      "expected": "/components/0",
+      "selected": "/components/0",
+      "status": "contextual"
+    },
+    {
+      "case": "digest conflict",
+      "expected": null,
+      "selected": null,
+      "status": "missing"
+    },
+    {
+      "case": "weak overlap only",
+      "expected": null,
+      "selected": null,
+      "status": "ambiguous"
+    },
+    {
+      "case": "misleading incoming edge",
+      "expected": null,
+      "selected": null,
+      "status": "ambiguous"
+    },
+    {
+      "case": "misleading edge reversed order",
+      "expected": null,
+      "selected": null,
+      "status": "ambiguous"
+    },
+    {
+      "case": "misleading outgoing edge",
+      "expected": null,
+      "selected": null,
+      "status": "ambiguous"
+    }
+  ],
+  "assisted_npm_local": {
+    "clean": true,
+    "lost": true,
+    "redirect": true,
+    "dangling": true
+  },
+  "archive_cross_check": {
+    "unchanged_verdicts": 42,
+    "selections": {
+      "trivy_cdxgen12_asm-flat.json": 272,
+      "trivy_cdxgen12_asm-hier.json": 272,
+      "trivy_cdxgen12_asm-assembly.json": 272,
+      "cdxgen12_trivy_asm-flat.json": 272,
+      "cdxgen12_trivy_asm-hier.json": 272,
+      "cdxgen12_trivy_asm-assembly.json": 272
+    },
+    "distinct_signatures": 272
+  }
+}

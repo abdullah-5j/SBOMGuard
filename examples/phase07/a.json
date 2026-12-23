@@ -1,0 +1,40 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "root",
+      "name": "gateway",
+      "purl": "pkg:generic/gateway?arch=x64"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "codec",
+      "name": "codec",
+      "version": "1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "transport",
+      "name": "transport",
+      "purl": "pkg:generic/transport"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "root",
+      "dependsOn": [
+        "codec"
+      ]
+    },
+    {
+      "ref": "codec",
+      "dependsOn": [
+        "transport"
+      ]
+    }
+  ]
+}

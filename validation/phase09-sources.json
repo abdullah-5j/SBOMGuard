@@ -1,0 +1,551 @@
+{
+  "inputs": [
+    {
+      "id": "container-alpine",
+      "ecosystem": "container",
+      "source": "alpine:3.21.3",
+      "hash": "816ed7baec4074fe7597e011d0d739ef8e0d0562ad4c0443f5b24423d8a0dedc",
+      "files": [
+        {
+          "name": "aquasecurity:trivy:ImageID",
+          "value": "sha256:aded1e1a5b3705116fa0a92ba074a5e0b0031647d9c315983ccba2ee5428ec8b"
+        },
+        {
+          "name": "aquasecurity:trivy:RepoDigest",
+          "value": "alpine@sha256:a8560b36e8b8210634f77d9f7f9efd7ffa463e380b75e2e74aff4511df3ef88c"
+        }
+      ],
+      "nodes": 17,
+      "edges": 26,
+      "origin": "image"
+    },
+    {
+      "id": "container-nginx",
+      "ecosystem": "container",
+      "source": "nginx:1.27.5-alpine",
+      "hash": "efb5d0fa2135fd40920f0f048f3bc82736452c45cd8810528b8dd5a2ca1458e8",
+      "files": [
+        {
+          "name": "aquasecurity:trivy:ImageID",
+          "value": "sha256:6769dc3a703c719c1d2756bda113659be28ae16cf0da58dd5fd823d6b9a050ea"
+        },
+        {
+          "name": "aquasecurity:trivy:RepoDigest",
+          "value": "nginx@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10"
+        }
+      ],
+      "nodes": 70,
+      "edges": 170,
+      "origin": "image"
+    },
+    {
+      "id": "container-python",
+      "ecosystem": "container",
+      "source": "python:3.12.10-alpine3.21",
+      "hash": "40f0c624c1fdae8c5900dc98987d7271c7ac033713d02d3ad93c8eb3b5ac8154",
+      "files": [
+        {
+          "name": "aquasecurity:trivy:ImageID",
+          "value": "sha256:81ce3817028c37c988e38333dd7283eab7662ce7dd43b5f019f86038c71f75ba"
+        },
+        {
+          "name": "aquasecurity:trivy:RepoDigest",
+          "value": "python@sha256:9c51ecce261773a684c8345b2d4673700055c513b4d54bc0719337d3e4ee552e"
+        }
+      ],
+      "nodes": 40,
+      "edges": 78,
+      "origin": "image"
+    },
+    {
+      "id": "container-redis",
+      "ecosystem": "container",
+      "source": "redis:7.4.3-alpine",
+      "hash": "4d04be69b877693b6e7a42d171f538952c22b60c46c3f9a964dbedde5b4d2097",
+      "files": [
+        {
+          "name": "aquasecurity:trivy:ImageID",
+          "value": "sha256:9a07b03a187109922388a4ec71fb5db4bc76b301504243ad9d69398e392599d8"
+        },
+        {
+          "name": "aquasecurity:trivy:RepoDigest",
+          "value": "redis@sha256:f773b35a95e170d92dd4214a3ec4859b1b7960bf56896ae687646d695f311187"
+        }
+      ],
+      "nodes": 24,
+      "edges": 36,
+      "origin": "image"
+    },
+    {
+      "id": "go-cli",
+      "ecosystem": "go",
+      "source": "cli/cli@v2.72.0",
+      "hash": "d05bb29714366e26dc9fc492953eac70bdc69c713923a400d8658f449af128d5",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/cli/cli/v2.72.0/go.mod",
+          "sha256": "825b51a7bf3c0d79f96631e05b688bd271b2c03763d2239c5ba5d2b29d047cc4",
+          "file": "go.mod"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/cli/cli/v2.72.0/go.sum",
+          "sha256": "271dbf082bb96c21c1eb51a08438ba2bc2d448946615ed54a36c69c5f3dc3322",
+          "file": "go.sum"
+        }
+      ],
+      "nodes": 183,
+      "edges": 182,
+      "origin": "project"
+    },
+    {
+      "id": "go-fzf",
+      "ecosystem": "go",
+      "source": "junegunn/fzf@v0.62.0",
+      "hash": "aa4aa5b7688475cc66b09da248cc305039eb63b0b4af2531871c2cb910cb580e",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/junegunn/fzf/v0.62.0/go.mod",
+          "sha256": "d28136ddcb65827d87be980ad5387e4aeee3f01edcb3f0c74aa031b895ae4f55",
+          "file": "go.mod"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/junegunn/fzf/v0.62.0/go.sum",
+          "sha256": "5e9681ea6fd6e828e6f01dc4ff66994a9698a8616b9863c2dc2e75a06bf934b0",
+          "file": "go.sum"
+        }
+      ],
+      "nodes": 14,
+      "edges": 13,
+      "origin": "project"
+    },
+    {
+      "id": "go-gomod",
+      "ecosystem": "go",
+      "source": "CycloneDX/cyclonedx-gomod@v1.11.0",
+      "hash": "4d86f93877d54cc6d4b76dbe1778dc0d1076b409b30fb392c76ea25e4ffce145",
+      "files": [
+        {
+          "url": "https://github.com/CycloneDX/cyclonedx-gomod/releases/download/v1.11.0/cyclonedx-gomod_1.11.0_linux_amd64.bom.json",
+          "sha256": "4d86f93877d54cc6d4b76dbe1778dc0d1076b409b30fb392c76ea25e4ffce145"
+        }
+      ],
+      "nodes": 490,
+      "edges": 81,
+      "origin": "published"
+    },
+    {
+      "id": "go-lazydocker",
+      "ecosystem": "go",
+      "source": "jesseduffield/lazydocker@v0.24.1",
+      "hash": "e0f98e07a5f2c511c7bcf0c9f0ce81f8b9cb3e6cd930c3b487d94b3180791674",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/jesseduffield/lazydocker/v0.24.1/go.mod",
+          "sha256": "db22f98039bb26b6db03c66df7c6f913cce0c6b60fc4b456528dceac1fa39546",
+          "file": "go.mod"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jesseduffield/lazydocker/v0.24.1/go.sum",
+          "sha256": "8983e087086f8d43cf233a8eaf68849b58bbe36e3b24eae5dd659f71e04d67e7",
+          "file": "go.sum"
+        }
+      ],
+      "nodes": 71,
+      "edges": 70,
+      "origin": "project"
+    },
+    {
+      "id": "go-task",
+      "ecosystem": "go",
+      "source": "go-task/task@v3.43.3",
+      "hash": "87298ed47c56b2a1f04cdee2318b815101068f710ad9a02b488dad159969bbe2",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/go-task/task/v3.43.3/go.mod",
+          "sha256": "52c7e708b06914785446a1a17ee9d9732f87cd1d37c4c5477f63e4d575ce6b30",
+          "file": "go.mod"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/go-task/task/v3.43.3/go.sum",
+          "sha256": "cfe76ab9d4fa479dcd990cf4f342170267b137a9336716fb325e9f863a66a44b",
+          "file": "go.sum"
+        }
+      ],
+      "nodes": 54,
+      "edges": 53,
+      "origin": "project"
+    },
+    {
+      "id": "go-trivy",
+      "ecosystem": "go",
+      "source": "aquasecurity/trivy@v0.70.0",
+      "hash": "65685f6259a2d5035017430def688bc64affc51f1a2b606cf9945ba8c16c7828",
+      "files": [
+        {
+          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.70.0/bom.json",
+          "sha256": "65685f6259a2d5035017430def688bc64affc51f1a2b606cf9945ba8c16c7828"
+        }
+      ],
+      "nodes": 482,
+      "edges": 5051,
+      "origin": "published"
+    },
+    {
+      "id": "npm-cache",
+      "ecosystem": "npm",
+      "source": "actions/cache@v4.2.3",
+      "hash": "5a93594472a8c993c7dc73867e68289c80e406988f613d86a198e9d56bb82382",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/actions/cache/v4.2.3/package-lock.json",
+          "sha256": "7ecc713be0827d457cea518499827179596d8b8a9d1560e251bda09ae9a04ccd",
+          "file": "package-lock.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/actions/cache/v4.2.3/package.json",
+          "sha256": "967a702770cfdc982b781ca3edae32d85822000b163ec7b88f23654ac59967fe",
+          "file": "package.json"
+        }
+      ],
+      "nodes": 57,
+      "edges": 95,
+      "origin": "project"
+    },
+    {
+      "id": "npm-cdxgen",
+      "ecosystem": "npm",
+      "source": "CycloneDX/cdxgen@v11.10.0",
+      "hash": "27a499468ae6b09f21ceaa4e92cd7b4c185053c484804bfb38efb42fbc1eaa88",
+      "files": [
+        {
+          "url": "https://github.com/CycloneDX/cdxgen/releases/download/v11.10.0/sbom-build.cdx.json",
+          "sha256": "27a499468ae6b09f21ceaa4e92cd7b4c185053c484804bfb38efb42fbc1eaa88"
+        }
+      ],
+      "nodes": 484,
+      "edges": 519,
+      "origin": "published"
+    },
+    {
+      "id": "npm-checkout",
+      "ecosystem": "npm",
+      "source": "actions/checkout@v4.2.2",
+      "hash": "194f20c42fbbf56bb80951fb1f73ae1ce1366f632343449d440b8da7be09d8d8",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/actions/checkout/v4.2.2/package-lock.json",
+          "sha256": "8db9b3d9236032153dbec34a878b7d6697bab2f09ce4428485252b9a3055d028",
+          "file": "package-lock.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/actions/checkout/v4.2.2/package.json",
+          "sha256": "a0b54a34b78a3e903dde426001d1018de085f00a2170653516010d5a868a2bc1",
+          "file": "package.json"
+        }
+      ],
+      "nodes": 32,
+      "edges": 49,
+      "origin": "project"
+    },
+    {
+      "id": "npm-setup-node",
+      "ecosystem": "npm",
+      "source": "actions/setup-node@v4.4.0",
+      "hash": "e16c2ceaf12d3608d71e8a60821fc9e0d8bf12b620a8f8457472cd96b9c6e18d",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/actions/setup-node/v4.4.0/package-lock.json",
+          "sha256": "f9e8d9fa7f456634226ed6797e7f99666f8e830dc0a4331fe2e5dd26a63ae326",
+          "file": "package-lock.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/actions/setup-node/v4.4.0/package.json",
+          "sha256": "923a7a6a88841f2a4d89e4774bf5f0cbdb8a322fdd486f6b712bdbcba67554a1",
+          "file": "package.json"
+        }
+      ],
+      "nodes": 79,
+      "edges": 144,
+      "origin": "project"
+    },
+    {
+      "id": "npm-setup-python",
+      "ecosystem": "npm",
+      "source": "actions/setup-python@v5.6.0",
+      "hash": "3015fb6e160eaaa33769d0cbc80adbd629c58e441793605edc7c45858d1c1424",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/actions/setup-python/v5.6.0/package-lock.json",
+          "sha256": "83b28a0659f4cd0b63f5bc8c2ed7a076343ba8d71852d30f562dcbb027c2720d",
+          "file": "package-lock.json"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/actions/setup-python/v5.6.0/package.json",
+          "sha256": "9cd25231095168c97942be30bbe7d0df05b47f65bb7cd2b0fa55a77531a4b6ba",
+          "file": "package.json"
+        }
+      ],
+      "nodes": 63,
+      "edges": 110,
+      "origin": "project"
+    },
+    {
+      "id": "python-cleo",
+      "ecosystem": "python",
+      "source": "python-poetry/cleo@2.1.0",
+      "hash": "731aaeed59c466ff4277761e4a37164b668d124e69b896011925c7c8827f9d32",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/python-poetry/cleo/2.1.0/poetry.lock",
+          "sha256": "19f83e507445e787801866cf5ac58511e9d93fd5be80964c659d0e761050ac94",
+          "file": "poetry.lock"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/python-poetry/cleo/2.1.0/pyproject.toml",
+          "sha256": "fd6e3e6968502dac4d3d246812c966a5ba33c685e6944b518db6b1c7189a6222",
+          "file": "pyproject.toml"
+        }
+      ],
+      "nodes": 4,
+      "edges": 3,
+      "origin": "project"
+    },
+    {
+      "id": "python-poetry",
+      "ecosystem": "python",
+      "source": "python-poetry/poetry@2.1.3",
+      "hash": "d24309a31f4dd1fc1db6c8f0fca0578112176ffc00a456d43fbf67c4ae19ae3b",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/python-poetry/poetry/2.1.3/poetry.lock",
+          "sha256": "e876544dfb263ccb66789da7704af7704019cf4b656fa6a9f7c450253f9f35f3",
+          "file": "poetry.lock"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/python-poetry/poetry/2.1.3/pyproject.toml",
+          "sha256": "d6429480dd9335f33a5a56f8b71fd6cd27a736f955f6a223b1d3908a47ca8ce1",
+          "file": "pyproject.toml"
+        }
+      ],
+      "nodes": 55,
+      "edges": 75,
+      "origin": "project"
+    },
+    {
+      "id": "python-rich",
+      "ecosystem": "python",
+      "source": "Textualize/rich@v14.0.0",
+      "hash": "686b72c993c545e5e06c6e16c7acfd661305e1f68283d0ec6e146cc64840b271",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/Textualize/rich/v14.0.0/poetry.lock",
+          "sha256": "7758a701f344ff084bd64118ce6ca7f039e1cba14a6972593fc650a3740bc109",
+          "file": "poetry.lock"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Textualize/rich/v14.0.0/pyproject.toml",
+          "sha256": "ac12dbd98f0c472db5f0bc795cb556711173c020bd35486e9cebd08bf4aaf7b4",
+          "file": "pyproject.toml"
+        }
+      ],
+      "nodes": 29,
+      "edges": 33,
+      "origin": "project"
+    },
+    {
+      "id": "python-textual",
+      "ecosystem": "python",
+      "source": "Textualize/textual@v3.2.0",
+      "hash": "6c555bcdd56dee605ea8fc4f86510c285933ccc9dcbc02adef24648f9522a81e",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/Textualize/textual/v3.2.0/poetry.lock",
+          "sha256": "146969c873d43483be379f0d6950e9491817158a13aae2bf1d8df18e24931818",
+          "file": "poetry.lock"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Textualize/textual/v3.2.0/pyproject.toml",
+          "sha256": "2a39e22bad197db29f5bb3b48489d4b0ebcbd45723ef5b82ff669ccd5cf2aa46",
+          "file": "pyproject.toml"
+        }
+      ],
+      "nodes": 27,
+      "edges": 29,
+      "origin": "project"
+    },
+    {
+      "id": "rust-bat",
+      "ecosystem": "rust",
+      "source": "sharkdp/bat@v0.25.0",
+      "hash": "973a6590066154ba4ee8221daf0fa2505d109911af09826275c2493d7350f688",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/sharkdp/bat/v0.25.0/Cargo.lock",
+          "sha256": "a37c0c3c83eb1358c6fb36c54647a8b62746f036e6a7c1396f74d6735535fcab",
+          "file": "Cargo.lock"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sharkdp/bat/v0.25.0/Cargo.toml",
+          "sha256": "3b4ed36320d0455ae444966d1e3c7dd42704a707f316800e17df768cf5a302bb",
+          "file": "Cargo.toml"
+        }
+      ],
+      "nodes": 156,
+      "edges": 266,
+      "origin": "project"
+    },
+    {
+      "id": "rust-fd",
+      "ecosystem": "rust",
+      "source": "sharkdp/fd@v10.2.0",
+      "hash": "6e28d9a80c9f6f23e2d506f018441be89de64bb5d7d29d19a525083abea34c43",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/sharkdp/fd/v10.2.0/Cargo.lock",
+          "sha256": "dbe6158dbf001a489a53617a531d11dbee22daed2529f87790547ee65d1018d4",
+          "file": "Cargo.lock"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sharkdp/fd/v10.2.0/Cargo.toml",
+          "sha256": "de934f7081bbf86223d6cdea7c0b9456ae48f5c6ce4545854293d4ff3d47f66c",
+          "file": "Cargo.toml"
+        }
+      ],
+      "nodes": 106,
+      "edges": 175,
+      "origin": "project"
+    },
+    {
+      "id": "rust-ripgrep",
+      "ecosystem": "rust",
+      "source": "BurntSushi/ripgrep@14.1.1",
+      "hash": "81ec823b3ae2f937e1c5fc8d8a0676cc1a5f7f166ce6452cc364da1c0c111538",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/BurntSushi/ripgrep/14.1.1/Cargo.lock",
+          "sha256": "1a99f2f04d96411238379485e36623a19b0158d9446796e6d85d58746023f441",
+          "file": "Cargo.lock"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/BurntSushi/ripgrep/14.1.1/Cargo.toml",
+          "sha256": "ebdf51de971758dad9515a54da04ecce611fc8a3affc85b89ed439036fe7f994",
+          "file": "Cargo.toml"
+        }
+      ],
+      "nodes": 63,
+      "edges": 133,
+      "origin": "project"
+    },
+    {
+      "id": "rust-rustlings",
+      "ecosystem": "rust",
+      "source": "rust-lang/rustlings@v6.5.0",
+      "hash": "63e8101838da1fed7cab8ab753018fbb65b592835f7ff3dd3394ca2c9952d04a",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/rust-lang/rustlings/v6.5.0/Cargo.lock",
+          "sha256": "552257ced82f89b858af9c200531177a4612d905e28e007263828779dd4a110f",
+          "file": "Cargo.lock"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/rust-lang/rustlings/v6.5.0/Cargo.toml",
+          "sha256": "d5b7f08aeb28d0a793fb607f6258ff3132c6c78ec48d164a7670b4c1140de1fe",
+          "file": "Cargo.toml"
+        }
+      ],
+      "nodes": 97,
+      "edges": 143,
+      "origin": "project"
+    }
+  ],
+  "pairs": [
+    [
+      "npm-checkout",
+      "npm-setup-node"
+    ],
+    [
+      "npm-cache",
+      "npm-setup-python"
+    ],
+    [
+      "python-poetry",
+      "python-cleo"
+    ],
+    [
+      "python-rich",
+      "python-textual"
+    ],
+    [
+      "go-fzf",
+      "go-lazydocker"
+    ],
+    [
+      "go-task",
+      "go-cli"
+    ],
+    [
+      "rust-rustlings",
+      "rust-ripgrep"
+    ],
+    [
+      "rust-fd",
+      "rust-bat"
+    ],
+    [
+      "container-alpine",
+      "container-nginx"
+    ],
+    [
+      "container-redis",
+      "container-python"
+    ],
+    [
+      "npm-checkout",
+      "python-rich"
+    ],
+    [
+      "npm-setup-node",
+      "python-textual"
+    ],
+    [
+      "python-poetry",
+      "go-task"
+    ],
+    [
+      "python-cleo",
+      "go-cli"
+    ],
+    [
+      "go-fzf",
+      "rust-fd"
+    ],
+    [
+      "go-lazydocker",
+      "rust-bat"
+    ],
+    [
+      "rust-rustlings",
+      "container-redis"
+    ],
+    [
+      "rust-ripgrep",
+      "container-python"
+    ],
+    [
+      "container-alpine",
+      "npm-cache"
+    ],
+    [
+      "container-nginx",
+      "npm-setup-python"
+    ],
+    [
+      "go-trivy",
+      "go-gomod"
+    ],
+    [
+      "npm-cdxgen",
+      "npm-setup-node"
+    ]
+  ]
+}

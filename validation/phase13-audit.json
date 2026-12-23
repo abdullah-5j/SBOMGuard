@@ -1,0 +1,7 @@
+{
+  "isolated_enrichment": 151,
+  "rpm_epoch": 4,
+  "unscoped_expect_missing": 102,
+  "go_retained_but_unreachable": 18,
+  "affected_pairs": 18
+}

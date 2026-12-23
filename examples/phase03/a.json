@@ -1,0 +1,28 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "components": [
+    {
+      "type": "library",
+      "name": "runtime",
+      "version": "1",
+      "purl": "pkg:generic/runtime@1",
+      "bom-ref": "local"
+    }
+  ],
+  "services": [
+    {
+      "name": "api",
+      "version": "1",
+      "bom-ref": "api"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "api",
+      "dependsOn": [
+        "local"
+      ]
+    }
+  ]
+}

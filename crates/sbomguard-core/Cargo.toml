@@ -1,0 +1,16 @@
+[package]
+name = "sbomguard-core"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "Parse CycloneDX 1.6 JSON and verify merge relationships"
+
+[dependencies]
+packageurl = "0.7.1"
+serde.workspace = true
+serde_json.workspace = true
+serde_path_to_error = "0.1"
+
+[lints]
+workspace = true

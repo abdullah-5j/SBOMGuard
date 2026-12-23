@@ -1,0 +1,104 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:22fe6ba3-361d-4e54-900c-e556ee444b74",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-21T21:18:49Z",
+    "component": {
+      "type": "application",
+      "bom-ref": "app@1.0.0",
+      "name": "app",
+      "version": "1.0.0"
+    }
+  },
+  "components": [
+    {
+      "type": "application",
+      "bom-ref": "module-a@1.0.0:module-a-root",
+      "name": "module-a",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/module-a@1.0.0",
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "module-a@1.0.0:module-a-bridge",
+          "group": "com.example",
+          "name": "bridge",
+          "version": "1.0.0",
+          "purl": "pkg:maven/com.example/bridge@1.0.0"
+        },
+        {
+          "type": "library",
+          "bom-ref": "module-a@1.0.0:module-a-dep",
+          "group": "com.example",
+          "name": "util-a",
+          "version": "1.0.0",
+          "purl": "pkg:maven/com.example/util-a@1.0.0"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "module-b@1.0.0:module-b-root",
+      "name": "module-b",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/module-b@1.0.0",
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "module-b@1.0.0:module-b-bridge",
+          "group": "com.example",
+          "name": "bridge",
+          "version": "1.0.0",
+          "purl": "pkg:maven/com.example/bridge@1.0.0"
+        },
+        {
+          "type": "library",
+          "bom-ref": "module-b@1.0.0:module-b-dep",
+          "group": "com.example",
+          "name": "util-b",
+          "version": "1.0.0",
+          "purl": "pkg:maven/com.example/util-b@1.0.0"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "module-a@1.0.0:module-a-bridge",
+      "dependsOn": [
+        "module-a@1.0.0:module-a-dep"
+      ]
+    },
+    {
+      "ref": "module-a@1.0.0:module-a-root",
+      "dependsOn": [
+        "module-a@1.0.0:module-a-bridge"
+      ]
+    },
+    {
+      "ref": "module-b@1.0.0:module-b-bridge",
+      "dependsOn": [
+        "module-b@1.0.0:module-b-dep"
+      ]
+    },
+    {
+      "ref": "module-b@1.0.0:module-b-root",
+      "dependsOn": [
+        "module-b@1.0.0:module-b-bridge"
+      ]
+    },
+    {
+      "ref": "app@1.0.0",
+      "dependsOn": [
+        "module-a@1.0.0:module-a-root",
+        "module-b@1.0.0:module-b-root"
+      ]
+    }
+  ],
+  "declarations": {
+    "targets": {}
+  },
+  "definitions": {}
+}

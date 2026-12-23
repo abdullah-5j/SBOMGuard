@@ -1,0 +1,19 @@
+[package]
+name = "sbomguard-cli"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "Inspect and compare CycloneDX 1.6 inventories"
+
+[[bin]]
+name = "sbomguard"
+path = "src/main.rs"
+
+[dependencies]
+sbomguard-core.workspace = true
+serde_json.workspace = true
+serde.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,24 @@
+{
+  "version": "0.1.0-rc.5",
+  "binary": "32b42d131f1df2f5f6d0eaaa0e5977e7fc39c7c699324c8c3524d8c546b6cba8",
+  "labels": "491c13e4a09932bfeb073fc11be5a753162b2dcc33ddfe3db2d5a2561399504b",
+  "files": {
+    "Cargo.lock": "57e284d893d138e404a6fe65bf8bb5affa0091df5d01c15e4b6c2e80d56048cf",
+    "Cargo.toml": "6218f2df084121a128911586710bf03a2c4193110d7d28d143076ce05f83610c",
+    "crates/sbomguard-cli/Cargo.toml": "22807c5eef24346d20203732be3bccd7197a1f501e984ac590e667e54d4465ea",
+    "crates/sbomguard-cli/src/html.rs": "ace64c9c386595bbdcb330802394d9b90d0080decb700a890c646197cc50ef47",
+    "crates/sbomguard-cli/src/main.rs": "81c886c47f60634da067e978d49425013308135908392f2860d3ef30a0d03633",
+    "crates/sbomguard-cli/src/report-head.html": "06880d362285f868b59538281380e68ed81e011720fd867b1b826815fcc91060",
+    "crates/sbomguard-core/Cargo.toml": "b4c94dfeb1389a0a87b8d9a4b2dbb582c1740eea4fd856201b8345a7aa4770ae",
+    "crates/sbomguard-core/src/context.rs": "4f42da6df2b81203357736185bda72b9126a1e6374ad6caf35bc68c9aebcb54c",
+    "crates/sbomguard-core/src/document.rs": "5a9e68f29e04cc376d9325508465f8c1bbbec0f9c9f2b56d44e5b02a91c709ee",
+    "crates/sbomguard-core/src/graph.rs": "8b12aa1574643f992cd59cf72077e60db0391ff7b926c63a6b82aa20e4c848ae",
+    "crates/sbomguard-core/src/identity.rs": "40527bca3bab78f0aec3e95953aac1cb3003891480cbe31c537ab52746934bb2",
+    "crates/sbomguard-core/src/lib.rs": "a8fa234b50c0d7972a54d759ccde526c265fcf2a71eff8e8768626f460691e14",
+    "crates/sbomguard-core/src/provenance.rs": "02c43420a97df4a35ca4954dbd03bd8867d6d3f09e853e401f22862b5d0651d3",
+    "crates/sbomguard-core/src/reconcile.rs": "aa567db931fccd426cc5f8a8591898c5cec86a9610d0283ece73b78ffd42b5a7",
+    "crates/sbomguard-core/src/report.rs": "e48dd4b5878dfb2f2d9554fbcebfb84e56b9fdfd426906c3107a325975149df8",
+    "crates/sbomguard-core/src/scope.rs": "190dbb0b1ac2f71703e3c9e521ee23b1979d2c34b4e1890ced06c6065ca3a834",
+    "crates/sbomguard-core/src/wire.rs": "cabb746cefea2b7284acd93170eead44b28512989e304c9882b83ff19972996f"
+  }
+}

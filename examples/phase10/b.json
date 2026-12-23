@@ -1,0 +1,40 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "worker",
+      "bom-ref": "root"
+    }
+  },
+  "components": [
+    {
+      "type": "application",
+      "name": "packages.lock",
+      "bom-ref": "lock"
+    },
+    {
+      "type": "library",
+      "name": "queue",
+      "bom-ref": "leaf",
+      "version": "1",
+      "purl": "pkg:generic/queue@1"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "root",
+      "dependsOn": [
+        "lock"
+      ]
+    },
+    {
+      "ref": "lock",
+      "dependsOn": [
+        "leaf"
+      ]
+    }
+  ]
+}

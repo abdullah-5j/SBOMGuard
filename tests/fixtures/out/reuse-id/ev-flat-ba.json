@@ -1,0 +1,94 @@
+{
+    "bomFormat": "CycloneDX",
+    "specVersion": "1.6",
+    "version": 2,
+    "metadata": {
+        "component": {
+            "type": "application",
+            "bom-ref": "module-b-root",
+            "name": "module-b",
+            "version": "1.0.0",
+            "purl": "pkg:maven/com.example/module-b@1.0.0"
+        },
+        "timestamp": "2026-12-21T21:19:05+00:00",
+        "tools": {
+            "components": [
+                {
+                    "type": "application",
+                    "name": "cyclonedx-editor-validator",
+                    "publisher": "Festo SE & Co. KG",
+                    "version": "1.2.8"
+                }
+            ]
+        }
+    },
+    "components": [
+        {
+            "type": "library",
+            "bom-ref": "module-b-feature",
+            "name": "feature-b",
+            "version": "1.0.0",
+            "purl": "pkg:maven/com.example/feature-b@1.0.0",
+            "group": "com.example"
+        },
+        {
+            "type": "library",
+            "bom-ref": "dep",
+            "name": "util-b",
+            "version": "1.0.0",
+            "purl": "pkg:maven/com.example/util-b@1.0.0",
+            "group": "com.example"
+        },
+        {
+            "type": "library",
+            "bom-ref": "module-a-feature",
+            "name": "feature-a",
+            "version": "1.0.0",
+            "purl": "pkg:maven/com.example/feature-a@1.0.0",
+            "group": "com.example"
+        },
+        {
+            "type": "library",
+            "bom-ref": "PURL[pkg:maven/com.example/util-a@1.0.0]",
+            "name": "util-a",
+            "version": "1.0.0",
+            "purl": "pkg:maven/com.example/util-a@1.0.0",
+            "group": "com.example"
+        },
+        {
+            "type": "application",
+            "bom-ref": "module-a-root",
+            "name": "module-a",
+            "version": "1.0.0",
+            "purl": "pkg:maven/com.example/module-a@1.0.0"
+        }
+    ],
+    "dependencies": [
+        {
+            "ref": "module-a-feature",
+            "dependsOn": [
+                "PURL[pkg:maven/com.example/util-a@1.0.0]"
+            ]
+        },
+        {
+            "ref": "module-a-root",
+            "dependsOn": [
+                "module-a-feature"
+            ]
+        },
+        {
+            "ref": "module-b-feature",
+            "dependsOn": [
+                "dep"
+            ]
+        },
+        {
+            "ref": "module-b-root",
+            "dependsOn": [
+                "module-b-feature",
+                "module-a-root"
+            ]
+        }
+    ],
+    "serialNumber": "urn:uuid:d348f4d9-dc46-4d86-bb97-5e087266ca3c"
+}

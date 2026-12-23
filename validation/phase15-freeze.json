@@ -1,0 +1,29 @@
+{
+  "version": "0.1.0-rc.7",
+  "binary": "a78415873193bca2886940c01675aacd503bb4f4e64ecf7a03ccc226f383e960",
+  "files": {
+    "Cargo.toml": "a9133f3b88daab59809c73b6410f5922ef39bb4772ae339bb522a72c0d1e2a3c",
+    "Cargo.lock": "3486483e942188c1d11337a21e912745fb73ed3260c4efcfc88bf5ccf83e0901",
+    "crates/sbomguard-cli/Cargo.toml": "22807c5eef24346d20203732be3bccd7197a1f501e984ac590e667e54d4465ea",
+    "crates/sbomguard-core/Cargo.toml": "b4c94dfeb1389a0a87b8d9a4b2dbb582c1740eea4fd856201b8345a7aa4770ae",
+    "crates/sbomguard-cli/src/html.rs": "c6b906119197d0e019454973bc55cf80006d6fb1b88ea3968f27b38e9ff7c673",
+    "crates/sbomguard-cli/src/main.rs": "75f31f0cd165bc3f1e6de18eb9d34109d1220a9ca6b7210ee8103fa49ba6b773",
+    "crates/sbomguard-cli/src/report-head.html": "06880d362285f868b59538281380e68ed81e011720fd867b1b826815fcc91060",
+    "crates/sbomguard-core/src/context.rs": "4f42da6df2b81203357736185bda72b9126a1e6374ad6caf35bc68c9aebcb54c",
+    "crates/sbomguard-core/src/document.rs": "5a9e68f29e04cc376d9325508465f8c1bbbec0f9c9f2b56d44e5b02a91c709ee",
+    "crates/sbomguard-core/src/graph.rs": "8b12aa1574643f992cd59cf72077e60db0391ff7b926c63a6b82aa20e4c848ae",
+    "crates/sbomguard-core/src/identity.rs": "96a48527dce34630b3b84a567f5e69b62994561b31722b77dec1822e37806777",
+    "crates/sbomguard-core/src/lib.rs": "719bbf0e9c9410349b6180692d4070a151340ef9624a4f5f92ddc3bd6f13e01e",
+    "crates/sbomguard-core/src/policy.rs": "c63d70c85a623e83e437e3684142e965b020e9d6008ca710291d45e4dc88c79b",
+    "crates/sbomguard-core/src/provenance.rs": "1e2bc7dafb902b9711ff7a372f117c660c3b3c69d75ec62dac38fad898fcbbc3",
+    "crates/sbomguard-core/src/reconcile.rs": "aa567db931fccd426cc5f8a8591898c5cec86a9610d0283ece73b78ffd42b5a7",
+    "crates/sbomguard-core/src/report.rs": "f6e6ad8f2573c4f19756dd1ed817038a949c1d9535d984460f97b206c41e4a9a",
+    "crates/sbomguard-core/src/scope.rs": "190dbb0b1ac2f71703e3c9e521ee23b1979d2c34b4e1890ced06c6065ca3a834",
+    "crates/sbomguard-core/src/wire.rs": "cabb746cefea2b7284acd93170eead44b28512989e304c9882b83ff19972996f"
+  },
+  "labels": "793171934eeefe919591011a89178a3a0b62740aba8a84d7ee6402b12bfe6472",
+  "archives": {
+    "sbomguard-0.1.0-rc.7-source.zip": "0bc2e28dad71d3e98db43ed80128c579207b669d19b550bc518291719451811e",
+    "sbomguard-0.1.0-rc.7-x86_64-pc-windows-msvc.zip": "6a6784b454ea99bc78ffc1436dcbe048cf175242b92937061411ed8b6ca0200d"
+  }
+}

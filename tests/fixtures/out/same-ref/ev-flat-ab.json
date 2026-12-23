@@ -1,0 +1,86 @@
+{
+    "bomFormat": "CycloneDX",
+    "specVersion": "1.6",
+    "version": 2,
+    "metadata": {
+        "component": {
+            "type": "application",
+            "bom-ref": "module-a-root",
+            "name": "module-a",
+            "version": "1.0.0",
+            "purl": "pkg:maven/com.example/module-a@1.0.0"
+        },
+        "timestamp": "2026-12-21T21:19:07+00:00",
+        "tools": {
+            "components": [
+                {
+                    "type": "application",
+                    "name": "cyclonedx-editor-validator",
+                    "publisher": "Festo SE & Co. KG",
+                    "version": "1.2.8"
+                }
+            ]
+        }
+    },
+    "components": [
+        {
+            "type": "library",
+            "bom-ref": "module-a-feature",
+            "name": "feature-a",
+            "version": "1.0.0",
+            "purl": "pkg:maven/com.example/feature-a@1.0.0",
+            "group": "com.example"
+        },
+        {
+            "type": "library",
+            "bom-ref": "common-ref",
+            "name": "common",
+            "version": "1.0.0",
+            "purl": "pkg:maven/com.example/common@1.0.0",
+            "group": "com.example"
+        },
+        {
+            "type": "library",
+            "bom-ref": "module-b-feature",
+            "name": "feature-b",
+            "version": "1.0.0",
+            "purl": "pkg:maven/com.example/feature-b@1.0.0",
+            "group": "com.example"
+        },
+        {
+            "type": "application",
+            "bom-ref": "module-b-root",
+            "name": "module-b",
+            "version": "1.0.0",
+            "purl": "pkg:maven/com.example/module-b@1.0.0"
+        }
+    ],
+    "dependencies": [
+        {
+            "ref": "module-b-feature",
+            "dependsOn": [
+                "common-ref"
+            ]
+        },
+        {
+            "ref": "module-b-root",
+            "dependsOn": [
+                "module-b-feature"
+            ]
+        },
+        {
+            "ref": "module-a-feature",
+            "dependsOn": [
+                "common-ref"
+            ]
+        },
+        {
+            "ref": "module-a-root",
+            "dependsOn": [
+                "module-a-feature",
+                "module-b-root"
+            ]
+        }
+    ],
+    "serialNumber": "urn:uuid:5ad4d065-2156-4235-87a3-ea937f51e81e"
+}

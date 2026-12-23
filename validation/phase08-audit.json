@@ -1,0 +1,865 @@
+{
+  "checked_ledger": "b0353b26a82f2187a1424a2fdd7dd636d0a648cf63fd291aa4cf919166d32c09",
+  "checks": {
+    "placements_per_clean_round": 5742,
+    "delete": 300,
+    "fallbacks": 20,
+    "redirect": 300,
+    "dangling": 300,
+    "twin": 100,
+    "distinct_outputs": 1000,
+    "distinct_original_edges": 400
+  },
+  "real_pairs": [
+    {
+      "left": "io.telicent.smart-caches.graph:scg-system:0.83.16",
+      "right": "io.telicent.public:fuseki-yaml-config:2.0.0",
+      "common_purls": 99,
+      "merged_sha256": "c666ce7f7db5b09756d996c77b256bf1cd77153bc28664555d3eae7db1fdbf8a",
+      "nodes": 253,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 55
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-pmd-plugin:3.28.0",
+      "right": "org.apache.maven.plugins:maven-plugin-report-plugin:3.15.2",
+      "common_purls": 52,
+      "merged_sha256": "49861037b8798a5e75616f92dcad77f01f38f5d7062128a55493a226343e0ba5",
+      "nodes": 157,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 53
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-javadoc-plugin:3.12.0",
+      "right": "org.apache.maven.plugins:maven-changes-plugin:3.0.0-M3",
+      "common_purls": 49,
+      "merged_sha256": "4421ba1f4ffe927a50ce2158881b4e1bb800b51b93b43d7e21fb1e8140e06411",
+      "nodes": 167,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 69
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-invoker-plugin:3.10.1",
+      "right": "org.apache.maven.plugins:maven-surefire-report-plugin:3.6.0-M1",
+      "common_purls": 46,
+      "merged_sha256": "eee556a32c97dc540dac1a2845ec04c0dad5e3f7f5b264908e65af4c5706d486",
+      "nodes": 140,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 48
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-assembly-plugin:3.8.0",
+      "right": "org.apache.maven.plugins:maven-war-plugin:3.5.1",
+      "common_purls": 45,
+      "merged_sha256": "491b184b4b6fbe1d124512bc2e32593897caf7159e2164112b194da821ba3890",
+      "nodes": 96,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 6
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-source-plugin:3.4.0",
+      "right": "org.apache.maven.plugins:maven-jar-plugin:3.5.0",
+      "common_purls": 43,
+      "merged_sha256": "08daf8e1dba15d5c4fa3099f26430bf90fa5c504370406805ff72016dbf01bfc",
+      "nodes": 91,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 5
+      },
+      "wrong": []
+    },
+    {
+      "left": "io.telicent:rdf-abac-evaluator:1.2.7",
+      "right": "io.telicent.jena:jena-fmod-kafka:2.0.1",
+      "common_purls": 40,
+      "merged_sha256": "6b237495a20a796ce311da3f5a99f51f1d4173311354ddaa6ea1418f8dfbcc0b",
+      "nodes": 162,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 82
+      },
+      "wrong": []
+    },
+    {
+      "left": "au.com.acegi:xml-format-maven-plugin:4.1.0",
+      "right": "com.github.spotbugs:spotbugs-maven-plugin:4.9.3.0",
+      "common_purls": 37,
+      "merged_sha256": "30269922f0dbf1e58cad505e5d716306ffafb1d167289721bb68618c873d72e5",
+      "nodes": 145,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 71
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.reporting:maven-reporting-exec:2.0.1",
+      "right": "org.apache.maven.plugins:maven-site-plugin:3.22.0",
+      "common_purls": 36,
+      "merged_sha256": "9e58de47a91aa567dfb558c9719597a97110c9c3d3adb8c566af463a29389530",
+      "nodes": 147,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 77
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-wrapper-plugin:3.3.4",
+      "right": "org.apache.maven.plugins:maven-rar-plugin:3.1.0",
+      "common_purls": 36,
+      "merged_sha256": "a46f4aefb78a5562bf4eb9c4e8f3e668814b79eb22c0588815af7af106bfedfc",
+      "nodes": 90,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 18
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-resources-plugin:3.5.0",
+      "right": "org.apache.maven.shared:maven-filtering:3.5.0",
+      "common_purls": 35,
+      "merged_sha256": "7683deca7ab1e6aa3461d29497c093ad275617afd4a7f02b1fc4f1dc7d8dcb44",
+      "nodes": 72,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 4
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-doap-plugin:3.0.0-M1",
+      "right": "org.apache.maven.plugins:maven-release-plugin:3.3.1",
+      "common_purls": 35,
+      "merged_sha256": "d7421dd99cbb5dedaeae99e91a15eac79f1d6dbef474a0bacf9b22b4fcc0c0f6",
+      "nodes": 115,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 45
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-jdeprscan-plugin:3.0.0",
+      "right": "org.apache.maven.plugins:maven-jdeps-plugin:3.2.0",
+      "common_purls": 34,
+      "merged_sha256": "ccb5087ec6fb4c4d07309a775ba7fb088abe13634c8724bcb653043ad66c6944",
+      "nodes": 70,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 2
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.membrane-soa:membrane-api-gateway:6.2.0",
+      "right": "org.openapitools.openapidiff:openapi-diff-cli:2.1.2",
+      "common_purls": 33,
+      "merged_sha256": "6a4fcfd89322373eb1cb7a7744a9de579e71405a4351cd11da10296d6878327a",
+      "nodes": 199,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 133
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-artifact-plugin:3.6.1",
+      "right": "org.apache.maven.plugins:maven-ejb-plugin:3.3.0",
+      "common_purls": 33,
+      "merged_sha256": "f2fc30493a92c24db15b890e8d747df84d07f298d2ebee85182a1d3a220b62a9",
+      "nodes": 115,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 49
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-jmod-plugin:3.0.0",
+      "right": "org.apache.maven.plugins:maven-scripting-plugin:3.1.0",
+      "common_purls": 33,
+      "merged_sha256": "6f686968e55e8d88bb6375cbba5d271c5c3fe1fe1904a9f2ee704b7897904645",
+      "nodes": 71,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 5
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-shade-plugin:3.6.2",
+      "right": "org.apache.commons:commons-release-plugin:1.9.2",
+      "common_purls": 32,
+      "merged_sha256": "8ad6df895a06612a32230a8dd0636035b66f4a5bba3141f7dcacd028ec02f684",
+      "nodes": 101,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 37
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-changelog-plugin:3.0.0-M2",
+      "right": "org.apache.maven.plugins:maven-dependency-plugin:3.11.0",
+      "common_purls": 32,
+      "merged_sha256": "9ad568ae6a79366bb28f2609253e3eda5f81e69a3c9278084c2ae74111289d68",
+      "nodes": 145,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 81
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.extensions:maven-enforcer-extension:3.6.3",
+      "right": "org.apache.maven.shared:maven-dependency-analyzer:1.17.1",
+      "common_purls": 32,
+      "merged_sha256": "d92fe84ca26a250d23bad51cd968f5466756444902ad0f80017048a1088ef262",
+      "nodes": 68,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 4
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-acr-plugin:3.2.0",
+      "right": "org.apache.maven.plugins:maven-scm-plugin:2.2.1",
+      "common_purls": 29,
+      "merged_sha256": "78fcdd0a4fe8e67f0ee906f8ea8de1ad992832e48c25183c71961119d5079791",
+      "nodes": 114,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 56
+      },
+      "wrong": []
+    },
+    {
+      "left": "nl.basjes.maven.enforcer.codeowners:codeowners-enforcer-rules:1.11.3",
+      "right": "org.apache.maven.plugins:maven-clean-plugin:3.5.0",
+      "common_purls": 27,
+      "merged_sha256": "1b8e344dd2fb431d2536526e9a6a456145f2018dec91eeff54331ec15e558f9d",
+      "nodes": 99,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 45
+      },
+      "wrong": []
+    },
+    {
+      "left": "de.frachtwerk:essencium-backend:2.10.2",
+      "right": "io.docops:docops-extension-server:2025.00",
+      "common_purls": 26,
+      "merged_sha256": "707c94b31b14763426ce1f6cbfcb3b4a9b0bd3c3372f506295fb2ff06e19411b",
+      "nodes": 315,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 263
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-ear-plugin:3.4.0",
+      "right": "org.apache.maven.plugins:maven-antrun-plugin:3.2.0",
+      "common_purls": 18,
+      "merged_sha256": "c71b34efb10148ca4fc252298563f115f144920924347031f5cb6c99a18beda1",
+      "nodes": 85,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 49
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.spark:spark-mllib_2.13:4.1.2",
+      "right": "ru.vyarus.guicey:guicey-validation:8.0.0-rc.4",
+      "common_purls": 18,
+      "merged_sha256": "66a4fa9f67860adcc80cec6c56dd559a4127abb2ac960e14608b00bf9e4f32c6",
+      "nodes": 350,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 314
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-gpg-plugin:3.2.8",
+      "right": "com.github.camel-tooling:camel-lsp-server:1.31.0",
+      "common_purls": 18,
+      "merged_sha256": "7cbc553152c37bec2d0880b3d580f0b49fb8b861c5948ad75b799760e91fdecf",
+      "nodes": 174,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 138
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.owasp.esapi:esapi:2.7.0.0",
+      "right": "org.owasp.antisamy:antisamy:1.7.8",
+      "common_purls": 17,
+      "merged_sha256": "e05ab24e4b309ae6ed6003ff936e744c92d55716ae040e92634448cb10b08c58",
+      "nodes": 49,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 49
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-jlink-plugin:3.3.0",
+      "right": "org.apache.maven:maven-compat:3.9.16",
+      "common_purls": 17,
+      "merged_sha256": "800eb2c115f69681aa54be631cc1689ecc5a9ef3aa88c8f62a5728d25ad60de3",
+      "nodes": 88,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 54
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.resolver:maven-resolver-tools:2.0.18",
+      "right": "org.apache.cxf:cxf-distribution-javadoc:3.6.11",
+      "common_purls": 10,
+      "merged_sha256": "a551e743808f9e2fe6142f86f71685cdbcefe28599d943f427bd1934b4e5bbbb",
+      "nodes": 414,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 394
+      },
+      "wrong": []
+    },
+    {
+      "left": "io.telicent.jena.graphql:telicent-graph-schema:0.10.4",
+      "right": "io.telicent.smart-caches:projectors-core:0.29.1",
+      "common_purls": 10,
+      "merged_sha256": "7904dd59a3b5adc95014656bc32565844bd4ecff53bbcecf2af81f1cff2fab6a",
+      "nodes": 59,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 39
+      },
+      "wrong": []
+    },
+    {
+      "left": "com.yahoo.athenz:athenz-server-notification-slack:1.12.19",
+      "right": "io.dropwizard:dropwizard-json-logging:3.0.14",
+      "common_purls": 9,
+      "merged_sha256": "5fa3be05663a00b4529e172a75ef21473d3021a4c99393d704f815d4a8426dc4",
+      "nodes": 174,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 156
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.openmeetings:openmeetings-db:9.0.0",
+      "right": "org.apache.syncope.ext.openfga:syncope-ext-openfga-provisioning-java:4.0.6",
+      "common_purls": 9,
+      "merged_sha256": "0a9545b4f4f924f855a07219ae0f9b58133dcc0eb39d6fd264e6ca0c65524e81",
+      "nodes": 249,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 231
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.extensions:maven-build-cache-extension:1.2.3",
+      "right": "io.github.chains-project:maven-lockfile:5.5.2",
+      "common_purls": 8,
+      "merged_sha256": "ce3d97b466e919eab666416b9d03bc33bb2ac8f49c5782ebccb2336527df0601",
+      "nodes": 136,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 120
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-4",
+      "right": "org.apache.maven.shared:maven-archiver:4.0.0-beta-5",
+      "common_purls": 8,
+      "merged_sha256": "bde7f44045077d0ec2af8e4fa29293350fd6b1d62471c532f56610070fd57d64",
+      "nodes": 32,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 16
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.jena:jena-querybuilder:6.1.0",
+      "right": "org.apache.orc:orc-tools:2.3.0",
+      "common_purls": 6,
+      "merged_sha256": "3c7f141a34987238decddca778c296b7a93d6b5b2d9b5800fcb91e2bc8382946",
+      "nodes": 60,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 48
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.jdbi:jdbi3-guava-cache:3.49.3",
+      "right": "org.apache.arrow:flight-sql-jdbc-driver:19.0.0",
+      "common_purls": 6,
+      "merged_sha256": "ee5ea32fa9996152e527978512a18fd8ed1fed6f389711662233b86357d2edae",
+      "nodes": 82,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 70
+      },
+      "wrong": []
+    },
+    {
+      "left": "com.buschmais.jqassistant.plugin:junit:2.7.0",
+      "right": "org.jreleaser:jreleaser-webhooks-java-sdk:1.18.0",
+      "common_purls": 4,
+      "merged_sha256": "83ea1cd9083f54f57bfeee3a80b662fdc9c823c6f2c89a805571ff63d0e1888e",
+      "nodes": 57,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 49
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.sonarsource.scanner.maven:sonar-maven-plugin:5.1.0.4751",
+      "right": "org.apache.maven.doxia:doxia-site-scm-context:2.1.0",
+      "common_purls": 4,
+      "merged_sha256": "e95e449650f2347148ee4e65cb719015f55091e33b49455260e9022368eeca81",
+      "nodes": 128,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 120
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.commons:commons-numbers-combinatorics:1.3",
+      "right": "org.apache.commons:commons-statistics-interval:1.3",
+      "common_purls": 4,
+      "merged_sha256": "6555cd085ffad35e7e8faeb6cc99ca15132746f5715fe8d137bdc80d0822cadb",
+      "nodes": 13,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 7
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.commons:commons-configuration2:2.15.1",
+      "right": "org.apache.parquet:parquet-hadoop-bundle:1.17.1",
+      "common_purls": 4,
+      "merged_sha256": "e129fc7d0e788c30a049d8c63d7f9d34c93b17e7a764adc138add8ec8a636cbf",
+      "nodes": 51,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 43
+      },
+      "wrong": []
+    },
+    {
+      "left": "com.github.hazendaz.maven:whitespace-maven-plugin:1.5.0",
+      "right": "nl.basjes.parse.useragent:yauaa-trino:7.30.0",
+      "common_purls": 3,
+      "merged_sha256": "dc8edaf11b3585efbb3bd19c66a0c18b53f3d06a0e9a77c8fa4353f952fe13e7",
+      "nodes": 39,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 33
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.ant:ant-cyclonedx:0.1",
+      "right": "org.apache.directory.api:api-integ-osgi:2.1.8",
+      "common_purls": 2,
+      "merged_sha256": "5ea2219e529af042f1813acb1ce810ce564d670233fd86954c6b32e970a1b3e4",
+      "nodes": 46,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 42
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.commons:commons-csv:1.14.1",
+      "right": "org.apache.commons:commons-compress:1.28.0",
+      "common_purls": 2,
+      "merged_sha256": "89aee6fd460923659bd95e885b6907aeb385a17bdb01c9a38cf05bc5b7f4c132",
+      "nodes": 13,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 9
+      },
+      "wrong": []
+    },
+    {
+      "left": "edu.hm.hafner:pmd-java:7.15.0-metrics",
+      "right": "org.primefaces.extensions:primefaces-extensions:15.0.4.1",
+      "common_purls": 2,
+      "merged_sha256": "cf8ee883e373787eefe1210535ac92e22b7aedfc7bb55ccdd8caf56d0de724aa",
+      "nodes": 54,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 50
+      },
+      "wrong": []
+    },
+    {
+      "left": "fr.inria.gforge.spoon:spoon-javadoc:11.2.1-beta-8",
+      "right": "com.flowlogix:flowlogix-datamodel:9.0.10",
+      "common_purls": 2,
+      "merged_sha256": "2ee2ffdf5ab0f9adfe209427dbd063b981ab1c4a8bde5c31df1990c9208bc556",
+      "nodes": 58,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 54
+      },
+      "wrong": []
+    },
+    {
+      "left": "com.flowlogix.depchain:shiro-jakarta:56",
+      "right": "com.github.mwiede:jsch:0.2.25",
+      "common_purls": 2,
+      "merged_sha256": "bfaa91ac00dbf73a9d12e4089f7cdffd751dbc60f90655f28030e1d085038907",
+      "nodes": 35,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 31
+      },
+      "wrong": []
+    },
+    {
+      "left": "commons-validator:commons-validator:1.10.1",
+      "right": "com.vesoft:nebula-connector_spark3:5.1.0",
+      "common_purls": 1,
+      "merged_sha256": "2a3f00ac7ac92a10573ad39e49f405e64a1051de67413a6e05847b9c6134f755",
+      "nodes": 187,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 187
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.indexer:search-backend-indexer:7.1.6",
+      "right": "org.apache.mina:mina-transport-serial:2.0.29",
+      "common_purls": 1,
+      "merged_sha256": "5389c2a6f70dd72f93a7f365476e89a879cecd35472042e0394e2f9a237116c2",
+      "nodes": 23,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 23
+      },
+      "wrong": []
+    },
+    {
+      "left": "io.dropwizard.metrics:metrics-jetty12:4.2.33",
+      "right": "org.zapodot:embedded-db-junit:2.2.3",
+      "common_purls": 1,
+      "merged_sha256": "abaa307df0c0d41333f273a58d0ae82f751ab85b9ce3fd5a26e64bb58510a397",
+      "nodes": 16,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 14
+      },
+      "wrong": []
+    },
+    {
+      "left": "org.apache.maven.shared:maven-script-interpreter:1.7",
+      "right": "org.apache.commons:commons-fileupload2-portlet:2.0.0-M5",
+      "common_purls": 1,
+      "merged_sha256": "020693f5b32745d7700b02f8b01c699ce83a1a996a690f8bf4482def09b27e6c",
+      "nodes": 11,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 9
+      },
+      "wrong": []
+    },
+    {
+      "left": "io.smallrye.reactive:vertx-mutiny-generator:3.18.1",
+      "right": "org.apache.commons:commons-pool2:2.13.1",
+      "common_purls": 0,
+      "merged_sha256": "aab102e56d2f008bebbd10c3047c10a6de726f0b949cf5745039fd6658535891",
+      "nodes": 27,
+      "verdict": "Pass",
+      "codes": {},
+      "exact": false,
+      "other_hard": 0,
+      "coverage": "complete",
+      "focus": "exact",
+      "assignments": {
+        "exact": 27
+      },
+      "wrong": []
+    }
+  ]
+}

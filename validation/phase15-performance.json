@@ -1,0 +1,7 @@
+{
+  "workers": 5,
+  "invocations": 5200,
+  "wall_seconds": 284.454,
+  "median_ms": 166.552,
+  "p95_ms": 433.74
+}

@@ -1,0 +1,5223 @@
+{
+  "inputs": [
+    {
+      "id": "go-000-dive",
+      "source": "wagoodman/dive@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/wagoodman/dive/main/go.mod",
+          "sha256": "b1f0414b94f0606d9abfaf7dcd95f067dc7767ce9a9323401bfc673e434289ff"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/wagoodman/dive/main/go.sum",
+          "sha256": "4e67c39eadf77ac1cc02d9315993805c0547470028c507938e6181a5b3097c97"
+        }
+      ],
+      "fingerprints": [
+        "b1f0414b94f0606d9abfaf7dcd95f067dc7767ce9a9323401bfc673e434289ff",
+        "4e67c39eadf77ac1cc02d9315993805c0547470028c507938e6181a5b3097c97"
+      ],
+      "hash": "6af2f3bab71fc6ed6979d352fb7d6fb955ccebf5174c8f26a41efbc28a28bbd9",
+      "nodes": 187,
+      "edges": 188,
+      "reachable": 184,
+      "status": "eligible"
+    },
+    {
+      "id": "go-001-gitleaks",
+      "source": "gitleaks/gitleaks@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/gitleaks/gitleaks/master/go.mod",
+          "sha256": "4a13d81b74eb0092dd5fc0fdad5cae91450b3843b2ac6b576e329daf9d4526af"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/gitleaks/gitleaks/master/go.sum",
+          "sha256": "4bab2153d86f2a4f6b7a1146720f82e374fbd84931fe95798009be31c90d4162"
+        }
+      ],
+      "fingerprints": [
+        "4a13d81b74eb0092dd5fc0fdad5cae91450b3843b2ac6b576e329daf9d4526af",
+        "4bab2153d86f2a4f6b7a1146720f82e374fbd84931fe95798009be31c90d4162"
+      ],
+      "hash": "c95829abf0155293853f5bc714b0768eed9eb807b5d8e04406b72937f719861c",
+      "nodes": 75,
+      "edges": 74,
+      "reachable": 72,
+      "status": "eligible"
+    },
+    {
+      "id": "go-002-asdf",
+      "source": "asdf-vm/asdf@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/asdf-vm/asdf/master/go.mod",
+          "sha256": "0d1f3bac6df377ab65163b69fc467d87126f00ddc7cc6a30132f7a30c0421a05"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/asdf-vm/asdf/master/go.sum",
+          "sha256": "65a4cd2aa785572d34690b35383d376fbb9a5047381f86c3508ad37cd0af875d"
+        }
+      ],
+      "fingerprints": [
+        "0d1f3bac6df377ab65163b69fc467d87126f00ddc7cc6a30132f7a30c0421a05",
+        "65a4cd2aa785572d34690b35383d376fbb9a5047381f86c3508ad37cd0af875d"
+      ],
+      "hash": "fc0cb6d55fd015599a0d8e46f6819d8eb27733e179df20d06b29c6555909df1d",
+      "nodes": 52,
+      "edges": 51,
+      "reachable": 49,
+      "status": "eligible"
+    },
+    {
+      "id": "go-004-superfile",
+      "source": "yorukot/superfile@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/yorukot/superfile/main/go.mod",
+          "sha256": "79589856f52f4d68c2b1bbb48945238685394756c4cce520166a5fb24fd83452"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/yorukot/superfile/main/go.sum",
+          "sha256": "e9d82d69cb4bd861e980e3e091d6fbfe81ff1554acb3d4f0706af8ed7f0d5f59"
+        }
+      ],
+      "fingerprints": [
+        "79589856f52f4d68c2b1bbb48945238685394756c4cce520166a5fb24fd83452",
+        "e9d82d69cb4bd861e980e3e091d6fbfe81ff1554acb3d4f0706af8ed7f0d5f59"
+      ],
+      "hash": "93b122f9c27ba821d1f5fc23b30b7c95bce8fa2fafcbc2b149af0acc2f7e20f2",
+      "nodes": 83,
+      "edges": 82,
+      "reachable": 80,
+      "status": "eligible"
+    },
+    {
+      "id": "go-005-witr",
+      "source": "pranshuparmar/witr@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/pranshuparmar/witr/main/go.mod",
+          "sha256": "14df13e5c9964e27dd83e31b4e1b660637ad5046b2abdf7165b8ebf38afeaf0e"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/pranshuparmar/witr/main/go.sum",
+          "sha256": "943e99604081c751688bbd87bf26f19e0e2b98e5ed1dd77f47b940b3a49e9ba8"
+        }
+      ],
+      "fingerprints": [
+        "14df13e5c9964e27dd83e31b4e1b660637ad5046b2abdf7165b8ebf38afeaf0e",
+        "943e99604081c751688bbd87bf26f19e0e2b98e5ed1dd77f47b940b3a49e9ba8"
+      ],
+      "hash": "68502178b95c25906057c4311ac425220e641aafec354c16dbfef5d7011b9370",
+      "nodes": 31,
+      "edges": 30,
+      "reachable": 28,
+      "status": "eligible"
+    },
+    {
+      "id": "go-006-vhs",
+      "source": "charmbracelet/vhs@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/charmbracelet/vhs/main/go.mod",
+          "sha256": "cd83d13df418fb6ed6de44c9663565353767d433643dc8f4182ab774898e9532"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/charmbracelet/vhs/main/go.sum",
+          "sha256": "ec507077981d67917e8ec5f3d96df7408c6aa825417ed28c3c8ba733502e5a9c"
+        }
+      ],
+      "fingerprints": [
+        "cd83d13df418fb6ed6de44c9663565353767d433643dc8f4182ab774898e9532",
+        "ec507077981d67917e8ec5f3d96df7408c6aa825417ed28c3c8ba733502e5a9c"
+      ],
+      "hash": "3829f6f64be776c7a69c7a349b2a15a1a872a65f2ee1a5e326968908c7b70e87",
+      "nodes": 68,
+      "edges": 67,
+      "reachable": 65,
+      "status": "eligible"
+    },
+    {
+      "id": "go-007-fx",
+      "source": "antonmedv/fx@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/antonmedv/fx/master/go.mod",
+          "sha256": "321dc99529259c3525b12569ff3cc0571ce2d18fdf254f1ea633a3e0dcd03bb6"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/antonmedv/fx/master/go.sum",
+          "sha256": "8328e11fe540a900a72fd4b4a7b334e3e7396e48998f7b56935881a522b1e255"
+        }
+      ],
+      "fingerprints": [
+        "321dc99529259c3525b12569ff3cc0571ce2d18fdf254f1ea633a3e0dcd03bb6",
+        "8328e11fe540a900a72fd4b4a7b334e3e7396e48998f7b56935881a522b1e255"
+      ],
+      "hash": "c2a5213b9da37bc075959c89522be2f0276bf9debc914eb15788d1c8192b4925",
+      "nodes": 39,
+      "edges": 38,
+      "reachable": 36,
+      "status": "eligible"
+    },
+    {
+      "id": "go-008-katana",
+      "source": "projectdiscovery/katana@dev",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/projectdiscovery/katana/dev/go.mod",
+          "sha256": "3f4e1af3a1f3adb5f28cfc4a3cb46bda9aa975da0d2328c107e04b6240661da1"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/projectdiscovery/katana/dev/go.sum",
+          "sha256": "aaa760167fc456a870326e924eb78c5acddebe3ef10adb21994a3efdba45d81d"
+        }
+      ],
+      "fingerprints": [
+        "3f4e1af3a1f3adb5f28cfc4a3cb46bda9aa975da0d2328c107e04b6240661da1",
+        "aaa760167fc456a870326e924eb78c5acddebe3ef10adb21994a3efdba45d81d"
+      ],
+      "hash": "18577f59e0aec1dfb125355fcee0cbdf73069afb66590c130c4c639836788e54",
+      "nodes": 184,
+      "edges": 183,
+      "reachable": 181,
+      "status": "eligible"
+    },
+    {
+      "id": "go-009-yq",
+      "source": "mikefarah/yq@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/mikefarah/yq/master/go.mod",
+          "sha256": "af1f2daa2cd271405bb095ae9518519444e403274add85b03a73c52eeaac6ad8"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/mikefarah/yq/master/go.sum",
+          "sha256": "c44ce1d9528a38f16550f4362fe60327b54f259f5dfb83ce6dcaf548725f7fd6"
+        }
+      ],
+      "fingerprints": [
+        "af1f2daa2cd271405bb095ae9518519444e403274add85b03a73c52eeaac6ad8",
+        "c44ce1d9528a38f16550f4362fe60327b54f259f5dfb83ce6dcaf548725f7fd6"
+      ],
+      "hash": "a5cf6eb83136668f55ef9aab279b66a25c4b24f8ce464b1173dfe0f335cbee31",
+      "nodes": 36,
+      "edges": 35,
+      "reachable": 33,
+      "status": "eligible"
+    },
+    {
+      "id": "go-011-duf",
+      "source": "muesli/duf@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/muesli/duf/master/go.mod",
+          "sha256": "9b90526edb646b567d12e8c5102bbc97e28ec3cb5d2a13303c330955d13a3584"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/muesli/duf/master/go.sum",
+          "sha256": "c693c8d9ed25a78186c6834da1a20db58882931177fb055349cecf4e477dc24d"
+        }
+      ],
+      "fingerprints": [
+        "9b90526edb646b567d12e8c5102bbc97e28ec3cb5d2a13303c330955d13a3584",
+        "c693c8d9ed25a78186c6834da1a20db58882931177fb055349cecf4e477dc24d"
+      ],
+      "hash": "d9d373a8991de94c388a24624eb0401ed0c690de7041f3ac7eb07ecb2394e725",
+      "nodes": 19,
+      "edges": 18,
+      "reachable": 16,
+      "status": "eligible"
+    },
+    {
+      "id": "go-012-hackbrowserdata",
+      "source": "moonD4rk/HackBrowserData@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/moonD4rk/HackBrowserData/main/go.mod",
+          "sha256": "94071b220a1edbeb81bcba5e8f7291a55a94d2aa15c6e152e43337de0a0acf98"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/moonD4rk/HackBrowserData/main/go.sum",
+          "sha256": "d0f00773b3c133d83e9ed83a945117d8ebbebbca0568700620c9282bf327f020"
+        }
+      ],
+      "fingerprints": [
+        "94071b220a1edbeb81bcba5e8f7291a55a94d2aa15c6e152e43337de0a0acf98",
+        "d0f00773b3c133d83e9ed83a945117d8ebbebbca0568700620c9282bf327f020"
+      ],
+      "hash": "0ba0a8ac0697b5322b0acff86620bf1b8e4abddd9eae358c9466a3629c61c97b",
+      "nodes": 35,
+      "edges": 34,
+      "reachable": 32,
+      "status": "eligible"
+    },
+    {
+      "id": "go-013-gron",
+      "source": "tomnomnom/gron@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/tomnomnom/gron/master/go.mod",
+          "sha256": "dd7b9f79044b0451721aa96773a610630bc5a937d0f2a8e6a4ba07c225f4eb45"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/tomnomnom/gron/master/go.sum",
+          "sha256": "dbf06286bcaa1eae1952714a3be9ddae653969928ccf5f0dc097d4f70b563cdf"
+        }
+      ],
+      "fingerprints": [
+        "dd7b9f79044b0451721aa96773a610630bc5a937d0f2a8e6a4ba07c225f4eb45",
+        "dbf06286bcaa1eae1952714a3be9ddae653969928ccf5f0dc097d4f70b563cdf"
+      ],
+      "hash": "00e2669d502be5d6c9225f54407c10a3cdb75e4502fb888039fbc9526e05af83",
+      "nodes": 9,
+      "edges": 8,
+      "reachable": 6,
+      "status": "eligible"
+    },
+    {
+      "id": "go-014-ipatool",
+      "source": "majd/ipatool@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/majd/ipatool/main/go.mod",
+          "sha256": "626100e5d8192572160462c28cabceb8143602c72f5b0fa58e8928fcbd0a3201"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/majd/ipatool/main/go.sum",
+          "sha256": "6deef9bd7143409694eab3d12c0369e527f9e550425797b8308629e719898843"
+        }
+      ],
+      "fingerprints": [
+        "626100e5d8192572160462c28cabceb8143602c72f5b0fa58e8928fcbd0a3201",
+        "6deef9bd7143409694eab3d12c0369e527f9e550425797b8308629e719898843"
+      ],
+      "hash": "d9f7c56096039770322a957011c33c32d9c840352d4430d4c51d4456bfd440a0",
+      "nodes": 94,
+      "edges": 93,
+      "reachable": 91,
+      "status": "eligible"
+    },
+    {
+      "id": "go-015-gh-dash",
+      "source": "dlvhdr/gh-dash@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/dlvhdr/gh-dash/main/go.mod",
+          "sha256": "f418a11c9c7538e3604311777286aa05ec855d27b8dab2334142720180849528"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/dlvhdr/gh-dash/main/go.sum",
+          "sha256": "c795f346657f035a33761d713a7aeb7e0c5084d16a0aab21ecd31c2bcae72255"
+        }
+      ],
+      "fingerprints": [
+        "f418a11c9c7538e3604311777286aa05ec855d27b8dab2334142720180849528",
+        "c795f346657f035a33761d713a7aeb7e0c5084d16a0aab21ecd31c2bcae72255"
+      ],
+      "hash": "c8b7c8853a25e9e418e17c2712bdfaa9c0fb8be44855ad79a21cfe19feb6ff43",
+      "nodes": 105,
+      "edges": 104,
+      "reachable": 102,
+      "status": "eligible"
+    },
+    {
+      "id": "go-016-posting",
+      "source": "darrenburns/posting@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/darrenburns/posting/main/go.mod",
+          "sha256": "9b248061386d57c48a5408059bcef3bd8be98903763fe96d1b22276e79be6553"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/darrenburns/posting/main/go.sum",
+          "sha256": "a1962ac09d211eb8fb18a5a870ad4c82ed82e0debe9f65b9898393daad495ed1"
+        }
+      ],
+      "fingerprints": [
+        "9b248061386d57c48a5408059bcef3bd8be98903763fe96d1b22276e79be6553",
+        "a1962ac09d211eb8fb18a5a870ad4c82ed82e0debe9f65b9898393daad495ed1"
+      ],
+      "hash": "354d64e23695dc1288dda43e9f0b581e3b6d07a7a6681b16f85153d640b34ab5",
+      "nodes": 42,
+      "edges": 41,
+      "reachable": 39,
+      "status": "eligible"
+    },
+    {
+      "id": "go-017-wuzz",
+      "source": "asciimoo/wuzz@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/asciimoo/wuzz/master/go.mod",
+          "sha256": "2eab44eea750ad83f63be6a8fe3fa13af9edf388aa014ac31bdca0a23a744240"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/asciimoo/wuzz/master/go.sum",
+          "sha256": "fe041a02332c0f482b41f4d5a9ff5a253cae8e516ec1fe49a53479d532ae6793"
+        }
+      ],
+      "fingerprints": [
+        "2eab44eea750ad83f63be6a8fe3fa13af9edf388aa014ac31bdca0a23a744240",
+        "fe041a02332c0f482b41f4d5a9ff5a253cae8e516ec1fe49a53479d532ae6793"
+      ],
+      "hash": "7721e12608a16b57c9988726c29245040f5f08062b49d9a173c2e4bfa5b45af3",
+      "nodes": 42,
+      "edges": 41,
+      "reachable": 39,
+      "status": "eligible"
+    },
+    {
+      "id": "go-018-httpx",
+      "source": "projectdiscovery/httpx@dev",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/projectdiscovery/httpx/dev/go.mod",
+          "sha256": "e05ce5d4d75d2ce2b89cf0294e0e5f9e291a1d95fd721f12b006db3210c213ff"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/projectdiscovery/httpx/dev/go.sum",
+          "sha256": "3ba51adb88124ed4761283295a63f008a2bf219a40c11f3dd8236e24e5a99672"
+        }
+      ],
+      "fingerprints": [
+        "e05ce5d4d75d2ce2b89cf0294e0e5f9e291a1d95fd721f12b006db3210c213ff",
+        "3ba51adb88124ed4761283295a63f008a2bf219a40c11f3dd8236e24e5a99672"
+      ],
+      "hash": "1fb8dc47ec43646c1c7104e3eb1d1d330a03b7dbbd1c1fa42a6ea4fdad291b65",
+      "nodes": 170,
+      "edges": 169,
+      "reachable": 167,
+      "status": "eligible"
+    },
+    {
+      "id": "go-019-fq",
+      "source": "wader/fq@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/wader/fq/master/go.mod",
+          "sha256": "6a8f19a9b26d83a44749978d0f04bb3c31c8f93988311df7e764974f02e03ce9"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/wader/fq/master/go.sum",
+          "sha256": "de746b6d2f10eb4b4f2243e0f6bd5ed5508950b2557dc8305d022948f26abd92"
+        }
+      ],
+      "fingerprints": [
+        "6a8f19a9b26d83a44749978d0f04bb3c31c8f93988311df7e764974f02e03ce9",
+        "de746b6d2f10eb4b4f2243e0f6bd5ed5508950b2557dc8305d022948f26abd92"
+      ],
+      "hash": "214d8aba4f1318a930b4a845685176489acaf374339314559c875dbfe6c180ad",
+      "nodes": 19,
+      "edges": 18,
+      "reachable": 16,
+      "status": "eligible"
+    },
+    {
+      "id": "go-020-qrcp",
+      "source": "claudiodangelis/qrcp@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/claudiodangelis/qrcp/main/go.mod",
+          "sha256": "dfb4027a9ada46f246b9b967a8e8ef667efaa6fcdef1b3577c61c00b17fc9b90"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/claudiodangelis/qrcp/main/go.sum",
+          "sha256": "20cb355617a8fb5b4d463827dd6abd33c9579eab8c6fa70e9841db08f5d611e3"
+        }
+      ],
+      "fingerprints": [
+        "dfb4027a9ada46f246b9b967a8e8ef667efaa6fcdef1b3577c61c00b17fc9b90",
+        "20cb355617a8fb5b4d463827dd6abd33c9579eab8c6fa70e9841db08f5d611e3"
+      ],
+      "hash": "c48be1c25c0f35b22d10479dbe65ce5f54cbbc0154a8679e2c3d796985c24b9c",
+      "nodes": 34,
+      "edges": 33,
+      "reachable": 31,
+      "status": "eligible"
+    },
+    {
+      "id": "go-021-terragrunt",
+      "source": "gruntwork-io/terragrunt@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/gruntwork-io/terragrunt/main/go.mod",
+          "sha256": "52ae53b725c779e924198df3dbefb33971920869764307a8b4487eb30e917cd6"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/gruntwork-io/terragrunt/main/go.sum",
+          "sha256": "3f8bcdc699f979145856d1db5ca099c0032bbdb04e06fa07ba9e605c4af1e13b"
+        }
+      ],
+      "fingerprints": [
+        "52ae53b725c779e924198df3dbefb33971920869764307a8b4487eb30e917cd6",
+        "3f8bcdc699f979145856d1db5ca099c0032bbdb04e06fa07ba9e605c4af1e13b"
+      ],
+      "hash": "5d3d0ab133b58828209b0ae4bcae7188a2404d7567644b474d0094a60df96cf0",
+      "nodes": 296,
+      "edges": 307,
+      "reachable": 293,
+      "status": "eligible"
+    },
+    {
+      "id": "go-022-reviewdog",
+      "source": "reviewdog/reviewdog@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/reviewdog/reviewdog/master/go.mod",
+          "sha256": "721039319a9520b5ed4b700724ec83810be0439095d35393537a4b72b267edd0"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/reviewdog/reviewdog/master/go.sum",
+          "sha256": "74470d16aaa646644f2fe7acff459534cc54621959f24d14345439b23a1910ae"
+        }
+      ],
+      "fingerprints": [
+        "721039319a9520b5ed4b700724ec83810be0439095d35393537a4b72b267edd0",
+        "74470d16aaa646644f2fe7acff459534cc54621959f24d14345439b23a1910ae"
+      ],
+      "hash": "c2ca197bf73642663185ebdcd3f03a805cfef9870d8e3493233730cfa293133d",
+      "nodes": 73,
+      "edges": 73,
+      "reachable": 70,
+      "status": "eligible"
+    },
+    {
+      "id": "go-024-claude-squad",
+      "source": "smtg-ai/claude-squad@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/smtg-ai/claude-squad/main/go.mod",
+          "sha256": "dfbd53e67a0192d502bcb7afd7674db18cd7b87915e63faa7c4a457f140f8169"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/smtg-ai/claude-squad/main/go.sum",
+          "sha256": "310976aa393a48c98fb977dce7f583648f2d690373ff20f2dd7b98f9d843b480"
+        }
+      ],
+      "fingerprints": [
+        "dfbd53e67a0192d502bcb7afd7674db18cd7b87915e63faa7c4a457f140f8169",
+        "310976aa393a48c98fb977dce7f583648f2d690373ff20f2dd7b98f9d843b480"
+      ],
+      "hash": "d4cfa09abf147bd65e0d378ac8d5928e5c22e6d84054cec890a5c6bde4034f78",
+      "nodes": 35,
+      "edges": 34,
+      "reachable": 32,
+      "status": "eligible"
+    },
+    {
+      "id": "go-025-aws-vault",
+      "source": "99designs/aws-vault@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/99designs/aws-vault/master/go.mod",
+          "sha256": "32444e0202fdc68da3963cc566937cf73dba94e33972cf0f828599461f493ca1"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/99designs/aws-vault/master/go.sum",
+          "sha256": "c694b81954568d9489a4154ed2546bb1c41f0548797c05606049219bf6af8e2f"
+        }
+      ],
+      "fingerprints": [
+        "32444e0202fdc68da3963cc566937cf73dba94e33972cf0f828599461f493ca1",
+        "c694b81954568d9489a4154ed2546bb1c41f0548797c05606049219bf6af8e2f"
+      ],
+      "hash": "a9a9bb6094e327e40435efbcc8b52883520d44d286852bde912889806241aaf2",
+      "nodes": 33,
+      "edges": 32,
+      "reachable": 30,
+      "status": "eligible"
+    },
+    {
+      "id": "go-026-scc",
+      "source": "boyter/scc@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/boyter/scc/master/go.mod",
+          "sha256": "0fa13bf2b7135839c6b92481b3e04d955d822bc683d6e58dd24470302c2a0e61"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/boyter/scc/master/go.sum",
+          "sha256": "2d5a84e2abb5bbaf6f002132ee6895913e0396c7eb92d49a0ee9a17b28169e14"
+        }
+      ],
+      "fingerprints": [
+        "0fa13bf2b7135839c6b92481b3e04d955d822bc683d6e58dd24470302c2a0e61",
+        "2d5a84e2abb5bbaf6f002132ee6895913e0396c7eb92d49a0ee9a17b28169e14"
+      ],
+      "hash": "bdb276197f5e9d5584526dc9be6cc6ca2299721048d9f7cce93c969b61af5840",
+      "nodes": 47,
+      "edges": 46,
+      "reachable": 44,
+      "status": "eligible"
+    },
+    {
+      "id": "go-027-pdfcpu",
+      "source": "pdfcpu/pdfcpu@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/pdfcpu/pdfcpu/master/go.mod",
+          "sha256": "84cafa715bb4f153155f4f6824b1dbe5bac7f4e3a915af753a7ba51b0c85e1e6"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/pdfcpu/pdfcpu/master/go.sum",
+          "sha256": "7b09d9423f9320b8ce8d38d73d21acbaa5c9ab5abffb14be3bef23b9af0c5fdd"
+        }
+      ],
+      "fingerprints": [
+        "84cafa715bb4f153155f4f6824b1dbe5bac7f4e3a915af753a7ba51b0c85e1e6",
+        "7b09d9423f9320b8ce8d38d73d21acbaa5c9ab5abffb14be3bef23b9af0c5fdd"
+      ],
+      "hash": "daa934525702ac7b2a6c617bddece81fca40976a06b02631e452637f085cc3ad",
+      "nodes": 15,
+      "edges": 14,
+      "reachable": 12,
+      "status": "eligible"
+    },
+    {
+      "id": "go-028-app-store-connect-cli",
+      "source": "rorkai/App-Store-Connect-CLI@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/rorkai/App-Store-Connect-CLI/main/go.mod",
+          "sha256": "6c9c986cbd8bbd73451e4ac1e4990a0ffcb233a9cf970f709fb18e8e10eb7f52"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/rorkai/App-Store-Connect-CLI/main/go.sum",
+          "sha256": "31feb1f49403db700651d45ccf527b3a36464d67d891abb5e1a1ffd5eb49b3f3"
+        }
+      ],
+      "fingerprints": [
+        "6c9c986cbd8bbd73451e4ac1e4990a0ffcb233a9cf970f709fb18e8e10eb7f52",
+        "31feb1f49403db700651d45ccf527b3a36464d67d891abb5e1a1ffd5eb49b3f3"
+      ],
+      "hash": "50fa9cc22048103ed6fce1f03888e0a4b28c11d70964e35eb49516910ddaa1a0",
+      "nodes": 73,
+      "edges": 72,
+      "reachable": 70,
+      "status": "eligible"
+    },
+    {
+      "id": "go-029-dasel",
+      "source": "TomWright/dasel@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/TomWright/dasel/master/go.mod",
+          "sha256": "636cc12040a8376c2943f3eb90ca427497e44e9e2185e70e4e9557702d1c6876"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/TomWright/dasel/master/go.sum",
+          "sha256": "60f8a9b2d2d453105132e831fe97ec4252fec55c63508bb73b8783ea4045cfbb"
+        }
+      ],
+      "fingerprints": [
+        "636cc12040a8376c2943f3eb90ca427497e44e9e2185e70e4e9557702d1c6876",
+        "60f8a9b2d2d453105132e831fe97ec4252fec55c63508bb73b8783ea4045cfbb"
+      ],
+      "hash": "cf2ff3a3ffa118d67b6aed44effbe1bc9956e3b4e93bb9bb6ee938563fda46de",
+      "nodes": 42,
+      "edges": 41,
+      "reachable": 39,
+      "status": "eligible"
+    },
+    {
+      "id": "go-031-go-music-dl",
+      "source": "guohuiyuan/go-music-dl@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/go.mod",
+          "sha256": "6076b6c56f34e5b235b1245f9b05f38f8201763dad054d441e0d1b262d70940e"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/guohuiyuan/go-music-dl/main/go.sum",
+          "sha256": "70503a2e7a576a1cdf95fa352a56dd19982539133a9dd39531a052ba00310e4b"
+        }
+      ],
+      "fingerprints": [
+        "6076b6c56f34e5b235b1245f9b05f38f8201763dad054d441e0d1b262d70940e",
+        "70503a2e7a576a1cdf95fa352a56dd19982539133a9dd39531a052ba00310e4b"
+      ],
+      "hash": "a94470761caa03ed60dd5c75a451de7c1cde663c35d11f6ffce5bdc954e090cb",
+      "nodes": 91,
+      "edges": 90,
+      "reachable": 88,
+      "status": "eligible"
+    },
+    {
+      "id": "go-032-kubectl-ai",
+      "source": "gke-labs/kubectl-ai@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/gke-labs/kubectl-ai/main/go.mod",
+          "sha256": "eecdcfb30af9f7d8e9bcd60fbef0523d8c8222d2a23474c140ddb1175c94c326"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/gke-labs/kubectl-ai/main/go.sum",
+          "sha256": "3cb4797dfc2200e2487fe39101829b223749ffbd0d81c1be16414759fe78fa0a"
+        }
+      ],
+      "fingerprints": [
+        "eecdcfb30af9f7d8e9bcd60fbef0523d8c8222d2a23474c140ddb1175c94c326",
+        "3cb4797dfc2200e2487fe39101829b223749ffbd0d81c1be16414759fe78fa0a"
+      ],
+      "hash": "56c51ea197e90d6f57d2c3bf1a024a399223106cadd477e5949c7e8892d55b3c",
+      "nodes": 145,
+      "edges": 145,
+      "reachable": 142,
+      "status": "eligible"
+    },
+    {
+      "id": "go-033-jid",
+      "source": "simeji/jid@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/simeji/jid/master/go.mod",
+          "sha256": "aeec9ee157d5a958264c7f06195da67c979aaf8e5a23547f1363c91f5484399f"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/simeji/jid/master/go.sum",
+          "sha256": "a402ab1640ad7414e3ac2c4c126660b0a356f43258cdbe693c9a42a17db17566"
+        }
+      ],
+      "fingerprints": [
+        "aeec9ee157d5a958264c7f06195da67c979aaf8e5a23547f1363c91f5484399f",
+        "a402ab1640ad7414e3ac2c4c126660b0a356f43258cdbe693c9a42a17db17566"
+      ],
+      "hash": "60bdc6b7d80369af89ea64d3cc06bfbd100f735c654ae4ac378b35ff425c88c5",
+      "nodes": 23,
+      "edges": 22,
+      "reachable": 20,
+      "status": "eligible"
+    },
+    {
+      "id": "go-034-bombardier",
+      "source": "codesenberg/bombardier@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/codesenberg/bombardier/master/go.mod",
+          "sha256": "852d50695910dd801cc9fcfc8c937d1142098844b3e674205b1f6d4f2aebcd23"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/codesenberg/bombardier/master/go.sum",
+          "sha256": "bc31a5ff2941af48965825ea3243bab57eda592825060304ca66c7cf10a78f71"
+        }
+      ],
+      "fingerprints": [
+        "852d50695910dd801cc9fcfc8c937d1142098844b3e674205b1f6d4f2aebcd23",
+        "bc31a5ff2941af48965825ea3243bab57eda592825060304ca66c7cf10a78f71"
+      ],
+      "hash": "f09f5296a06669851be5d33f5333f288acd9510cf793de14f8ee16f0bccef01a",
+      "nodes": 21,
+      "edges": 20,
+      "reachable": 18,
+      "status": "eligible"
+    },
+    {
+      "id": "go-035-zlib",
+      "source": "heartleo/zlib@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/heartleo/zlib/main/go.mod",
+          "sha256": "0436654e0338afa1b2f2c80486bb8e3a7f5069a3b487c4984d52abfea897ba24"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/heartleo/zlib/main/go.sum",
+          "sha256": "4d628bc71885f258e6ad3dc075af4926f89ae41a936387298b22404deee261a0"
+        }
+      ],
+      "fingerprints": [
+        "0436654e0338afa1b2f2c80486bb8e3a7f5069a3b487c4984d52abfea897ba24",
+        "4d628bc71885f258e6ad3dc075af4926f89ae41a936387298b22404deee261a0"
+      ],
+      "hash": "532c3071f45b8ff51c5268b48460b23fd559ff4f03853eeb26443f1fbb389cff",
+      "nodes": 45,
+      "edges": 44,
+      "reachable": 42,
+      "status": "eligible"
+    },
+    {
+      "id": "go-036-slack-term",
+      "source": "jpbruinsslot/slack-term@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/jpbruinsslot/slack-term/master/go.mod",
+          "sha256": "87915c38d8e2421d8e0bd19101d5c040aa2f596d44e42639f23c3fb1dd482e8c"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/jpbruinsslot/slack-term/master/go.sum",
+          "sha256": "54f81cc7e5366f59f4988fe7d0bf76ea1cc8d4099a8ad165d23283664819e31b"
+        }
+      ],
+      "fingerprints": [
+        "87915c38d8e2421d8e0bd19101d5c040aa2f596d44e42639f23c3fb1dd482e8c",
+        "54f81cc7e5366f59f4988fe7d0bf76ea1cc8d4099a8ad165d23283664819e31b"
+      ],
+      "hash": "2b792628d5556bc54836148da85d52322c6d4e0d99d84e752bc599260cbb391c",
+      "nodes": 27,
+      "edges": 26,
+      "reachable": 24,
+      "status": "eligible"
+    },
+    {
+      "id": "go-037-promptui",
+      "source": "manifoldco/promptui@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/manifoldco/promptui/master/go.mod",
+          "sha256": "ff58e97fff42ff41cf56baa203ab199079be085099e88de996419634d7b644af"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/manifoldco/promptui/master/go.sum",
+          "sha256": "a831fdfaff2eeab28c1255af6c34d84f476e6190f92195478f967146fb5d08e8"
+        }
+      ],
+      "fingerprints": [
+        "ff58e97fff42ff41cf56baa203ab199079be085099e88de996419634d7b644af",
+        "a831fdfaff2eeab28c1255af6c34d84f476e6190f92195478f967146fb5d08e8"
+      ],
+      "hash": "3833d77a3511e98123952b6aaec8dac1bafb6c64adddcc8faf748337443bf69e",
+      "nodes": 7,
+      "edges": 6,
+      "reachable": 4,
+      "status": "eligible"
+    },
+    {
+      "id": "go-038-gdu",
+      "source": "dundee/gdu@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/dundee/gdu/main/go.mod",
+          "sha256": "a20be2df72836bbab4a4190eb4b19ba321b8fdc34ac7c1cfaec90a2f212f6b8e"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/dundee/gdu/main/go.sum",
+          "sha256": "97cc160af2d3aa2b36251722a5872dbd362cd6774847146ad2463f248c14805d"
+        }
+      ],
+      "fingerprints": [
+        "a20be2df72836bbab4a4190eb4b19ba321b8fdc34ac7c1cfaec90a2f212f6b8e",
+        "97cc160af2d3aa2b36251722a5872dbd362cd6774847146ad2463f248c14805d"
+      ],
+      "hash": "271411d364097052238a46e5534b865b59b518c45aa9558be6cca1a30dae1262",
+      "nodes": 53,
+      "edges": 52,
+      "reachable": 50,
+      "status": "eligible"
+    },
+    {
+      "id": "go-040-inngest",
+      "source": "inngest/inngest@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/inngest/inngest/main/go.mod",
+          "sha256": "1d78ac4f57072b55d8b68966ebd59880f6d5f2a32b1b582258fedd98429963b8"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/inngest/inngest/main/go.sum",
+          "sha256": "3f6c469eca21d7457adadf975d1318c74dceb13a56de8ec4dc5b343d0db76b4d"
+        }
+      ],
+      "fingerprints": [
+        "1d78ac4f57072b55d8b68966ebd59880f6d5f2a32b1b582258fedd98429963b8",
+        "3f6c469eca21d7457adadf975d1318c74dceb13a56de8ec4dc5b343d0db76b4d"
+      ],
+      "hash": "ab71ed090a4ca83a24243b7108dc6cf9ad54d061a001db7ed52f7dba90ee1780",
+      "nodes": 345,
+      "edges": 346,
+      "reachable": 342,
+      "status": "eligible"
+    },
+    {
+      "id": "go-041-jira-cli",
+      "source": "ankitpokhrel/jira-cli@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/ankitpokhrel/jira-cli/main/go.mod",
+          "sha256": "70fe0ada3dbd891fd02318f37d91fcf6813445dcbad82eb0760328b7b508a20a"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/ankitpokhrel/jira-cli/main/go.sum",
+          "sha256": "3dde1589d8f56498836a9d59ed186a55f8d2d783b8692e6637f56aa3e72b25f4"
+        }
+      ],
+      "fingerprints": [
+        "70fe0ada3dbd891fd02318f37d91fcf6813445dcbad82eb0760328b7b508a20a",
+        "3dde1589d8f56498836a9d59ed186a55f8d2d783b8692e6637f56aa3e72b25f4"
+      ],
+      "hash": "0561d39b4cc4efb6f12e48edd965b714db2b68937c983f90055e57a6a95c6f8c",
+      "nodes": 84,
+      "edges": 83,
+      "reachable": 81,
+      "status": "eligible"
+    },
+    {
+      "id": "go-042-bit",
+      "source": "chriswalz/bit@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/chriswalz/bit/master/go.mod",
+          "sha256": "0b03854c9d25146bf7d8f2e73cbbf6212fb408f3d8c36fe505de33acc032287b"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/chriswalz/bit/master/go.sum",
+          "sha256": "c09d8c7dbcda70c78c63b65bf454d4b27deea20ce0bc358998a740a6ee6758eb"
+        }
+      ],
+      "fingerprints": [
+        "0b03854c9d25146bf7d8f2e73cbbf6212fb408f3d8c36fe505de33acc032287b",
+        "c09d8c7dbcda70c78c63b65bf454d4b27deea20ce0bc358998a740a6ee6758eb"
+      ],
+      "hash": "2c87323ba0766ba217a3862b6cca165b2027d9ba10b260c44ea83097594049df",
+      "nodes": 219,
+      "edges": 218,
+      "reachable": 216,
+      "status": "eligible"
+    },
+    {
+      "id": "go-044-go-prompt",
+      "source": "c-bata/go-prompt@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/c-bata/go-prompt/master/go.mod",
+          "sha256": "97413fa2a2ed68170496f2289a2dca6fb0a192dcd020fc0ca48a5d106e60d55e"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/c-bata/go-prompt/master/go.sum",
+          "sha256": "88ea0a91babaa54b67cc6d5f6f7f47fa4be798fe523324ea568d8926eed2024c"
+        }
+      ],
+      "fingerprints": [
+        "97413fa2a2ed68170496f2289a2dca6fb0a192dcd020fc0ca48a5d106e60d55e",
+        "88ea0a91babaa54b67cc6d5f6f7f47fa4be798fe523324ea568d8926eed2024c"
+      ],
+      "hash": "d335701fa0982633c70cd16166aa7b29b069c9a9be5ea463c43c52d35935d285",
+      "nodes": 10,
+      "edges": 9,
+      "reachable": 7,
+      "status": "eligible"
+    },
+    {
+      "id": "go-045-octosql",
+      "source": "cube2222/octosql@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/cube2222/octosql/main/go.mod",
+          "sha256": "63077a2ceef1402b8970ecf484743cc2de1468f05b7b8082daa9dfbe5b3a4792"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/cube2222/octosql/main/go.sum",
+          "sha256": "d0871504722fceeb48394b412c169e38313ac3e9c6f5a662c97c6d1254e2b229"
+        }
+      ],
+      "fingerprints": [
+        "63077a2ceef1402b8970ecf484743cc2de1468f05b7b8082daa9dfbe5b3a4792",
+        "d0871504722fceeb48394b412c169e38313ac3e9c6f5a662c97c6d1254e2b229"
+      ],
+      "hash": "9e18c68a5da0196dea6bbb9acbeda51fbb09d779abb01423061c877e172c59ac",
+      "nodes": 68,
+      "edges": 67,
+      "reachable": 65,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-000-rtk",
+      "source": "rtk-ai/rtk@develop",
+      "ecosystem": "rust",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/rtk-ai/rtk/develop/Cargo.lock",
+          "sha256": "faa2e58ef93935bd8c49add66a62ac9a93fbd3af99937dbaa0f249915c3ec8b1"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/rtk-ai/rtk/develop/Cargo.toml",
+          "sha256": "74b5f0f3aeddc0a46269051461ec4c43c759fa0d9fe64dd791bd35e9ec407284"
+        }
+      ],
+      "fingerprints": [
+        "faa2e58ef93935bd8c49add66a62ac9a93fbd3af99937dbaa0f249915c3ec8b1",
+        "74b5f0f3aeddc0a46269051461ec4c43c759fa0d9fe64dd791bd35e9ec407284"
+      ],
+      "hash": "4273074183d0f6880f80e7de8ccad8a390dca9dde1aa00020d085ee3dca3d0da",
+      "nodes": 350,
+      "edges": 734,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-002-herdr",
+      "source": "herdrdev/herdr@master",
+      "ecosystem": "rust",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/herdrdev/herdr/master/Cargo.lock",
+          "sha256": "5b875a9169c1ed9fece630dbc8e13e082be9cd7ba548ca4e35dab7e0847c771a"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/herdrdev/herdr/master/Cargo.toml",
+          "sha256": "0df0ace6b28a40a76b8c4c27c6d702ddef38ae28f1d70439ed1ed74d43709130"
+        }
+      ],
+      "fingerprints": [
+        "5b875a9169c1ed9fece630dbc8e13e082be9cd7ba548ca4e35dab7e0847c771a",
+        "0df0ace6b28a40a76b8c4c27c6d702ddef38ae28f1d70439ed1ed74d43709130"
+      ],
+      "hash": "52cb32457097df6c4ce41541634bc00e5ec64db3b8e2f7fa42c8962077607fb9",
+      "nodes": 298,
+      "edges": 705,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-005-cli",
+      "source": "googleworkspace/cli@main",
+      "ecosystem": "rust",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/googleworkspace/cli/main/Cargo.lock",
+          "sha256": "26a63b0316faffc71e3385943a0900793a8fef15cdd8d8ce7edde81802440ffb"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/googleworkspace/cli/main/Cargo.toml",
+          "sha256": "889a26e584cf0d1f6427a068397e6f5bc99807232149f3e2672921cd54b5a837"
+        }
+      ],
+      "fingerprints": [
+        "26a63b0316faffc71e3385943a0900793a8fef15cdd8d8ce7edde81802440ffb",
+        "889a26e584cf0d1f6427a068397e6f5bc99807232149f3e2672921cd54b5a837"
+      ],
+      "hash": "754b7a7c153867cb6cd8e6e436100e7f40d661359148b9dd80325e64da100de8",
+      "nodes": 403,
+      "edges": 1001,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-006-agent-desktop",
+      "source": "vercel-labs/agent-desktop@main",
+      "ecosystem": "rust",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/vercel-labs/agent-desktop/main/Cargo.lock",
+          "sha256": "3db8bb047ec7d09be5e0ffcabc95b33cfcc37c02b39a723b1c5fdb6cb8847738"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/vercel-labs/agent-desktop/main/Cargo.toml",
+          "sha256": "40606c35ab9ddbe490462c137ac34b0aa7d8808b1bee5e6981a9e5a58c13079c"
+        }
+      ],
+      "fingerprints": [
+        "3db8bb047ec7d09be5e0ffcabc95b33cfcc37c02b39a723b1c5fdb6cb8847738",
+        "40606c35ab9ddbe490462c137ac34b0aa7d8808b1bee5e6981a9e5a58c13079c"
+      ],
+      "hash": "9ad05d6a24d572916bace75a29ff19c09d78cc5eef90ada3db87745bc0655ce5",
+      "nodes": 178,
+      "edges": 451,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-009-ratatui",
+      "source": "ratatui/ratatui@main",
+      "ecosystem": "rust",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/ratatui/ratatui/main/Cargo.lock",
+          "sha256": "916a0f300a1e6859fa1d22ba4a765057ac1cc1e7dee8d49f34c46ebaf85e037c"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/ratatui/ratatui/main/Cargo.toml",
+          "sha256": "7210c5948674fc9ef3c4aa03b6d6dac30bd5bb832f34b65b198d8cfa81ef0d4e"
+        }
+      ],
+      "fingerprints": [
+        "916a0f300a1e6859fa1d22ba4a765057ac1cc1e7dee8d49f34c46ebaf85e037c",
+        "7210c5948674fc9ef3c4aa03b6d6dac30bd5bb832f34b65b198d8cfa81ef0d4e"
+      ],
+      "hash": "8ba64269e19afef86ff50d4fdbb514cbf279b85c2a4b2d80a1e5c8818759762f",
+      "nodes": 516,
+      "edges": 1364,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-010-hurl",
+      "source": "Orange-OpenSource/hurl@master",
+      "ecosystem": "rust",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/Orange-OpenSource/hurl/master/Cargo.lock",
+          "sha256": "ded458401dd985625891d16af9504f1924d10b2902450be5ba6fdf36a22f6477"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/Orange-OpenSource/hurl/master/Cargo.toml",
+          "sha256": "1ccb8a643743cec86018ed3972ee6a525c71568442feff6379fb2d1ae67889a5"
+        }
+      ],
+      "fingerprints": [
+        "ded458401dd985625891d16af9504f1924d10b2902450be5ba6fdf36a22f6477",
+        "1ccb8a643743cec86018ed3972ee6a525c71568442feff6379fb2d1ae67889a5"
+      ],
+      "hash": "6b343abf0bf9af847d8bb0ce00b76252096ef3bcfd9509928877fd230effd715",
+      "nodes": 162,
+      "edges": 308,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-011-spotify-tui",
+      "source": "Rigellute/spotify-tui@master",
+      "ecosystem": "rust",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/Rigellute/spotify-tui/master/Cargo.lock",
+          "sha256": "f03650753100c5f8b599faeebaa2bb99898fc729e72feb5c319da7505fd45fa1"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/Rigellute/spotify-tui/master/Cargo.toml",
+          "sha256": "6f0934172ddd2aa7faa713a0a29c1b7a29ccc0f16d8307da54ffbddcc70053f9"
+        }
+      ],
+      "fingerprints": [
+        "f03650753100c5f8b599faeebaa2bb99898fc729e72feb5c319da7505fd45fa1",
+        "6f0934172ddd2aa7faa713a0a29c1b7a29ccc0f16d8307da54ffbddcc70053f9"
+      ],
+      "hash": "b0aa2e4c71445d5af5ad5d2cd987806032320d1204096626968d325f69b5ca2d",
+      "nodes": 256,
+      "edges": 580,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-012-rust-anything",
+      "source": "erkamyaman/rust-anything@main",
+      "ecosystem": "rust",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/erkamyaman/rust-anything/main/Cargo.lock",
+          "sha256": "24e5278f455e8e00fb84f35facb577bd9f6c239a831154282863c85e9c1c3621"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/erkamyaman/rust-anything/main/Cargo.toml",
+          "sha256": "980045590660e1deaf7f55c70bd5697ca2d438a569e73a7faa7f8aa2400dad74"
+        }
+      ],
+      "fingerprints": [
+        "24e5278f455e8e00fb84f35facb577bd9f6c239a831154282863c85e9c1c3621",
+        "980045590660e1deaf7f55c70bd5697ca2d438a569e73a7faa7f8aa2400dad74"
+      ],
+      "hash": "b08849c7f9c463f23ce4a87e3199545c5793106134008ff20d94098b354608e2",
+      "nodes": 168,
+      "edges": 375,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-013-asciinema",
+      "source": "asciinema/asciinema@develop",
+      "ecosystem": "rust",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/asciinema/asciinema/develop/Cargo.lock",
+          "sha256": "101237be5f36cdf696c3854bbffc359ec63c31d1e01881eec6cfd1aac0574549"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/asciinema/asciinema/develop/Cargo.toml",
+          "sha256": "cf8ee005c4067068547fd5e80e326e2d766918daf50dd8e7e26e61db2a6d5eb6"
+        }
+      ],
+      "fingerprints": [
+        "101237be5f36cdf696c3854bbffc359ec63c31d1e01881eec6cfd1aac0574549",
+        "cf8ee005c4067068547fd5e80e326e2d766918daf50dd8e7e26e61db2a6d5eb6"
+      ],
+      "hash": "bcf99745a11684a7dd38157c03fdba7b1cd17489cfcaddbbed5143277200209c",
+      "nodes": 235,
+      "edges": 570,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-014-gping",
+      "source": "orf/gping@main",
+      "ecosystem": "rust",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/orf/gping/main/Cargo.lock",
+          "sha256": "bff3a349b97a53b909cdd1631150cb4c4a6cc76c1d1ffb55759bf3df6b4d23e2"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/orf/gping/main/Cargo.toml",
+          "sha256": "8be726cccea67e5d5bc5ac85a628f8fa09dea04b046736d73a1dfc9527ccdf3c"
+        }
+      ],
+      "fingerprints": [
+        "bff3a349b97a53b909cdd1631150cb4c4a6cc76c1d1ffb55759bf3df6b4d23e2",
+        "8be726cccea67e5d5bc5ac85a628f8fa09dea04b046736d73a1dfc9527ccdf3c"
+      ],
+      "hash": "3179524f99d8e050a0dfe3cec04fcdee83acfa304893a0ab43d5b991306b8449",
+      "nodes": 205,
+      "edges": 439,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-015-genact",
+      "source": "svenstaro/genact@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/svenstaro/genact/master/Cargo.lock",
+          "sha256": "174abb9b5845351fa5ba4bcdaaa7461b0b31eae0284c40484915dc0b65b1e0a7"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/svenstaro/genact/master/Cargo.toml",
+          "sha256": "3fa2c1a6fc4a7129db9100f9cd084d7fe56d4da61df466c39995b45e6c75204f"
+        }
+      ],
+      "fingerprints": [
+        "174abb9b5845351fa5ba4bcdaaa7461b0b31eae0284c40484915dc0b65b1e0a7",
+        "3fa2c1a6fc4a7129db9100f9cd084d7fe56d4da61df466c39995b45e6c75204f"
+      ],
+      "hash": "72ea2cf58b54ba46176fc742e9c2ef7e5139357d3751331b58e87c6aca57501a",
+      "nodes": 215,
+      "edges": 512,
+      "reachable": 213,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-016-gitoxide",
+      "source": "GitoxideLabs/gitoxide@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/GitoxideLabs/gitoxide/main/Cargo.lock",
+          "sha256": "a7ec5038ec064025be53c1020d36f961b7d1445e3455a9790fee3127162fafab"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/GitoxideLabs/gitoxide/main/Cargo.toml",
+          "sha256": "10bc911e2ba12b6dcaa635190a5000facf1f2bf2ec0c3016db8a5fddf7dbd048"
+        }
+      ],
+      "fingerprints": [
+        "a7ec5038ec064025be53c1020d36f961b7d1445e3455a9790fee3127162fafab",
+        "10bc911e2ba12b6dcaa635190a5000facf1f2bf2ec0c3016db8a5fddf7dbd048"
+      ],
+      "hash": "556d1a362347ee75a6bf6bedd3a2777d4d291dfc8646fc6930d92ccc6a1b155f",
+      "nodes": 639,
+      "edges": 2400,
+      "reachable": 637,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-017-bandwhich",
+      "source": "imsnif/bandwhich@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/imsnif/bandwhich/main/Cargo.lock",
+          "sha256": "46b07965b52c9b84eec42919a17be2cc92e74f5f6e4ff6c1e43fef1be37ddb31"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/imsnif/bandwhich/main/Cargo.toml",
+          "sha256": "d33e3e76fef22a66c8cdfefe41e42e3227f92894958af333f5f44b2e9fff6a46"
+        }
+      ],
+      "fingerprints": [
+        "46b07965b52c9b84eec42919a17be2cc92e74f5f6e4ff6c1e43fef1be37ddb31",
+        "d33e3e76fef22a66c8cdfefe41e42e3227f92894958af333f5f44b2e9fff6a46"
+      ],
+      "hash": "0a6f0a599bfdd92cfd4d0f6f757a8ed3b606b1585e26c12fcc886a44cf6bbbbc",
+      "nodes": 363,
+      "edges": 847,
+      "reachable": 361,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-018-onefetch",
+      "source": "o2sh/onefetch@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/o2sh/onefetch/main/Cargo.lock",
+          "sha256": "c1b7092470325eb0c5e1f9ccc98bd3508382bbd5c31f845b97215fb9f23dd402"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/o2sh/onefetch/main/Cargo.toml",
+          "sha256": "2b173b05c2a44ae917f49e1f0233c010279ed4a3c8ff8cd9a603d386b07b6928"
+        }
+      ],
+      "fingerprints": [
+        "c1b7092470325eb0c5e1f9ccc98bd3508382bbd5c31f845b97215fb9f23dd402",
+        "2b173b05c2a44ae917f49e1f0233c010279ed4a3c8ff8cd9a603d386b07b6928"
+      ],
+      "hash": "7e0d48955efd6c7c03d127e43d283f6c041503e777adcbed71de46e31cf2a6aa",
+      "nodes": 367,
+      "edges": 1003,
+      "reachable": 365,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-020-bore",
+      "source": "ekzhang/bore@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/ekzhang/bore/main/Cargo.lock",
+          "sha256": "3e61177701c0294a863ef939a2a01ca5889bf38923eb029ee5432fecde9adb5b"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/ekzhang/bore/main/Cargo.toml",
+          "sha256": "770ee5210b2bfd8ee6fce58517bf94dc26e13d8cc80fa6030439b3ad2810626d"
+        }
+      ],
+      "fingerprints": [
+        "3e61177701c0294a863ef939a2a01ca5889bf38923eb029ee5432fecde9adb5b",
+        "770ee5210b2bfd8ee6fce58517bf94dc26e13d8cc80fa6030439b3ad2810626d"
+      ],
+      "hash": "f8336dda1693ea6c7909bd572ec62cd641870266f4951a9619166bb8855265a2",
+      "nodes": 120,
+      "edges": 198,
+      "reachable": 118,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-021-oha",
+      "source": "hatoo/oha@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/hatoo/oha/master/Cargo.lock",
+          "sha256": "79b93a41c8bd487551a2ad1d25c5a825d7c4e04bf65c30622dbbfd6a90b54176"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/hatoo/oha/master/Cargo.toml",
+          "sha256": "6d4285203dcaf054836274ad9a6d014b5976b82f72fbb848d3d8439d0927bd05"
+        }
+      ],
+      "fingerprints": [
+        "79b93a41c8bd487551a2ad1d25c5a825d7c4e04bf65c30622dbbfd6a90b54176",
+        "6d4285203dcaf054836274ad9a6d014b5976b82f72fbb848d3d8439d0927bd05"
+      ],
+      "hash": "2fec0cf3a9da6fe11af86c7a75c9465aac47136994d66934b34359f7d9428c98",
+      "nodes": 354,
+      "edges": 873,
+      "reachable": 352,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-022-aichat",
+      "source": "sigoden/aichat@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/sigoden/aichat/main/Cargo.lock",
+          "sha256": "05ea94105d29d0e0393cc4e2bbe62213b93cb3a8abe3abd92737dfda22a12763"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/sigoden/aichat/main/Cargo.toml",
+          "sha256": "594bd7219501a73783c3b43b69ad54db1a8c1975de91b46979dbe28c92e0a08e"
+        }
+      ],
+      "fingerprints": [
+        "05ea94105d29d0e0393cc4e2bbe62213b93cb3a8abe3abd92737dfda22a12763",
+        "594bd7219501a73783c3b43b69ad54db1a8c1975de91b46979dbe28c92e0a08e"
+      ],
+      "hash": "0811619c9dc05b643b9e7a9f9b20354889b1b52d32cb7f3a94a76fd51707c597",
+      "nodes": 466,
+      "edges": 1178,
+      "reachable": 464,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-024-presenterm",
+      "source": "mfontanini/presenterm@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/mfontanini/presenterm/master/Cargo.lock",
+          "sha256": "e6bc31904a670d0551757699971f2116fa973e6bf4082191e242ef670d76f516"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/mfontanini/presenterm/master/Cargo.toml",
+          "sha256": "5e836304f414a70661bf16a83e39ffbf715f913d3399da3e85deeee4556009b1"
+        }
+      ],
+      "fingerprints": [
+        "e6bc31904a670d0551757699971f2116fa973e6bf4082191e242ef670d76f516",
+        "5e836304f414a70661bf16a83e39ffbf715f913d3399da3e85deeee4556009b1"
+      ],
+      "hash": "51fc9ae0f6d8d214456d730797494e1ffc46b7b301014eeec27bb136bc63be94",
+      "nodes": 210,
+      "edges": 381,
+      "reachable": 208,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-025-websocat",
+      "source": "vi/websocat@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/vi/websocat/master/Cargo.lock",
+          "sha256": "413ecbd702962eafccf8565ae543e07b95a36de4f60fead28536090862312894"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/vi/websocat/master/Cargo.toml",
+          "sha256": "1b17037af8913af4c3f9fc33cb840d0d10ea58b4dac11b2fcfd3295cfd34c017"
+        }
+      ],
+      "fingerprints": [
+        "413ecbd702962eafccf8565ae543e07b95a36de4f60fead28536090862312894",
+        "1b17037af8913af4c3f9fc33cb840d0d10ea58b4dac11b2fcfd3295cfd34c017"
+      ],
+      "hash": "2108e83c896cbe792376569a3e6495bc5c1cfdde242ee718903458a8cb0b8f25",
+      "nodes": 225,
+      "edges": 514,
+      "reachable": 223,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-026-grex",
+      "source": "pemistahl/grex@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/pemistahl/grex/main/Cargo.lock",
+          "sha256": "efea320d0efe118ee4b68a8bfa76e40ff13e571157aec6a9baf030e89310e24a"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/pemistahl/grex/main/Cargo.toml",
+          "sha256": "f3fb9a121c857820179b088f8c13473c1e7be113944a0400ca68399587126935"
+        }
+      ],
+      "fingerprints": [
+        "efea320d0efe118ee4b68a8bfa76e40ff13e571157aec6a9baf030e89310e24a",
+        "f3fb9a121c857820179b088f8c13473c1e7be113944a0400ca68399587126935"
+      ],
+      "hash": "85a663739f159a8e3dc734b15157d08629dc780112ae9ec966a7c3c1723c0cbe",
+      "nodes": 85,
+      "edges": 131,
+      "reachable": 83,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-028-miniserve",
+      "source": "svenstaro/miniserve@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/svenstaro/miniserve/master/Cargo.lock",
+          "sha256": "eb836092d49ba8621dc046fa583053cc7450a7b75f89a253b77f1c4f37de2df2"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/svenstaro/miniserve/master/Cargo.toml",
+          "sha256": "8b6b4020cc4c171f1ac9625ae9cc3cb37bdc1a46d1e7aa5d8fe3ec89dbc65574"
+        }
+      ],
+      "fingerprints": [
+        "eb836092d49ba8621dc046fa583053cc7450a7b75f89a253b77f1c4f37de2df2",
+        "8b6b4020cc4c171f1ac9625ae9cc3cb37bdc1a46d1e7aa5d8fe3ec89dbc65574"
+      ],
+      "hash": "9d07c01c31752798e4eed9ce4dbc4934277c7bd29b1ab96a693d0fd4b1bd5287",
+      "nodes": 339,
+      "edges": 781,
+      "reachable": 337,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-031-himalaya",
+      "source": "pimalaya/himalaya@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/pimalaya/himalaya/master/Cargo.lock",
+          "sha256": "b76ce03c706a26543178ec769224ebc1b64b4773acc4bec6af2d91982bd6d3f4"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/pimalaya/himalaya/master/Cargo.toml",
+          "sha256": "ee86a408932ba024a8a4a0ca53f9b0c2668dd8240d406560794c5b318e20dc2a"
+        }
+      ],
+      "fingerprints": [
+        "b76ce03c706a26543178ec769224ebc1b64b4773acc4bec6af2d91982bd6d3f4",
+        "ee86a408932ba024a8a4a0ca53f9b0c2668dd8240d406560794c5b318e20dc2a"
+      ],
+      "hash": "3bc57c273203e0be5a8c6ec7344593388c0a167aa21eb623e093a5371b4694b9",
+      "nodes": 268,
+      "edges": 631,
+      "reachable": 266,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-034-ffsend",
+      "source": "timvisee/ffsend@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/timvisee/ffsend/master/Cargo.lock",
+          "sha256": "73a37b3edb20a4a99c13319fea4b976677eb53cf8f8d0c07dc1fbd95edc9acb9"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/timvisee/ffsend/master/Cargo.toml",
+          "sha256": "b48f339142041199afa504c73e16845a015d696b0d297ae23b3240702958fa86"
+        }
+      ],
+      "fingerprints": [
+        "73a37b3edb20a4a99c13319fea4b976677eb53cf8f8d0c07dc1fbd95edc9acb9",
+        "b48f339142041199afa504c73e16845a015d696b0d297ae23b3240702958fa86"
+      ],
+      "hash": "fe6d3b9cdd9dd6b539ee0c3d0df4a672ae294aa3e33f1d27f98539093b837517",
+      "nodes": 332,
+      "edges": 744,
+      "reachable": 330,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-036-wasm-pack",
+      "source": "wasm-bindgen/wasm-pack@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/wasm-bindgen/wasm-pack/master/Cargo.lock",
+          "sha256": "d8290c8d3c20ea9c2f7a2ba67b66f55f8448b75b542c1688797a68283eb6344d"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/wasm-bindgen/wasm-pack/master/Cargo.toml",
+          "sha256": "305e397265a22b07387e6caa00f9c62c620a3b8a1e4367e37c00392981f3769f"
+        }
+      ],
+      "fingerprints": [
+        "d8290c8d3c20ea9c2f7a2ba67b66f55f8448b75b542c1688797a68283eb6344d",
+        "305e397265a22b07387e6caa00f9c62c620a3b8a1e4367e37c00392981f3769f"
+      ],
+      "hash": "4a5a75fb5cc9fa81cb59971b080b0377649a088360905551a5ffb9ea5f2b6f6f",
+      "nodes": 269,
+      "edges": 546,
+      "reachable": 267,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-039-television",
+      "source": "alexpasmantier/television@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/alexpasmantier/television/main/Cargo.lock",
+          "sha256": "2573448cb9173c82fccaf349dbb189873c1c61b780f9276c8d008c3acfc7b34d"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/alexpasmantier/television/main/Cargo.toml",
+          "sha256": "f24928c63bfbb76b741e53641465936444b7aa937fa829cb396378f96357e718"
+        }
+      ],
+      "fingerprints": [
+        "2573448cb9173c82fccaf349dbb189873c1c61b780f9276c8d008c3acfc7b34d",
+        "f24928c63bfbb76b741e53641465936444b7aa937fa829cb396378f96357e718"
+      ],
+      "hash": "fb8f1a386e2e45573bfff92d4e5aa02653d232542110107b3d47933e1da54458",
+      "nodes": 349,
+      "edges": 752,
+      "reachable": 347,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-040-destructive-command-guard",
+      "source": "Dicklesworthstone/destructive_command_guard@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/Dicklesworthstone/destructive_command_guard/main/Cargo.lock",
+          "sha256": "18b1d6d0ce681a63a574d8e9f46d9c5f5d1b9e5bb2d236ab7eef1132269cafa6"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/Dicklesworthstone/destructive_command_guard/main/Cargo.toml",
+          "sha256": "564b7d3ef5b1fe5e638d639981728cf04a54dc84f12cf84792c6862f6543f6a7"
+        }
+      ],
+      "fingerprints": [
+        "18b1d6d0ce681a63a574d8e9f46d9c5f5d1b9e5bb2d236ab7eef1132269cafa6",
+        "564b7d3ef5b1fe5e638d639981728cf04a54dc84f12cf84792c6862f6543f6a7"
+      ],
+      "hash": "2bb312216511fd9798d07a78a7b7e38241877ad4b93e2f091607c62e3e7c091a",
+      "nodes": 383,
+      "edges": 966,
+      "reachable": 381,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-042-procs",
+      "source": "dalance/procs@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/dalance/procs/master/Cargo.lock",
+          "sha256": "af7d2507500356957a536834b5d0a7755201f490e2b49e0ec4530d4653fde57c"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/dalance/procs/master/Cargo.toml",
+          "sha256": "dcdc515b1e488e03f3e1a90bbbdac3f0e965de4d546bd5d9cf6c5608fc338089"
+        }
+      ],
+      "fingerprints": [
+        "af7d2507500356957a536834b5d0a7755201f490e2b49e0ec4530d4653fde57c",
+        "dcdc515b1e488e03f3e1a90bbbdac3f0e965de4d546bd5d9cf6c5608fc338089"
+      ],
+      "hash": "3fc4a2de3ce872471e796ca5e6857d4071f4969631c1e168af4a51e98c4c9962",
+      "nodes": 304,
+      "edges": 636,
+      "reachable": 302,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-043-jnv",
+      "source": "ynqa/jnv@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/ynqa/jnv/main/Cargo.lock",
+          "sha256": "e82c655f134d0b3a7e6c1e22408d30736ae11d3637c9f043501cd3797593eff1"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/ynqa/jnv/main/Cargo.toml",
+          "sha256": "2b67a2196e0a1e0ee0e1a21d4b8891e29fdb172230f3171f64ebba0f244816ff"
+        }
+      ],
+      "fingerprints": [
+        "e82c655f134d0b3a7e6c1e22408d30736ae11d3637c9f043501cd3797593eff1",
+        "2b67a2196e0a1e0ee0e1a21d4b8891e29fdb172230f3171f64ebba0f244816ff"
+      ],
+      "hash": "7671ad48e227d6b864f9e8a53bea87a6eb6d0abf6f67ad68ff60d9711523b2c4",
+      "nodes": 209,
+      "edges": 399,
+      "reachable": 207,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-045-rustnet",
+      "source": "domcyrus/rustnet@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/domcyrus/rustnet/main/Cargo.lock",
+          "sha256": "ae5f8df5ab389cd961d77b81a4789bee8cb7436b2c28366a948d4d2bbf112db2"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/domcyrus/rustnet/main/Cargo.toml",
+          "sha256": "962efc11b0d49a23ead6ebdf8ab80e23672a0a059b9a785695fc4d24d8a9cef1"
+        }
+      ],
+      "fingerprints": [
+        "ae5f8df5ab389cd961d77b81a4789bee8cb7436b2c28366a948d4d2bbf112db2",
+        "962efc11b0d49a23ead6ebdf8ab80e23672a0a059b9a785695fc4d24d8a9cef1"
+      ],
+      "hash": "e1ee3d3bff1cf5e73de650bf1baa1227c8720a7b548b03a743ec54eee9744eba",
+      "nodes": 358,
+      "edges": 749,
+      "reachable": 356,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-047-jless",
+      "source": "PaulJuliusMartinez/jless@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/PaulJuliusMartinez/jless/main/Cargo.lock",
+          "sha256": "6a580570f2b17d839129b29604a60b0d4a19328e1370e7516c82040310b69f0d"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/PaulJuliusMartinez/jless/main/Cargo.toml",
+          "sha256": "738d79bab15e3d232e1362c742d38071c97fbcd0253a3b6168a04b2fb8e0dc9e"
+        }
+      ],
+      "fingerprints": [
+        "6a580570f2b17d839129b29604a60b0d4a19328e1370e7516c82040310b69f0d",
+        "738d79bab15e3d232e1362c742d38071c97fbcd0253a3b6168a04b2fb8e0dc9e"
+      ],
+      "hash": "047a2b189c6c05a12f94ee3885c4427b16db2389c99ef8caeba7ece17c65f8ac",
+      "nodes": 82,
+      "edges": 137,
+      "reachable": 80,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-048-agent-of-empires",
+      "source": "agent-of-empires/agent-of-empires@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/agent-of-empires/agent-of-empires/main/Cargo.lock",
+          "sha256": "07eee006ec7b66850c69287d35276e23c7915ef5a08e5db164e857deea23a7a8"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/agent-of-empires/agent-of-empires/main/Cargo.toml",
+          "sha256": "2d55f64d84b929eeff9bb53467e3fc8ae99ca1061fc65c9e605498d89ba66389"
+        }
+      ],
+      "fingerprints": [
+        "07eee006ec7b66850c69287d35276e23c7915ef5a08e5db164e857deea23a7a8",
+        "2d55f64d84b929eeff9bb53467e3fc8ae99ca1061fc65c9e605498d89ba66389"
+      ],
+      "hash": "419473ab8cdd94ff8d771c367b03279582450518410a63c186850bd2f13170ea",
+      "nodes": 587,
+      "edges": 1651,
+      "reachable": 585,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-051-viddy",
+      "source": "sachaos/viddy@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/sachaos/viddy/master/Cargo.lock",
+          "sha256": "a4aafe7a767ad203a5796131ea78ca127386af94f0c315ca1fd85809b78b8e7b"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/sachaos/viddy/master/Cargo.toml",
+          "sha256": "15ea157b9c172af2479d616bc5dcc7603f9e2e7fba00c8b8ffeede37c2511ffc"
+        }
+      ],
+      "fingerprints": [
+        "a4aafe7a767ad203a5796131ea78ca127386af94f0c315ca1fd85809b78b8e7b",
+        "15ea157b9c172af2479d616bc5dcc7603f9e2e7fba00c8b8ffeede37c2511ffc"
+      ],
+      "hash": "c1bf79453f8a09991f5d011db01d6b8f4c9826a6aa1a63111fc3d995e78167a9",
+      "nodes": 267,
+      "edges": 532,
+      "reachable": 265,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-052-gitlogue",
+      "source": "unhappychoice/gitlogue@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/unhappychoice/gitlogue/main/Cargo.lock",
+          "sha256": "9305de418c88851bb540546f280443fe92a366fb80fb68fc28b64a7e0263df3b"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/unhappychoice/gitlogue/main/Cargo.toml",
+          "sha256": "d5028e6897ccbf6d7da5b9ee4623ff5bc3b9407a4eb7dc0b3fb94b06e98b568c"
+        }
+      ],
+      "fingerprints": [
+        "9305de418c88851bb540546f280443fe92a366fb80fb68fc28b64a7e0263df3b",
+        "d5028e6897ccbf6d7da5b9ee4623ff5bc3b9407a4eb7dc0b3fb94b06e98b568c"
+      ],
+      "hash": "ffff3ade44276e920c6314ff1e9569fdedac7130eb655c3c28d935174704dcce",
+      "nodes": 303,
+      "edges": 682,
+      "reachable": 301,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-053-topgrade",
+      "source": "topgrade-rs/topgrade@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/topgrade-rs/topgrade/main/Cargo.lock",
+          "sha256": "842e4d79187ed89bc262d34a63063854eb84252c4edff269b352169dec59b27e"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/topgrade-rs/topgrade/main/Cargo.toml",
+          "sha256": "354d652dd0f844a07150bec284942a3670d2ee7a512ee5b492586f9ca60de3bb"
+        }
+      ],
+      "fingerprints": [
+        "842e4d79187ed89bc262d34a63063854eb84252c4edff269b352169dec59b27e",
+        "354d652dd0f844a07150bec284942a3670d2ee7a512ee5b492586f9ca60de3bb"
+      ],
+      "hash": "d16e532e60ae42fc9d5c21402c51071a69fe84f0b6eca35f07d9e7d87ba3cea1",
+      "nodes": 426,
+      "edges": 1104,
+      "reachable": 424,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-054-xplr",
+      "source": "sayanarijit/xplr@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/sayanarijit/xplr/main/Cargo.lock",
+          "sha256": "45bca9e0b18e75bd33d70ab68fe4176c6e2b7da14c41778e132b6fe770ee23e4"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/sayanarijit/xplr/main/Cargo.toml",
+          "sha256": "9da8f65d8a46cfa27502d06fa093598a8fb412c8f2b2b30e9ddb1d49e1158fd8"
+        }
+      ],
+      "fingerprints": [
+        "45bca9e0b18e75bd33d70ab68fe4176c6e2b7da14c41778e132b6fe770ee23e4",
+        "9da8f65d8a46cfa27502d06fa093598a8fb412c8f2b2b30e9ddb1d49e1158fd8"
+      ],
+      "hash": "480b1c7be144ea5a364dfc461a9b72a4718dfad05f4012cd455c97f03cf2643b",
+      "nodes": 404,
+      "edges": 912,
+      "reachable": 402,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-056-netwatch",
+      "source": "matthart1983/netwatch@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/matthart1983/netwatch/main/Cargo.lock",
+          "sha256": "a31439290189cc1eb1a51816ad691b8890b07e0e86a7ea1306ceff01f33e5feb"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/matthart1983/netwatch/main/Cargo.toml",
+          "sha256": "008a662c9612c7b2200ae8641f40f239348f62258640a7143536c56776d4132a"
+        }
+      ],
+      "fingerprints": [
+        "a31439290189cc1eb1a51816ad691b8890b07e0e86a7ea1306ceff01f33e5feb",
+        "008a662c9612c7b2200ae8641f40f239348f62258640a7143536c56776d4132a"
+      ],
+      "hash": "2267d73f225ac74579edd41ae938343aacb2f52fa8aa25012223fe91f917073c",
+      "nodes": 331,
+      "edges": 733,
+      "reachable": 329,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-057-xan",
+      "source": "medialab/xan@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/medialab/xan/master/Cargo.lock",
+          "sha256": "a099e9c27b00e390cc1388bf56f4350ab6a99c067686630a6df11251c3fee2cd"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/medialab/xan/master/Cargo.toml",
+          "sha256": "446e00171cabf37cdfbeff40c769f0ccfec63030eac5b877c9e95bc26425d799"
+        }
+      ],
+      "fingerprints": [
+        "a099e9c27b00e390cc1388bf56f4350ab6a99c067686630a6df11251c3fee2cd",
+        "446e00171cabf37cdfbeff40c769f0ccfec63030eac5b877c9e95bc26425d799"
+      ],
+      "hash": "00efbf55585a31166a154f02302f99e376c92b6e511a261e1603cffaf1c4ab4e",
+      "nodes": 431,
+      "edges": 956,
+      "reachable": 429,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-058-fselect",
+      "source": "jhspetersson/fselect@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/jhspetersson/fselect/master/Cargo.lock",
+          "sha256": "7fef68615874080ece8c0d073e3530f5f342eefe21dbe29dcbc2798208972af7"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/jhspetersson/fselect/master/Cargo.toml",
+          "sha256": "ac873039572fb40a75c3e15d7742eea0b183c7dd4b88df226a4ffd497b276eb3"
+        }
+      ],
+      "fingerprints": [
+        "7fef68615874080ece8c0d073e3530f5f342eefe21dbe29dcbc2798208972af7",
+        "ac873039572fb40a75c3e15d7742eea0b183c7dd4b88df226a4ffd497b276eb3"
+      ],
+      "hash": "b73ad078cd8e59af10d10f1bc61cda32fd367ae7d5ff951ea1f071b80784d5c5",
+      "nodes": 316,
+      "edges": 709,
+      "reachable": 314,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-063-ouch",
+      "source": "ouch-org/ouch@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/ouch-org/ouch/main/Cargo.lock",
+          "sha256": "e807037c5283960fdc59cd1ab1895efaa8ae137a9df21bf4ea3367a665aac271"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/ouch-org/ouch/main/Cargo.toml",
+          "sha256": "a0e4fcddfaeb97b6dbe9de56acb009a1f590e9e92b95e963c8a2c66ca718e278"
+        }
+      ],
+      "fingerprints": [
+        "e807037c5283960fdc59cd1ab1895efaa8ae137a9df21bf4ea3367a665aac271",
+        "a0e4fcddfaeb97b6dbe9de56acb009a1f590e9e92b95e963c8a2c66ca718e278"
+      ],
+      "hash": "abba548300422e0e74309624a74086335233f337233502ae0c070a560c29abb7",
+      "nodes": 190,
+      "edges": 345,
+      "reachable": 188,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-064-abtop",
+      "source": "graykode/abtop@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/graykode/abtop/main/Cargo.lock",
+          "sha256": "f89cf7b4935e92886487f002558fc0ba32ec063c3b6b2e4aa66cacc067d0e763"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/graykode/abtop/main/Cargo.toml",
+          "sha256": "2de575450e2d894dab4fc34d6c22e7c37950a4176319a215c93034353d43348e"
+        }
+      ],
+      "fingerprints": [
+        "f89cf7b4935e92886487f002558fc0ba32ec063c3b6b2e4aa66cacc067d0e763",
+        "2de575450e2d894dab4fc34d6c22e7c37950a4176319a215c93034353d43348e"
+      ],
+      "hash": "54fb13890ab645130a1c8239c5bb7c508ac50d6404711bbfcb83d37d66e53908",
+      "nodes": 146,
+      "edges": 290,
+      "reachable": 144,
+      "status": "eligible"
+    },
+    {
+      "id": "python-000-yt-dlp",
+      "source": "yt-dlp/yt-dlp@master",
+      "ecosystem": "python",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/yt-dlp/yt-dlp/master/uv.lock",
+          "sha256": "65c14c1001ea8e5d9a7667294bddf9b00da7a1a6dcc142bacb0d8ca0b4e6c347"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/yt-dlp/yt-dlp/master/pyproject.toml",
+          "sha256": "48826dab8512bb5d5f8ab6b50bdef7a8f3b73a59f448db3726cc39e33339fdfb"
+        }
+      ],
+      "fingerprints": [
+        "65c14c1001ea8e5d9a7667294bddf9b00da7a1a6dcc142bacb0d8ca0b4e6c347",
+        "48826dab8512bb5d5f8ab6b50bdef7a8f3b73a59f448db3726cc39e33339fdfb"
+      ],
+      "hash": "65fc4456534cda28890d34e7e941e8de27ab417e8aca7b58d1cc64c812da530f",
+      "nodes": 58,
+      "edges": 68,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "python-005-maigret",
+      "source": "soxoj/maigret@main",
+      "ecosystem": "python",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "poetry.lock",
+          "url": "https://raw.githubusercontent.com/soxoj/maigret/main/poetry.lock",
+          "sha256": "bebcaa1ab7e004f60e58784f2d4f60dd5ba8ec2e53bac05e8a6536e94ff57fa3"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/soxoj/maigret/main/pyproject.toml",
+          "sha256": "33e11ca815d10e101a3d6a5f0cf0bf845d411c1daf34319c86c87f19c206302f"
+        }
+      ],
+      "fingerprints": [
+        "bebcaa1ab7e004f60e58784f2d4f60dd5ba8ec2e53bac05e8a6536e94ff57fa3",
+        "33e11ca815d10e101a3d6a5f0cf0bf845d411c1daf34319c86c87f19c206302f"
+      ],
+      "hash": "1ad35c884a24ab40dc9e2ed0c5e197f6d8f38411fc0102c810ac4bc52e56fdb2",
+      "nodes": 100,
+      "edges": 202,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "python-012-opensre",
+      "source": "Tracer-Cloud/opensre@main",
+      "ecosystem": "python",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/Tracer-Cloud/opensre/main/uv.lock",
+          "sha256": "11fbbf3d1bec20b602fede178c04dc7e03128d1d3225c28ee89fd417d154da59"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/Tracer-Cloud/opensre/main/pyproject.toml",
+          "sha256": "182dd4eea2123f95b004fd9d5b12f189be3c7920896523d1cce36924ecca20e2"
+        }
+      ],
+      "fingerprints": [
+        "11fbbf3d1bec20b602fede178c04dc7e03128d1d3225c28ee89fd417d154da59",
+        "182dd4eea2123f95b004fd9d5b12f189be3c7920896523d1cce36924ecca20e2"
+      ],
+      "hash": "114e1d2fa100e8c7959875ff16a6f74a670b783585eb6703e799b7213bd24015",
+      "nodes": 217,
+      "edges": 406,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "python-013-freehand",
+      "source": "microsoft/FreeHand@main",
+      "ecosystem": "python",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/microsoft/FreeHand/main/uv.lock",
+          "sha256": "16a79a009fac427130fbba6c9f8e2a47d3c755111c3ebb8d2f1c915c1fe21cd2"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/microsoft/FreeHand/main/pyproject.toml",
+          "sha256": "00f74f7dec5757e64cc53e8b64aaecc3e258f7085a30ef306b85c82cc5f3c9c7"
+        }
+      ],
+      "fingerprints": [
+        "16a79a009fac427130fbba6c9f8e2a47d3c755111c3ebb8d2f1c915c1fe21cd2",
+        "00f74f7dec5757e64cc53e8b64aaecc3e258f7085a30ef306b85c82cc5f3c9c7"
+      ],
+      "hash": "5e032fbabad9d2b0d8489bfdc39de0a46e47f54540f1908316793d5fa9b54017",
+      "nodes": 49,
+      "edges": 66,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "python-014-edge-tts",
+      "source": "rany2/edge-tts@master",
+      "ecosystem": "python",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/rany2/edge-tts/master/uv.lock",
+          "sha256": "d3391b1463d1fc823c15f247ceee1adb0d6a207ea39c8f0be5029eccb87f4cea"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/rany2/edge-tts/master/pyproject.toml",
+          "sha256": "856b57b7dd68ad6c20f99223948c757f35a1eec3e36c745d733f5a777200410b"
+        }
+      ],
+      "fingerprints": [
+        "d3391b1463d1fc823c15f247ceee1adb0d6a207ea39c8f0be5029eccb87f4cea",
+        "856b57b7dd68ad6c20f99223948c757f35a1eec3e36c745d733f5a777200410b"
+      ],
+      "hash": "f1143d56d02c16ee78809ada9a14ebbf98e0b89ad7c5d8f3eb8afc0838d90f23",
+      "nodes": 65,
+      "edges": 128,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "python-016-streamlink",
+      "source": "streamlink/streamlink@master",
+      "ecosystem": "python",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/streamlink/streamlink/master/uv.lock",
+          "sha256": "d040cab37e7ac40b9923000b9aecc64df32b6b907620e51da84c09583b36491d"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/streamlink/streamlink/master/pyproject.toml",
+          "sha256": "9bd2bc76f427d8677eb5690c01078021b171305bdb3bd7e7a8e537e57a09c033"
+        }
+      ],
+      "fingerprints": [
+        "d040cab37e7ac40b9923000b9aecc64df32b6b907620e51da84c09583b36491d",
+        "9bd2bc76f427d8677eb5690c01078021b171305bdb3bd7e7a8e537e57a09c033"
+      ],
+      "hash": "f3da003d705d38a5434a130f6707552989c1870d7c59f1fc52293d5f2dc30b0c",
+      "nodes": 92,
+      "edges": 144,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "python-017-bbot",
+      "source": "blacklanternsecurity/bbot@stable",
+      "ecosystem": "python",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/blacklanternsecurity/bbot/stable/uv.lock",
+          "sha256": "56965d3705c3171f47cae55ac5a060ddd6e8cead98c5a545d4cc1062397488d7"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/blacklanternsecurity/bbot/stable/pyproject.toml",
+          "sha256": "70ceb9f376d724c4f0eb50b9063cc05b7986410cc14e327c67fda5a42f57cc3a"
+        }
+      ],
+      "fingerprints": [
+        "56965d3705c3171f47cae55ac5a060ddd6e8cead98c5a545d4cc1062397488d7",
+        "70ceb9f376d724c4f0eb50b9063cc05b7986410cc14e327c67fda5a42f57cc3a"
+      ],
+      "hash": "768175cbc5cc2712815e50fdc7ee6afe06bb65009c7f4ec3904bfe2123642727",
+      "nodes": 126,
+      "edges": 203,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "python-020-treg",
+      "source": "superdesigndev/treg@main",
+      "ecosystem": "python",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/superdesigndev/treg/main/uv.lock",
+          "sha256": "0811c16a1cca79aeb9c82cc251347b2caca0e183341ce876aa74e6571d27cce1"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/superdesigndev/treg/main/pyproject.toml",
+          "sha256": "e77cc0144a255fb0f8c3709142db6297b892ac10f90cf16af0aaf31d2d9fa8f9"
+        }
+      ],
+      "fingerprints": [
+        "0811c16a1cca79aeb9c82cc251347b2caca0e183341ce876aa74e6571d27cce1",
+        "e77cc0144a255fb0f8c3709142db6297b892ac10f90cf16af0aaf31d2d9fa8f9"
+      ],
+      "hash": "715e1fcc7429f671e83f3b7faf8dd9c5379b967a2d90b80688989df3fca029c1",
+      "nodes": 125,
+      "edges": 229,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "python-025-youtube-transcript-api",
+      "source": "jdepoix/youtube-transcript-api@master",
+      "ecosystem": "python",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "poetry.lock",
+          "url": "https://raw.githubusercontent.com/jdepoix/youtube-transcript-api/master/poetry.lock",
+          "sha256": "9199caf94eddadd168aae5e7dc92d91aa6cc91c7bd19bc651489bdbc95621df1"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/jdepoix/youtube-transcript-api/master/pyproject.toml",
+          "sha256": "6eaf51ff44e4b9cc44f9608773acdb06c2808e063b061d64f11f84bad2cac28e"
+        }
+      ],
+      "fingerprints": [
+        "9199caf94eddadd168aae5e7dc92d91aa6cc91c7bd19bc651489bdbc95621df1",
+        "6eaf51ff44e4b9cc44f9608773acdb06c2808e063b061d64f11f84bad2cac28e"
+      ],
+      "hash": "ede5a1dc7cac0d8db860d81008a82c2335b33d40d72919e0da633b36b11d9bec",
+      "nodes": 18,
+      "edges": 22,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "python-028-auto-cpufreq",
+      "source": "AdnanHodzic/auto-cpufreq@master",
+      "ecosystem": "python",
+      "generator": "syft",
+      "files": [
+        {
+          "file": "poetry.lock",
+          "url": "https://raw.githubusercontent.com/AdnanHodzic/auto-cpufreq/master/poetry.lock",
+          "sha256": "163a9cf2c4011793e81ac0ad5d68580f1f222b49df8822fe523b71c5375acfc0"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/AdnanHodzic/auto-cpufreq/master/pyproject.toml",
+          "sha256": "7b972d99efab589922a2b48d1af057b4a1ed69861a5683bd2e4431a6d577b6e7"
+        }
+      ],
+      "fingerprints": [
+        "163a9cf2c4011793e81ac0ad5d68580f1f222b49df8822fe523b71c5375acfc0",
+        "7b972d99efab589922a2b48d1af057b4a1ed69861a5683bd2e4431a6d577b6e7"
+      ],
+      "hash": "26ad2b3d9afd30d49a76af260e0f9896aacb69a585dc5362582f61d12922adea",
+      "nodes": 73,
+      "edges": 134,
+      "reachable": 0,
+      "status": "eligible"
+    },
+    {
+      "id": "python-030-jrnl",
+      "source": "jrnl-org/jrnl@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "poetry.lock",
+          "url": "https://raw.githubusercontent.com/jrnl-org/jrnl/main/poetry.lock",
+          "sha256": "5691729c78b2c45bec4123e1d09f984ed36999b65f8e7ccdcd80b1c0db69f2b3"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/jrnl-org/jrnl/main/pyproject.toml",
+          "sha256": "05815012abe993a40178b35f03823ef18e062d5f7b29807faa0b03bcef1ee8a6"
+        }
+      ],
+      "fingerprints": [
+        "5691729c78b2c45bec4123e1d09f984ed36999b65f8e7ccdcd80b1c0db69f2b3",
+        "05815012abe993a40178b35f03823ef18e062d5f7b29807faa0b03bcef1ee8a6"
+      ],
+      "hash": "5b9c6970c418335a55a6918e86b0f88d74175d82a064c2089c7525c3b81d0099",
+      "nodes": 26,
+      "edges": 29,
+      "reachable": 24,
+      "status": "eligible"
+    },
+    {
+      "id": "python-033-remove-ai-watermarks",
+      "source": "wiltodelta/remove-ai-watermarks@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/wiltodelta/remove-ai-watermarks/main/uv.lock",
+          "sha256": "2e0965b5ca0199174da4551d9f155e60145a2c8c0d536e4dd975a84f4d49ebdb"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/wiltodelta/remove-ai-watermarks/main/pyproject.toml",
+          "sha256": "f6d07870b8e49d7299159a5e9f7628e743ee5b706ef5f3fe9a1a1efe588d070f"
+        }
+      ],
+      "fingerprints": [
+        "2e0965b5ca0199174da4551d9f155e60145a2c8c0d536e4dd975a84f4d49ebdb",
+        "f6d07870b8e49d7299159a5e9f7628e743ee5b706ef5f3fe9a1a1efe588d070f"
+      ],
+      "hash": "a3574c8205170d17be0531f0ce27abef66b57db4e9aa6557f7d765576a83b154",
+      "nodes": 206,
+      "edges": 450,
+      "reachable": 201,
+      "status": "eligible"
+    },
+    {
+      "id": "python-034-harlequin",
+      "source": "tconbeer/harlequin@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/tconbeer/harlequin/main/uv.lock",
+          "sha256": "46f111ca7af95788d8fec1e253f7ea1fac5ff96e0f4bae21cefad0654cdb0d7f"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/tconbeer/harlequin/main/pyproject.toml",
+          "sha256": "ee778458dd8ce73c72449b2ffe1757f1d294d3653cff724123ad9af6407c3dbc"
+        }
+      ],
+      "fingerprints": [
+        "46f111ca7af95788d8fec1e253f7ea1fac5ff96e0f4bae21cefad0654cdb0d7f",
+        "ee778458dd8ce73c72449b2ffe1757f1d294d3653cff724123ad9af6407c3dbc"
+      ],
+      "hash": "5704f9da77376195d582dd78bcb8fe0092edde76b95768679145a447b4a7d350",
+      "nodes": 134,
+      "edges": 219,
+      "reachable": 15,
+      "status": "eligible"
+    },
+    {
+      "id": "python-042-claude-swap",
+      "source": "realiti4/claude-swap@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/realiti4/claude-swap/main/uv.lock",
+          "sha256": "668637f97df03acea193dec4e64cf7a1279ab9642293698b42194ce9db8b10a0"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/realiti4/claude-swap/main/pyproject.toml",
+          "sha256": "8f3d1b55989d5da2384a48bb163769e423c15cd3905b05aef789c89b5c4a94e9"
+        }
+      ],
+      "fingerprints": [
+        "668637f97df03acea193dec4e64cf7a1279ab9642293698b42194ce9db8b10a0",
+        "8f3d1b55989d5da2384a48bb163769e423c15cd3905b05aef789c89b5c4a94e9"
+      ],
+      "hash": "8eff6bd918a89bfe04f5e87671baea2505505bbb2dbce252e891bfbbc3a2eee6",
+      "nodes": 16,
+      "edges": 18,
+      "reachable": 14,
+      "status": "eligible"
+    },
+    {
+      "id": "python-045-json-repair",
+      "source": "mangiucugna/json_repair@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/mangiucugna/json_repair/main/uv.lock",
+          "sha256": "fdf380dce639d2bfbb1246d3c1c336dfa18fea4ef263472b5d75858ab058d575"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/mangiucugna/json_repair/main/pyproject.toml",
+          "sha256": "17740827e5a80c018148f2899a12860482eab4019039a328f6daa0489b6979b7"
+        }
+      ],
+      "fingerprints": [
+        "fdf380dce639d2bfbb1246d3c1c336dfa18fea4ef263472b5d75858ab058d575",
+        "17740827e5a80c018148f2899a12860482eab4019039a328f6daa0489b6979b7"
+      ],
+      "hash": "97724bce2616ee9b905f6048f5682711660a3b33d74f4e675071aeaf50ec53e5",
+      "nodes": 14,
+      "edges": 19,
+      "reachable": 12,
+      "status": "eligible"
+    },
+    {
+      "id": "python-047-jobspy",
+      "source": "speedyapply/JobSpy@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "poetry.lock",
+          "url": "https://raw.githubusercontent.com/speedyapply/JobSpy/main/poetry.lock",
+          "sha256": "4cbda3cfcbc6b6435d01ea45ca8b223d53df09cdb5ef133ac20e2406efd3b721"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/speedyapply/JobSpy/main/pyproject.toml",
+          "sha256": "22a84728253b1ad88b19323861c53b4dd5cca1302838d9c18fb340726f0a23ff"
+        }
+      ],
+      "fingerprints": [
+        "4cbda3cfcbc6b6435d01ea45ca8b223d53df09cdb5ef133ac20e2406efd3b721",
+        "22a84728253b1ad88b19323861c53b4dd5cca1302838d9c18fb340726f0a23ff"
+      ],
+      "hash": "9c7aaef18c80bee4fc385ebe21e246399404d0bc2badb30ba41c8e66e99e5983",
+      "nodes": 45,
+      "edges": 72,
+      "reachable": 43,
+      "status": "eligible"
+    },
+    {
+      "id": "python-052-gptme",
+      "source": "gptme/gptme@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/gptme/gptme/master/uv.lock",
+          "sha256": "18cacb9a6929bb6c0cf25b913f44ee3963a59dec20a736a673a45e5536565bf9"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/gptme/gptme/master/pyproject.toml",
+          "sha256": "d495fc90aeec625d4c549a875cbb2de6477850f557ec44e9caa18b8052f51f18"
+        }
+      ],
+      "fingerprints": [
+        "18cacb9a6929bb6c0cf25b913f44ee3963a59dec20a736a673a45e5536565bf9",
+        "d495fc90aeec625d4c549a875cbb2de6477850f557ec44e9caa18b8052f51f18"
+      ],
+      "hash": "2c8525e2dd803b4f2df09be690f94efb3e5defb4a2b110fee745ce71bf20e474",
+      "nodes": 280,
+      "edges": 585,
+      "reachable": 276,
+      "status": "eligible"
+    },
+    {
+      "id": "python-053-hyper-extract",
+      "source": "yifanfeng97/Hyper-Extract@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/yifanfeng97/Hyper-Extract/main/uv.lock",
+          "sha256": "ff0bbde128ee14bd21fcae5e59e2eeeeb8edefa5d36fe60364c3d9a2d77d7f1c"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/yifanfeng97/Hyper-Extract/main/pyproject.toml",
+          "sha256": "7de5345ebe921bc464dda9dd501b788942041c1133cf2e48c4d34e367454fe50"
+        }
+      ],
+      "fingerprints": [
+        "ff0bbde128ee14bd21fcae5e59e2eeeeb8edefa5d36fe60364c3d9a2d77d7f1c",
+        "7de5345ebe921bc464dda9dd501b788942041c1133cf2e48c4d34e367454fe50"
+      ],
+      "hash": "2d661cddcce9bd30dbfee8e485ac24970273171b3e6f4241659a4bb74a1a59dc",
+      "nodes": 155,
+      "edges": 300,
+      "reachable": 153,
+      "status": "eligible"
+    },
+    {
+      "id": "python-055-fast-agent",
+      "source": "evalstate/fast-agent@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/evalstate/fast-agent/main/uv.lock",
+          "sha256": "0c0c086cd9bc16dd95bc9d15d897865c4e77ce85da1d4c1fc19bffc94030b82c"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/evalstate/fast-agent/main/pyproject.toml",
+          "sha256": "83a7018dafb8e283ce08ebfdd97802f063c1978cf94ba880cb99311610beb098"
+        }
+      ],
+      "fingerprints": [
+        "0c0c086cd9bc16dd95bc9d15d897865c4e77ce85da1d4c1fc19bffc94030b82c",
+        "83a7018dafb8e283ce08ebfdd97802f063c1978cf94ba880cb99311610beb098"
+      ],
+      "hash": "5e9106c644e9893b9f0cc3aab0b3d3e984256c2c98326f0c8a624207321cf2f9",
+      "nodes": 175,
+      "edges": 378,
+      "reachable": 173,
+      "status": "eligible"
+    },
+    {
+      "id": "python-065-osworld",
+      "source": "xlang-ai/OSWorld@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/xlang-ai/OSWorld/main/uv.lock",
+          "sha256": "d98f0b508daab5688f66aadc413332e48b9aa1c4995610b5320b6f0d5a564cd1"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/xlang-ai/OSWorld/main/pyproject.toml",
+          "sha256": "42597e2c235258a43d11c0af6921c04546cc7ea20513aea7bc74c44a2d0fcafa"
+        }
+      ],
+      "fingerprints": [
+        "d98f0b508daab5688f66aadc413332e48b9aa1c4995610b5320b6f0d5a564cd1",
+        "42597e2c235258a43d11c0af6921c04546cc7ea20513aea7bc74c44a2d0fcafa"
+      ],
+      "hash": "e1aea29a055e34c18539a8322028a7b6ba63f712278169ad8f16569fc85d7fd9",
+      "nodes": 447,
+      "edges": 1148,
+      "reachable": 442,
+      "status": "eligible"
+    },
+    {
+      "id": "python-068-twitter-cli",
+      "source": "jackwener/twitter-cli@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/jackwener/twitter-cli/main/uv.lock",
+          "sha256": "4d35961e26459fa8a54e99b4df663b51085ae8b4d02a7c6fcecaee9bf641ca99"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/jackwener/twitter-cli/main/pyproject.toml",
+          "sha256": "a87c8184358b3d39933a99f4935374822329a2e4fd4e429aef17b9cecb28b7f7"
+        }
+      ],
+      "fingerprints": [
+        "4d35961e26459fa8a54e99b4df663b51085ae8b4d02a7c6fcecaee9bf641ca99",
+        "a87c8184358b3d39933a99f4935374822329a2e4fd4e429aef17b9cecb28b7f7"
+      ],
+      "hash": "0ba15b32262f11dfeea23e6ed7d46014af03f5187092de4b5f025bb39c909efb",
+      "nodes": 35,
+      "edges": 40,
+      "reachable": 33,
+      "status": "eligible"
+    },
+    {
+      "id": "python-071-readme-ai",
+      "source": "eli64s/readme-ai@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "poetry.lock",
+          "url": "https://raw.githubusercontent.com/eli64s/readme-ai/main/poetry.lock",
+          "sha256": "f1463fb6fef7f28dc561b46f20743c4a7007b6c9a5708477662a548d7914ad66"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/eli64s/readme-ai/main/pyproject.toml",
+          "sha256": "0424d24bd73f675f60e61ef6676d44d62132cb5551e0a84b6442ff526d14343c"
+        }
+      ],
+      "fingerprints": [
+        "f1463fb6fef7f28dc561b46f20743c4a7007b6c9a5708477662a548d7914ad66",
+        "0424d24bd73f675f60e61ef6676d44d62132cb5551e0a84b6442ff526d14343c"
+      ],
+      "hash": "d8297effa03c1038a446fc0b69707366f2a9e5706af923af936e8e04a68735c6",
+      "nodes": 42,
+      "edges": 67,
+      "reachable": 40,
+      "status": "eligible"
+    },
+    {
+      "id": "python-073-dooit",
+      "source": "dooit-org/dooit@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/dooit-org/dooit/main/uv.lock",
+          "sha256": "f726b241af8ff43c83ae7feea03720dff072dbc549d0b887b26d926a875a8316"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/dooit-org/dooit/main/pyproject.toml",
+          "sha256": "29952e4d4a0ab337ccd17a95c5a8b3fc00bfc6e8c8950ee3dac19c087b2734a6"
+        }
+      ],
+      "fingerprints": [
+        "f726b241af8ff43c83ae7feea03720dff072dbc549d0b887b26d926a875a8316",
+        "29952e4d4a0ab337ccd17a95c5a8b3fc00bfc6e8c8950ee3dac19c087b2734a6"
+      ],
+      "hash": "cd2620809c9147aa515547b69b3b57a7398811e6c92195cfc2dc5327e3504ddb",
+      "nodes": 26,
+      "edges": 34,
+      "reachable": 23,
+      "status": "eligible"
+    },
+    {
+      "id": "python-074-bagels",
+      "source": "EnhancedJax/Bagels@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/EnhancedJax/Bagels/main/uv.lock",
+          "sha256": "1ec209efdd7b5b0ecc1982ef463714f937143f7125a388fe977e6b60b1031929"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/EnhancedJax/Bagels/main/pyproject.toml",
+          "sha256": "b75f69c0a7da8a13364e7922ad294e0bc342069be4dfbda830eaf0918016abf4"
+        }
+      ],
+      "fingerprints": [
+        "1ec209efdd7b5b0ecc1982ef463714f937143f7125a388fe977e6b60b1031929",
+        "b75f69c0a7da8a13364e7922ad294e0bc342069be4dfbda830eaf0918016abf4"
+      ],
+      "hash": "68da595a2aadb8b97708cb005b3b51dd3f3d2624dd990088fa251d72f33d158b",
+      "nodes": 48,
+      "edges": 79,
+      "reachable": 46,
+      "status": "eligible"
+    },
+    {
+      "id": "python-076-xiaohongshu-cli",
+      "source": "jackwener/xiaohongshu-cli@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/jackwener/xiaohongshu-cli/main/uv.lock",
+          "sha256": "0ee8eef2bf187e6a2ac346e2934e96ff4a133b2702910018c4a72d26772729b2"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/jackwener/xiaohongshu-cli/main/pyproject.toml",
+          "sha256": "36d8d6b6b5dd4963298c487e29071b654b1544075a188528a7ac47cbf2c8757d"
+        }
+      ],
+      "fingerprints": [
+        "0ee8eef2bf187e6a2ac346e2934e96ff4a133b2702910018c4a72d26772729b2",
+        "36d8d6b6b5dd4963298c487e29071b654b1544075a188528a7ac47cbf2c8757d"
+      ],
+      "hash": "fa50a9575c4f175489c266861ea6fc9c681a66523437a4343db3872731848a30",
+      "nodes": 63,
+      "edges": 82,
+      "reachable": 61,
+      "status": "eligible"
+    },
+    {
+      "id": "python-081-watson",
+      "source": "jmaupetit/Watson@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/jmaupetit/Watson/main/uv.lock",
+          "sha256": "f4cfe52e69858b04bf350956a90c4da7921b5972b0f840854327adbd06a2d355"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/jmaupetit/Watson/main/pyproject.toml",
+          "sha256": "2eaa72a73efd2d1bfd89a32033a42fb5fd8bad2123858482116ff97a28f37fe7"
+        }
+      ],
+      "fingerprints": [
+        "f4cfe52e69858b04bf350956a90c4da7921b5972b0f840854327adbd06a2d355",
+        "2eaa72a73efd2d1bfd89a32033a42fb5fd8bad2123858482116ff97a28f37fe7"
+      ],
+      "hash": "6c98f84093402d727c1bb43ba4072c86bced8938fe77eff2d2e4f5d0412563ed",
+      "nodes": 15,
+      "edges": 16,
+      "reachable": 13,
+      "status": "eligible"
+    },
+    {
+      "id": "python-084-gflow-cli",
+      "source": "ffroliva/gflow-cli@develop",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/ffroliva/gflow-cli/develop/uv.lock",
+          "sha256": "80d688797e2db69df82a2723ecbc9586b6e0e5c3d3d6772387af7092ad2a3821"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/ffroliva/gflow-cli/develop/pyproject.toml",
+          "sha256": "813a948521bb288387b4b94642ffc69d2784aead74677b38df1d456f3e82c9b4"
+        }
+      ],
+      "fingerprints": [
+        "80d688797e2db69df82a2723ecbc9586b6e0e5c3d3d6772387af7092ad2a3821",
+        "813a948521bb288387b4b94642ffc69d2784aead74677b38df1d456f3e82c9b4"
+      ],
+      "hash": "d38539d849333ec081c54e48df1fed285388946f44d967f24b5b4412fc4a5a19",
+      "nodes": 123,
+      "edges": 221,
+      "reachable": 120,
+      "status": "eligible"
+    },
+    {
+      "id": "python-087-ade-cli",
+      "source": "landing-ai/ade-cli@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/landing-ai/ade-cli/main/uv.lock",
+          "sha256": "e13db229a506377bf83c60401f5dd491fa91742a79199a948c77bd93acecaa8d"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/landing-ai/ade-cli/main/pyproject.toml",
+          "sha256": "e3eb88380e5d54ba80540f6dfd07b7fcd25610b39c0a1a7e4a49098efef2d691"
+        }
+      ],
+      "fingerprints": [
+        "e13db229a506377bf83c60401f5dd491fa91742a79199a948c77bd93acecaa8d",
+        "e3eb88380e5d54ba80540f6dfd07b7fcd25610b39c0a1a7e4a49098efef2d691"
+      ],
+      "hash": "d7c85c7075af72c9a0db7e777e61de4a1eafa290e9148bb7a637ebb71a0ba005",
+      "nodes": 20,
+      "edges": 21,
+      "reachable": 18,
+      "status": "eligible"
+    },
+    {
+      "id": "python-088-boss-agent-cli",
+      "source": "can4hou6joeng4/boss-agent-cli@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/can4hou6joeng4/boss-agent-cli/master/uv.lock",
+          "sha256": "653f5b4b0c7f8e9336559246ba5b0794451f957bff765a4a896d73edb60b6e48"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/can4hou6joeng4/boss-agent-cli/master/pyproject.toml",
+          "sha256": "7ee9b4687c043d3124917b6ba6e1e43e18305a3007116ee1e6c3b39bdbaca009"
+        }
+      ],
+      "fingerprints": [
+        "653f5b4b0c7f8e9336559246ba5b0794451f957bff765a4a896d73edb60b6e48",
+        "7ee9b4687c043d3124917b6ba6e1e43e18305a3007116ee1e6c3b39bdbaca009"
+      ],
+      "hash": "8bc0ff35f65cdf97387777558ef352952d285f3e0122c1bcdc903ccda9bfa8c4",
+      "nodes": 98,
+      "edges": 151,
+      "reachable": 96,
+      "status": "eligible"
+    },
+    {
+      "id": "python-097-isd",
+      "source": "kainctl/isd@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/kainctl/isd/main/uv.lock",
+          "sha256": "f46fe3adcc643c054a0b2a030d3e8a9b6ae4684e01d451dc9fec8c6188570f45"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/kainctl/isd/main/pyproject.toml",
+          "sha256": "f5d729e0bb6c633905f2c947aced92a8f13b89d737b8f5b92811f6418de68b6e"
+        }
+      ],
+      "fingerprints": [
+        "f46fe3adcc643c054a0b2a030d3e8a9b6ae4684e01d451dc9fec8c6188570f45",
+        "f5d729e0bb6c633905f2c947aced92a8f13b89d737b8f5b92811f6418de68b6e"
+      ],
+      "hash": "58efcbc0e3fb4f67761be47e940f289b132d21e2f3fc49ddbe98268d010e4747",
+      "nodes": 22,
+      "edges": 30,
+      "reachable": 20,
+      "status": "eligible"
+    },
+    {
+      "id": "python-100-claude-code-tools",
+      "source": "pchalasani/claude-code-tools@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/pchalasani/claude-code-tools/main/uv.lock",
+          "sha256": "19446f72d62ad9cd0fd3948a91154ffd401e6d5f927a351dedf10834f9309c9b"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/pchalasani/claude-code-tools/main/pyproject.toml",
+          "sha256": "2e132944ec56e4e783f9c260c70053d79835079e3d02fdab4ee0541503d10ac6"
+        }
+      ],
+      "fingerprints": [
+        "19446f72d62ad9cd0fd3948a91154ffd401e6d5f927a351dedf10834f9309c9b",
+        "2e132944ec56e4e783f9c260c70053d79835079e3d02fdab4ee0541503d10ac6"
+      ],
+      "hash": "99b7960710b33dfbfd79ef275f68968207d8bd943f88f813a67326b4c5167448",
+      "nodes": 86,
+      "edges": 130,
+      "reachable": 84,
+      "status": "eligible"
+    },
+    {
+      "id": "python-111-getsploit",
+      "source": "vulnersCom/getsploit@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/vulnersCom/getsploit/master/uv.lock",
+          "sha256": "b140d38d516202a0591fe1c415974bcc44ff89f5b1892f2f835c3bde4b4fecb2"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/vulnersCom/getsploit/master/pyproject.toml",
+          "sha256": "a7a1e5c68228c98d389a7207a164a30bfb4cdde89cb4c5399a7b62750596c304"
+        }
+      ],
+      "fingerprints": [
+        "b140d38d516202a0591fe1c415974bcc44ff89f5b1892f2f835c3bde4b4fecb2",
+        "a7a1e5c68228c98d389a7207a164a30bfb4cdde89cb4c5399a7b62750596c304"
+      ],
+      "hash": "3e69a353559a25766670769c6478f44ab491656078e33e53fefa2162dcca7c12",
+      "nodes": 32,
+      "edges": 38,
+      "reachable": 30,
+      "status": "eligible"
+    },
+    {
+      "id": "python-113-recoverpy",
+      "source": "PabloLec/RecoverPy@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/PabloLec/RecoverPy/main/uv.lock",
+          "sha256": "95d5f752042df55c9d7a231ac3f3cd6df18ea72d1553b1a4a4d860fc6428a0f3"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/PabloLec/RecoverPy/main/pyproject.toml",
+          "sha256": "24ffca8737ce1dce974d3874c3db99d146717b21afda41e5130bdc077fc247ce"
+        }
+      ],
+      "fingerprints": [
+        "95d5f752042df55c9d7a231ac3f3cd6df18ea72d1553b1a4a4d860fc6428a0f3",
+        "24ffca8737ce1dce974d3874c3db99d146717b21afda41e5130bdc077fc247ce"
+      ],
+      "hash": "37cf7609cc327db32c0f3b31894f69b8046254c63a86d93261697e26a88cf763",
+      "nodes": 12,
+      "edges": 14,
+      "reachable": 10,
+      "status": "eligible"
+    },
+    {
+      "id": "python-115-bench",
+      "source": "frappe/bench@develop",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/frappe/bench/develop/uv.lock",
+          "sha256": "c63faf5f5b39ca6312363e28bf05d5cc0ef64692dfc7e964226e144ce3df5298"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/frappe/bench/develop/pyproject.toml",
+          "sha256": "257acc731e9ad389d747b7b34350bb6afd9b090d1c6dd82d0656e7238c055bf8"
+        }
+      ],
+      "fingerprints": [
+        "c63faf5f5b39ca6312363e28bf05d5cc0ef64692dfc7e964226e144ce3df5298",
+        "257acc731e9ad389d747b7b34350bb6afd9b090d1c6dd82d0656e7238c055bf8"
+      ],
+      "hash": "e6782ecc343d15457c8ec4691fa6eb87533f5052b1814d7727d939f14f36ab0d",
+      "nodes": 23,
+      "edges": 23,
+      "reachable": 20,
+      "status": "eligible"
+    },
+    {
+      "id": "python-116-jiratui",
+      "source": "whyisdifficult/jiratui@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/whyisdifficult/jiratui/main/uv.lock",
+          "sha256": "026e0fc377e6509f6d087f27ba61f724ee656b2c317bd424d6abcc1f6ae89a8a"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/whyisdifficult/jiratui/main/pyproject.toml",
+          "sha256": "ac70c9f09b6e5029a184124a354d5af3179e09ffd9f06ed52d0043eba636c09a"
+        }
+      ],
+      "fingerprints": [
+        "026e0fc377e6509f6d087f27ba61f724ee656b2c317bd424d6abcc1f6ae89a8a",
+        "ac70c9f09b6e5029a184124a354d5af3179e09ffd9f06ed52d0043eba636c09a"
+      ],
+      "hash": "dd926fe1b886e5791ad486f15f20d30c594839784e32cf1c04301f21e21c8c7c",
+      "nodes": 60,
+      "edges": 72,
+      "reachable": 58,
+      "status": "eligible"
+    },
+    {
+      "id": "python-121-riko",
+      "source": "nerevu/riko@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/nerevu/riko/main/uv.lock",
+          "sha256": "07e53f6f74e9f9f5c70073ab117cb2ba2c5a3788b5787afe0572c9ef10bf003d"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/nerevu/riko/main/pyproject.toml",
+          "sha256": "83f5597bbe17c205cb522b0852accfb6e364b9d62cb02bd272bc24a5408085c1"
+        }
+      ],
+      "fingerprints": [
+        "07e53f6f74e9f9f5c70073ab117cb2ba2c5a3788b5787afe0572c9ef10bf003d",
+        "83f5597bbe17c205cb522b0852accfb6e364b9d62cb02bd272bc24a5408085c1"
+      ],
+      "hash": "eb63f180b60550cb3d60867ab64fe2f11a0db2c0032f0d4b8f36797908d1d8af",
+      "nodes": 48,
+      "edges": 68,
+      "reachable": 46,
+      "status": "eligible"
+    },
+    {
+      "id": "python-123-connectonion",
+      "source": "openonion/connectonion@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/openonion/connectonion/main/uv.lock",
+          "sha256": "06b438525fc3a65bfc4c089f8b27aa498000f48ca82ab385732e42b03e2c56ad"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/openonion/connectonion/main/pyproject.toml",
+          "sha256": "17f304343206d5d3ac2a4ba93419c223fb9647cf60110c912eff3771110ce120"
+        }
+      ],
+      "fingerprints": [
+        "06b438525fc3a65bfc4c089f8b27aa498000f48ca82ab385732e42b03e2c56ad",
+        "17f304343206d5d3ac2a4ba93419c223fb9647cf60110c912eff3771110ce120"
+      ],
+      "hash": "347467e7f3f415325bb390881c34bb1e2313cff6e99aab964ad35713fa72a86e",
+      "nodes": 128,
+      "edges": 214,
+      "reachable": 124,
+      "status": "eligible"
+    },
+    {
+      "id": "python-129-transcribe-anything",
+      "source": "zackees/transcribe-anything@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/zackees/transcribe-anything/main/uv.lock",
+          "sha256": "e00a0ffdf207a5db6910a122d1a8b132c1dc4e9f9c33a47e69d99b28029a0e97"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/zackees/transcribe-anything/main/pyproject.toml",
+          "sha256": "4ebca7b8c717523e27e514c8909c91f20c8075f55c3f7410a8de7c767155c826"
+        }
+      ],
+      "fingerprints": [
+        "e00a0ffdf207a5db6910a122d1a8b132c1dc4e9f9c33a47e69d99b28029a0e97",
+        "4ebca7b8c717523e27e514c8909c91f20c8075f55c3f7410a8de7c767155c826"
+      ],
+      "hash": "cda52c1da84a7c66012f05d5dafcf53c2171776560a706b989f97a2db60754db",
+      "nodes": 109,
+      "edges": 161,
+      "reachable": 104,
+      "status": "eligible"
+    },
+    {
+      "id": "python-130-cronboard",
+      "source": "antoniorodr/cronboard@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/antoniorodr/cronboard/main/uv.lock",
+          "sha256": "e8b69464e8ece95bce99a39c19a1b9e9a949ed239501efa204a66ead4c38c94f"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/antoniorodr/cronboard/main/pyproject.toml",
+          "sha256": "9a550a9218e4cafb4e187082b44b60c648dbf63977ce371fb10bafad0df2d86c"
+        }
+      ],
+      "fingerprints": [
+        "e8b69464e8ece95bce99a39c19a1b9e9a949ed239501efa204a66ead4c38c94f",
+        "9a550a9218e4cafb4e187082b44b60c648dbf63977ce371fb10bafad0df2d86c"
+      ],
+      "hash": "b7d4b2db42c3e5c5f74a5ae728c4db37590c5f9faa399c0400f5dd38f25e1452",
+      "nodes": 27,
+      "edges": 34,
+      "reachable": 25,
+      "status": "eligible"
+    },
+    {
+      "id": "python-137-scansci-pdf",
+      "source": "Rimagination/scansci-pdf@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/Rimagination/scansci-pdf/main/uv.lock",
+          "sha256": "91e431339bcc4d630d070ebf0d01396205f758f79f083e268693c2475d540107"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/Rimagination/scansci-pdf/main/pyproject.toml",
+          "sha256": "d8e4754185f69567554df664e19691c189ed9bbbcf00ce2b8c1c20ebed5f1b25"
+        }
+      ],
+      "fingerprints": [
+        "91e431339bcc4d630d070ebf0d01396205f758f79f083e268693c2475d540107",
+        "d8e4754185f69567554df664e19691c189ed9bbbcf00ce2b8c1c20ebed5f1b25"
+      ],
+      "hash": "41cff746861aad97e11bea5bcb898551d7bc7cb4be18df3b0d01c805993422b7",
+      "nodes": 95,
+      "edges": 145,
+      "reachable": 93,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-001-loop-engineering",
+      "source": "cobusgreyling/loop-engineering@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/cobusgreyling/loop-engineering/main/package-lock.json",
+          "sha256": "c154b17f69c45253bc36b294509c390f9a945a2d91de301843487ca673d80787"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/cobusgreyling/loop-engineering/main/package.json",
+          "sha256": "65f45e2400e6e833f3ff1a54ab4de1b23c9c4973abbc065b874c28997412f242"
+        }
+      ],
+      "fingerprints": [
+        "c154b17f69c45253bc36b294509c390f9a945a2d91de301843487ca673d80787",
+        "65f45e2400e6e833f3ff1a54ab4de1b23c9c4973abbc065b874c28997412f242"
+      ],
+      "hash": "aa8041ad2782eef568c397320122b1fd17e51905caa03e565f3446a043544342",
+      "nodes": 7,
+      "edges": 6,
+      "reachable": 6,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-003-action-gh-release",
+      "source": "softprops/action-gh-release@master",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/softprops/action-gh-release/master/package-lock.json",
+          "sha256": "8d4a2c89810d48c9d7b4e2a4b5fa9e3c8a7c2b7b1403e625925d98dbfa06dbd4"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/softprops/action-gh-release/master/package.json",
+          "sha256": "f3983ac082f5c1c486a79578f0c24c2f032f01eadbfc6cdbb77dcafd6aaa0c3e"
+        }
+      ],
+      "fingerprints": [
+        "8d4a2c89810d48c9d7b4e2a4b5fa9e3c8a7c2b7b1403e625925d98dbfa06dbd4",
+        "f3983ac082f5c1c486a79578f0c24c2f032f01eadbfc6cdbb77dcafd6aaa0c3e"
+      ],
+      "hash": "108de31cdb4a6530dac90266d13731b4b58b39c1ee6991e2063b8e123a35cb76",
+      "nodes": 159,
+      "edges": 195,
+      "reachable": 158,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-006-actions-gh-pages",
+      "source": "peaceiris/actions-gh-pages@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/peaceiris/actions-gh-pages/main/package-lock.json",
+          "sha256": "d13e2c626bb1b61638af5de9fec5e7843e2c6df8033d49fefec50bddfbcad661"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/peaceiris/actions-gh-pages/main/package.json",
+          "sha256": "dedacb156be1afaf0d7e15623e33d564b0b51d789e40fd1f2197cc2adc690597"
+        }
+      ],
+      "fingerprints": [
+        "d13e2c626bb1b61638af5de9fec5e7843e2c6df8033d49fefec50bddfbcad661",
+        "dedacb156be1afaf0d7e15623e33d564b0b51d789e40fd1f2197cc2adc690597"
+      ],
+      "hash": "eaaed1d0ae8ab69934e0208e6e4702f93607e261864305faad3abe71106a49ed",
+      "nodes": 548,
+      "edges": 1062,
+      "reachable": 522,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-007-ftp-deploy-action",
+      "source": "SamKirkland/FTP-Deploy-Action@master",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/SamKirkland/FTP-Deploy-Action/master/package-lock.json",
+          "sha256": "5a09b89f21e2bb1fdf4c4f0ae775a7a0f2f9d5d30af36358670e9067ce5bf309"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/SamKirkland/FTP-Deploy-Action/master/package.json",
+          "sha256": "8ff35009ae64ad4f7bf39b6ca83fe4811b4905c2aa479932de81b2c5b3f8cd60"
+        }
+      ],
+      "fingerprints": [
+        "5a09b89f21e2bb1fdf4c4f0ae775a7a0f2f9d5d30af36358670e9067ce5bf309",
+        "8ff35009ae64ad4f7bf39b6ca83fe4811b4905c2aa479932de81b2c5b3f8cd60"
+      ],
+      "hash": "939f0834d3674ba50cc1e166123b1eae62722d317a80594700bf7ed053eed2c0",
+      "nodes": 427,
+      "edges": 864,
+      "reachable": 417,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-008-github-pages-deploy-action",
+      "source": "JamesIves/github-pages-deploy-action@dev",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/JamesIves/github-pages-deploy-action/dev/package-lock.json",
+          "sha256": "3f52fba5997e7a1fca68a3e4d9f38fdfa4ea3283e13b59ba65d0c1e2f455bd7f"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/JamesIves/github-pages-deploy-action/dev/package.json",
+          "sha256": "c206b6aeede5db5452fee31d03e8ec902a136ab979cb42768d51480403bee7df"
+        }
+      ],
+      "fingerprints": [
+        "3f52fba5997e7a1fca68a3e4d9f38fdfa4ea3283e13b59ba65d0c1e2f455bd7f",
+        "c206b6aeede5db5452fee31d03e8ec902a136ab979cb42768d51480403bee7df"
+      ],
+      "hash": "3d0cfb2a746be6227d77ec04fa0bb963d38f524a5b91ba6cdf8f181c36036745",
+      "nodes": 456,
+      "edges": 944,
+      "reachable": 433,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-009-paths-filter",
+      "source": "dorny/paths-filter@master",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/dorny/paths-filter/master/package-lock.json",
+          "sha256": "242eab4420e9cecda5bef846418a0c0c939f98352f26827c531cc9ea8d2a1812"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/dorny/paths-filter/master/package.json",
+          "sha256": "fac1cc79ff1bcaaab2633537dca2c7563c6339a48c2d3e2dde565a0185ced32c"
+        }
+      ],
+      "fingerprints": [
+        "242eab4420e9cecda5bef846418a0c0c939f98352f26827c531cc9ea8d2a1812",
+        "fac1cc79ff1bcaaab2633537dca2c7563c6339a48c2d3e2dde565a0185ced32c"
+      ],
+      "hash": "38e2b1e5a13b6fd60fc4afc1d1cae5baee40e44c14a8510136f9ddb492be2284",
+      "nodes": 560,
+      "edges": 1233,
+      "reachable": 527,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-011-setup-php",
+      "source": "shivammathur/setup-php@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/shivammathur/setup-php/main/package-lock.json",
+          "sha256": "488b18237a5889625efed026c04fa1b0f4143c1f3eaf82836a0532e3375aa378"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/shivammathur/setup-php/main/package.json",
+          "sha256": "bcbf0f738713e68f23166f13d7679d2acb43313fae1ef3165b1940c77198954f"
+        }
+      ],
+      "fingerprints": [
+        "488b18237a5889625efed026c04fa1b0f4143c1f3eaf82836a0532e3375aa378",
+        "bcbf0f738713e68f23166f13d7679d2acb43313fae1ef3165b1940c77198954f"
+      ],
+      "hash": "1dbb8f9cde4fb11706c2799cf71bbc02031045bd081e7d22746709f16cc1b969",
+      "nodes": 433,
+      "edges": 915,
+      "reachable": 423,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-015-run-gemini-cli",
+      "source": "google-github-actions/run-gemini-cli@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/google-github-actions/run-gemini-cli/main/package-lock.json",
+          "sha256": "f2b6b4b6bcac3352b283e9dc9f830d3c198ae279ad43147c8a46e988020a93f8"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/google-github-actions/run-gemini-cli/main/package.json",
+          "sha256": "a46421b84dc104ecaee97dbc1233b43d2f9a636fb461e67f2fac9357b33d3d56"
+        }
+      ],
+      "fingerprints": [
+        "f2b6b4b6bcac3352b283e9dc9f830d3c198ae279ad43147c8a46e988020a93f8",
+        "a46421b84dc104ecaee97dbc1233b43d2f9a636fb461e67f2fac9357b33d3d56"
+      ],
+      "hash": "0ad608e5be643751ada5d75e58870fcf14c391925b7cbc82804fe49d0357618a",
+      "nodes": 228,
+      "edges": 327,
+      "reachable": 224,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-016-wrangler-action",
+      "source": "cloudflare/wrangler-action@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/cloudflare/wrangler-action/main/package-lock.json",
+          "sha256": "1c0ccbe31b377cd42774d30ef3849d80f4686467a40cdb93c7e6c836691b6fbc"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/cloudflare/wrangler-action/main/package.json",
+          "sha256": "33303386cdc4c547d3d61531dce4a4b02789cd552b628b5ffa1e4e8ca9b6a86c"
+        }
+      ],
+      "fingerprints": [
+        "1c0ccbe31b377cd42774d30ef3849d80f4686467a40cdb93c7e6c836691b6fbc",
+        "33303386cdc4c547d3d61531dce4a4b02789cd552b628b5ffa1e4e8ca9b6a86c"
+      ],
+      "hash": "03c77fb7a7c95dc9b86e1f4246c46d10d31ff8d0277a1b39be481c0a7fd03704",
+      "nodes": 299,
+      "edges": 429,
+      "reachable": 291,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-017-setup-gcloud",
+      "source": "google-github-actions/setup-gcloud@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/google-github-actions/setup-gcloud/main/package-lock.json",
+          "sha256": "e32c8a8f2de556a1b403fe5893d31a999e685f919d53875a2156d89d5bbbde24"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/google-github-actions/setup-gcloud/main/package.json",
+          "sha256": "9d42aab4b9e661b659162c7e72cb3d462dac8ec9d3adb52ff7ebb25deb0800c2"
+        }
+      ],
+      "fingerprints": [
+        "e32c8a8f2de556a1b403fe5893d31a999e685f919d53875a2156d89d5bbbde24",
+        "9d42aab4b9e661b659162c7e72cb3d462dac8ec9d3adb52ff7ebb25deb0800c2"
+      ],
+      "hash": "83362f179616d437e5b761146ee39ff2e958f28d5636d73b3689f4791bc543f1",
+      "nodes": 163,
+      "edges": 247,
+      "reachable": 159,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-018-stepci",
+      "source": "stepci/stepci@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/stepci/stepci/main/package-lock.json",
+          "sha256": "3b4f2713e166f6100a5533852286237918daf966a80bee2cee90d1b49e22f0f2"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/stepci/stepci/main/package.json",
+          "sha256": "764a31157f4f77e3a60c8f3fdd440b0fe4559ad241a9cba83deaec948b6de994"
+        }
+      ],
+      "fingerprints": [
+        "3b4f2713e166f6100a5533852286237918daf966a80bee2cee90d1b49e22f0f2",
+        "764a31157f4f77e3a60c8f3fdd440b0fe4559ad241a9cba83deaec948b6de994"
+      ],
+      "hash": "69ad5a7c1b7fd338f4cabe682e9ef7528675870048e4251f304f105bda97ffd0",
+      "nodes": 399,
+      "edges": 642,
+      "reachable": 394,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-021-image-actions",
+      "source": "calibreapp/image-actions@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/calibreapp/image-actions/main/package-lock.json",
+          "sha256": "12f9cb43d31405d1af1d9bec7d040a47f4a58c019443739ea32dc60dfda9776d"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/calibreapp/image-actions/main/package.json",
+          "sha256": "731d93b573114e8e595b7c9eaa7a470ce062d058488d1cec95d27dfd2f2865cd"
+        }
+      ],
+      "fingerprints": [
+        "12f9cb43d31405d1af1d9bec7d040a47f4a58c019443739ea32dc60dfda9776d",
+        "731d93b573114e8e595b7c9eaa7a470ce062d058488d1cec95d27dfd2f2865cd"
+      ],
+      "hash": "39828a3ab358eac489accdab137fed5c8378fc0efeebded3822e1ea4b09260e1",
+      "nodes": 238,
+      "edges": 358,
+      "reachable": 230,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-024-auth",
+      "source": "google-github-actions/auth@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/google-github-actions/auth/main/package-lock.json",
+          "sha256": "7e9a09def429a527883384fcace75ebad0d9af1ada1ddac9667b36768bfa9616"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/google-github-actions/auth/main/package.json",
+          "sha256": "cccf02ae3027cf69bf16b06fc166db22a88f9caa04a5a15b852cc009a52a9fcd"
+        }
+      ],
+      "fingerprints": [
+        "7e9a09def429a527883384fcace75ebad0d9af1ada1ddac9667b36768bfa9616",
+        "cccf02ae3027cf69bf16b06fc166db22a88f9caa04a5a15b852cc009a52a9fcd"
+      ],
+      "hash": "2bbbb721d51210c953cdb80fa90836b84c20325802592866ef24e75a41c2daba",
+      "nodes": 158,
+      "edges": 233,
+      "reachable": 155,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-027-android-emulator-runner",
+      "source": "ReactiveCircus/android-emulator-runner@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/ReactiveCircus/android-emulator-runner/main/package-lock.json",
+          "sha256": "a03cb368816ff003fa179506b2936e27379111d4f9b3b910610573162a591f0c"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/ReactiveCircus/android-emulator-runner/main/package.json",
+          "sha256": "ae3568a7724c310cf41b7b632061b52b424c642cb0cb57639e84005fafe51608"
+        }
+      ],
+      "fingerprints": [
+        "a03cb368816ff003fa179506b2936e27379111d4f9b3b910610573162a591f0c",
+        "ae3568a7724c310cf41b7b632061b52b424c642cb0cb57639e84005fafe51608"
+      ],
+      "hash": "eefc174c15ed0370de9b120fdc94be80b287e0801feefb97ac39231b783dbcf7",
+      "nodes": 494,
+      "edges": 1184,
+      "reachable": 481,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-028-harden-runner",
+      "source": "step-security/harden-runner@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/step-security/harden-runner/main/package-lock.json",
+          "sha256": "45ddd1e7e98bb5790f778dbb845928f6a086c4fb0eed367fd9453641445b68d0"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/step-security/harden-runner/main/package.json",
+          "sha256": "760e7d718fe91251466904321839d3b3fb8dddd84ad489acc614b309bbf5fdd9"
+        }
+      ],
+      "fingerprints": [
+        "45ddd1e7e98bb5790f778dbb845928f6a086c4fb0eed367fd9453641445b68d0",
+        "760e7d718fe91251466904321839d3b3fb8dddd84ad489acc614b309bbf5fdd9"
+      ],
+      "hash": "c0c6746a6380a636bdf547de77f1a581c74426426c0b84f1f04f63aa990b0630",
+      "nodes": 620,
+      "edges": 1283,
+      "reachable": 504,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-029-add-and-commit",
+      "source": "EndBug/add-and-commit@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/EndBug/add-and-commit/main/package-lock.json",
+          "sha256": "8b60393b4e41bb7ea84a47549ad92ec7913c68bdd7fd512a559c4d986f5a5e17"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/EndBug/add-and-commit/main/package.json",
+          "sha256": "94ad38bed6c3ec90f6b2b004e5bf31cbdffc0bf5ffb2a7129a08f77eb0108222"
+        }
+      ],
+      "fingerprints": [
+        "8b60393b4e41bb7ea84a47549ad92ec7913c68bdd7fd512a559c4d986f5a5e17",
+        "94ad38bed6c3ec90f6b2b004e5bf31cbdffc0bf5ffb2a7129a08f77eb0108222"
+      ],
+      "hash": "c89707a6cace8731a47034a924914c431781fcd8d9702813d0f544d585932a01",
+      "nodes": 623,
+      "edges": 1175,
+      "reachable": 577,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-030-test-reporter",
+      "source": "dorny/test-reporter@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/dorny/test-reporter/main/package-lock.json",
+          "sha256": "edbc0b40b25151ae1baa3d374a8199c7634a9beeb07cf839ec1ed828de5d3755"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/dorny/test-reporter/main/package.json",
+          "sha256": "1b84dd03a816b14dc6115cc0082d99e09653ad5981ffbf36271d82bfb8f26d35"
+        }
+      ],
+      "fingerprints": [
+        "edbc0b40b25151ae1baa3d374a8199c7634a9beeb07cf839ec1ed828de5d3755",
+        "1b84dd03a816b14dc6115cc0082d99e09653ad5981ffbf36271d82bfb8f26d35"
+      ],
+      "hash": "da0c9860bc91051e61b2280ec241ee7bc80d0de451330c4b0e1c3d1618c7f400",
+      "nodes": 645,
+      "edges": 1494,
+      "reachable": 602,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-034-goreleaser-action",
+      "source": "goreleaser/goreleaser-action@master",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/goreleaser/goreleaser-action/master/package-lock.json",
+          "sha256": "cf9e92bb0630d8bc2c7816e82dad3fb1d6a7c92726b4eaeb9ca9e5e9833b239f"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/goreleaser/goreleaser-action/master/package.json",
+          "sha256": "09c8345c9f61cdcff727c4f8d56e995e33282cda87e171df1954c2b23cf7392a"
+        }
+      ],
+      "fingerprints": [
+        "cf9e92bb0630d8bc2c7816e82dad3fb1d6a7c92726b4eaeb9ca9e5e9833b239f",
+        "09c8345c9f61cdcff727c4f8d56e995e33282cda87e171df1954c2b23cf7392a"
+      ],
+      "hash": "5c2d0547b13a7c0287b95a681e0aecc2405405db1ae12f2bf5dec99863899f96",
+      "nodes": 436,
+      "edges": 913,
+      "reachable": 414,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-038-osmosfeed",
+      "source": "osmoscraft/osmosfeed@master",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/osmoscraft/osmosfeed/master/package-lock.json",
+          "sha256": "3a97cc153b9adf7ab65aee37533ece6cedca705e5c7c63228bfbc874b3b31a83"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/osmoscraft/osmosfeed/master/package.json",
+          "sha256": "4d8156fcdda7b0c4f22ce2cdb78901d3598587dbae3dea5d1deb36de789d63d4"
+        }
+      ],
+      "fingerprints": [
+        "3a97cc153b9adf7ab65aee37533ece6cedca705e5c7c63228bfbc874b3b31a83",
+        "4d8156fcdda7b0c4f22ce2cdb78901d3598587dbae3dea5d1deb36de789d63d4"
+      ],
+      "hash": "e5573811156994ea3a89f813648251fca4bcc02dfb71d151b2a5e735e09c038c",
+      "nodes": 99,
+      "edges": 221,
+      "reachable": 98,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-042-release-changelog-builder-acti",
+      "source": "mikepenz/release-changelog-builder-action@develop",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/mikepenz/release-changelog-builder-action/develop/package-lock.json",
+          "sha256": "28cab7a60017c4e4b95cd1bf2c2a7cb0be4527a23e58c8b7536fc1da317f67b2"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/mikepenz/release-changelog-builder-action/develop/package.json",
+          "sha256": "c8940e64351468670388729819d7612446d47a208e88b5458cf0a7a21abb9146"
+        }
+      ],
+      "fingerprints": [
+        "28cab7a60017c4e4b95cd1bf2c2a7cb0be4527a23e58c8b7536fc1da317f67b2",
+        "c8940e64351468670388729819d7612446d47a208e88b5458cf0a7a21abb9146"
+      ],
+      "hash": "389777efa8dfed36cb4ed4ad3af6594b359a237c98eb1d6d82a2a95a0de5a19c",
+      "nodes": 398,
+      "edges": 835,
+      "reachable": 390,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-043-github-breakout",
+      "source": "cyprieng/github-breakout@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/cyprieng/github-breakout/main/package-lock.json",
+          "sha256": "dd0cdc3a249556bbc324872745f81e2b222f5220d3b567c09d75ecfb26274165"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/cyprieng/github-breakout/main/package.json",
+          "sha256": "4defae5cfe4aba78f9cd39eced76593fa7208b947a1312f00ed84dee71d4cdba"
+        }
+      ],
+      "fingerprints": [
+        "dd0cdc3a249556bbc324872745f81e2b222f5220d3b567c09d75ecfb26274165",
+        "4defae5cfe4aba78f9cd39eced76593fa7208b947a1312f00ed84dee71d4cdba"
+      ],
+      "hash": "8dfcaf12d516ed4b6e6aefb01895c74fb1752636f14fe1cfb0fa855ec88122e8",
+      "nodes": 153,
+      "edges": 221,
+      "reachable": 145,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-049-metaharness",
+      "source": "ruvnet/metaharness@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/ruvnet/metaharness/main/package-lock.json",
+          "sha256": "744307dca23dd92402c8e09cf37e2fb55a94ff866a4d38ed7250d0bd21171602"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/ruvnet/metaharness/main/package.json",
+          "sha256": "9a4b1b85fc981212e47526e8266c3d51fc95cf48768dc16e070f75ad09dfeb3c"
+        }
+      ],
+      "fingerprints": [
+        "744307dca23dd92402c8e09cf37e2fb55a94ff866a4d38ed7250d0bd21171602",
+        "9a4b1b85fc981212e47526e8266c3d51fc95cf48768dc16e070f75ad09dfeb3c"
+      ],
+      "hash": "10a30bd355b23a61794ab8da53139241fbaad478e39f5431e0cab20c5151e836",
+      "nodes": 519,
+      "edges": 1244,
+      "reachable": 511,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-051-github-local-actions",
+      "source": "SanjulaGanepola/github-local-actions@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/SanjulaGanepola/github-local-actions/main/package-lock.json",
+          "sha256": "e06f2c79099ef3b2d1972d8cfaa65ec2117f7614a9b0651992378d94e433e687"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/SanjulaGanepola/github-local-actions/main/package.json",
+          "sha256": "e9a84149242c0403f3e317e7a277ea40ca01be769305c57b8496230e50dba50e"
+        }
+      ],
+      "fingerprints": [
+        "e06f2c79099ef3b2d1972d8cfaa65ec2117f7614a9b0651992378d94e433e687",
+        "e9a84149242c0403f3e317e7a277ea40ca01be769305c57b8496230e50dba50e"
+      ],
+      "hash": "7d1b9bb05861f79edc7e8b56984a107b148b4a81555d3f41e6d2c1fa4e88d104",
+      "nodes": 260,
+      "edges": 424,
+      "reachable": 254,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-055-github-tag-action",
+      "source": "mathieudutour/github-tag-action@master",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/mathieudutour/github-tag-action/master/package-lock.json",
+          "sha256": "cccc6e564a751f7ed194cbb390c73dcb7f7310ce0d70e540b911f95a65383e0c"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/mathieudutour/github-tag-action/master/package.json",
+          "sha256": "2c0b6d0ab83c8bb543f8a2380588d779a7aba3d4a69d1f7074dc9df8ab05efbd"
+        }
+      ],
+      "fingerprints": [
+        "cccc6e564a751f7ed194cbb390c73dcb7f7310ce0d70e540b911f95a65383e0c",
+        "2c0b6d0ab83c8bb543f8a2380588d779a7aba3d4a69d1f7074dc9df8ab05efbd"
+      ],
+      "hash": "6cc43c343f14910e33564710e753f5717095f0de3a6385292e5b7332f5d73692",
+      "nodes": 383,
+      "edges": 780,
+      "reachable": 373,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-058-ssh-key-action",
+      "source": "shimataro/ssh-key-action@v2",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/shimataro/ssh-key-action/v2/package-lock.json",
+          "sha256": "f5b27e714f53afd740438f7af2c8cf0925bb008eed9f9c61832be3bf4a026c3b"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/shimataro/ssh-key-action/v2/package.json",
+          "sha256": "7646899649bb55019d0d21770690c6d5a246185122e3d3738e2e57af966b6e8b"
+        }
+      ],
+      "fingerprints": [
+        "f5b27e714f53afd740438f7af2c8cf0925bb008eed9f9c61832be3bf4a026c3b",
+        "7646899649bb55019d0d21770690c6d5a246185122e3d3738e2e57af966b6e8b"
+      ],
+      "hash": "d4a84e65846b7ddedb7fd91130179a755a8423ed2d64357cc8e1a4a7b57e6621",
+      "nodes": 393,
+      "edges": 785,
+      "reachable": 380,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-059-deploy-cloudrun",
+      "source": "google-github-actions/deploy-cloudrun@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/google-github-actions/deploy-cloudrun/main/package-lock.json",
+          "sha256": "3b38879da0bc90ef6e3d7c2a0f5c9802f705fc855fc66ff2fc5b3cda24ba31d4"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/google-github-actions/deploy-cloudrun/main/package.json",
+          "sha256": "2cad7c048c4469993a43d8ae5461dc31ec583d16a290760c8ab16ebcc9a6db3f"
+        }
+      ],
+      "fingerprints": [
+        "3b38879da0bc90ef6e3d7c2a0f5c9802f705fc855fc66ff2fc5b3cda24ba31d4",
+        "2cad7c048c4469993a43d8ae5461dc31ec583d16a290760c8ab16ebcc9a6db3f"
+      ],
+      "hash": "69013b3dcef213b91693167514b483cb0f8a17321f6eb8a2db49c089cf0c9070",
+      "nodes": 206,
+      "edges": 324,
+      "reachable": 202,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-061-branch-deploy",
+      "source": "github/branch-deploy@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/github/branch-deploy/main/package-lock.json",
+          "sha256": "a7369da24d2eb4a852773d2e43433295bad14a177cfb9305a36aaebdc9172ded"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/github/branch-deploy/main/package.json",
+          "sha256": "c0ae620867bf66763dc02f2234c96fe2a522ff0fc48c2fb49ae30c8fbb15ce7f"
+        }
+      ],
+      "fingerprints": [
+        "a7369da24d2eb4a852773d2e43433295bad14a177cfb9305a36aaebdc9172ded",
+        "c0ae620867bf66763dc02f2234c96fe2a522ff0fc48c2fb49ae30c8fbb15ce7f"
+      ],
+      "hash": "7128b447fece4485cdef1037159ebb9470d3b6ab4509f81a9ada9e3e4e50d9bb",
+      "nodes": 29,
+      "edges": 47,
+      "reachable": 28,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-062-login",
+      "source": "Azure/login@master",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/Azure/login/master/package-lock.json",
+          "sha256": "d2c9547c4153895c6caff9f93a6551f8fef759692f8125b09b7beb8293a82ba1"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/Azure/login/master/package.json",
+          "sha256": "49c4a95118f1b4dc5107d5a68631a428ca419ebd23cd9c326a59ecde884aa05f"
+        }
+      ],
+      "fingerprints": [
+        "d2c9547c4153895c6caff9f93a6551f8fef759692f8125b09b7beb8293a82ba1",
+        "49c4a95118f1b4dc5107d5a68631a428ca419ebd23cd9c326a59ecde884aa05f"
+      ],
+      "hash": "66c3425da64b300e7574ea30ef6802ff4a3db392342ff49d796dfa3d2b83e3d1",
+      "nodes": 290,
+      "edges": 639,
+      "reachable": 287,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-065-nextjs-github-pages",
+      "source": "gregrickaby/nextjs-github-pages@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/gregrickaby/nextjs-github-pages/main/package-lock.json",
+          "sha256": "e5ff480856c7f4c07606abb96549a7fcad6af41e4d9c6cc42cc61fe862d2d356"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/gregrickaby/nextjs-github-pages/main/package.json",
+          "sha256": "a2b741dcc19f52a5a12b65449685a5e1249c3bca5d1702165e44e964ed5a4a42"
+        }
+      ],
+      "fingerprints": [
+        "e5ff480856c7f4c07606abb96549a7fcad6af41e4d9c6cc42cc61fe862d2d356",
+        "a2b741dcc19f52a5a12b65449685a5e1249c3bca5d1702165e44e964ed5a4a42"
+      ],
+      "hash": "1ddbc2d941fd6d3d2aa37c785d81b8b66a17611e83b18be0792ba2eca09ea8be",
+      "nodes": 460,
+      "edges": 957,
+      "reachable": 452,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-066-jest-coverage-report-action",
+      "source": "ArtiomTr/jest-coverage-report-action@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/ArtiomTr/jest-coverage-report-action/main/package-lock.json",
+          "sha256": "3e373412c67c9dd7af0c813f961160eee5994acb357fc7a37f03d3654b52364e"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/ArtiomTr/jest-coverage-report-action/main/package.json",
+          "sha256": "4f0cfc0ad0c89ae7784878a0d9193d15357b09c345604e7cabe99afa8e095f3e"
+        }
+      ],
+      "fingerprints": [
+        "3e373412c67c9dd7af0c813f961160eee5994acb357fc7a37f03d3654b52364e",
+        "4f0cfc0ad0c89ae7784878a0d9193d15357b09c345604e7cabe99afa8e095f3e"
+      ],
+      "hash": "9211b81e46cbed54e8fbcbb9c8411da2fed414ff0cfb86be24175bcf0299edf6",
+      "nodes": 524,
+      "edges": 1002,
+      "reachable": 490,
+      "status": "eligible"
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "go-003-cli",
+      "source": "urfave/cli@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "go-010-plandex",
+      "source": "plandex-ai/plandex@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "go-023-textql",
+      "source": "dinedal/textql@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "go-030-term.everything",
+      "source": "mmulet/term.everything@main",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "go-039-cli",
+      "source": "docker/cli@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "go-043-ponzu",
+      "source": "ponzu-cms/ponzu@master",
+      "ecosystem": "go",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "rust-001-pake",
+      "source": "tw93/Pake@main",
+      "ecosystem": "rust",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "rust-003-codewhale",
+      "source": "codewhale-hq/Codewhale@main",
+      "ecosystem": "rust",
+      "generator": "syft",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "rust-004-dbx",
+      "source": "t8y2/dbx@main",
+      "ecosystem": "rust",
+      "generator": "syft",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "rust-007-xerj",
+      "source": "xerj-org/xerj@main",
+      "ecosystem": "rust",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "rust-008-jcode",
+      "source": "1jehuang/jcode@master",
+      "ecosystem": "rust",
+      "generator": "syft",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "rust-019-nasiko",
+      "source": "Nasiko-Labs/nasiko@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "rust-023-claurst",
+      "source": "Kuberwastaken/claurst@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "rust-027-trippy",
+      "source": "fujiapple852/trippy@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "rust-029-skills-manager",
+      "source": "xingkongliang/skills-manager@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "rust-030-fast-anything",
+      "source": "EL4CTEO/fast-anything@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "rust-032-code2prompt",
+      "source": "mufeedvh/code2prompt@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "rust-033-sd",
+      "source": "chmln/sd@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "rust-035-spotify-player",
+      "source": "aome510/spotify-player@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "rust-037-ludusavi",
+      "source": "mtkennerly/ludusavi@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "rust-038-jscpd",
+      "source": "kucherenko/jscpd@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "rust-041-helix-db",
+      "source": "HelixDB/helix-db@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "rust-044-maka",
+      "source": "apache/maka@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "rust-046-fallow",
+      "source": "fallow-rs/fallow@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "rust-049-terminal-browser",
+      "source": "zenbu-labs/terminal-browser@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "rust-050-mirrord",
+      "source": "metalbear-co/mirrord@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "rust-055-restate",
+      "source": "restatedev/restate@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "rust-059-zvec-grep",
+      "source": "zvec-ai/zvec-grep@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "rust-060-typos",
+      "source": "crate-ci/typos@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "rust-061-git-branchless",
+      "source": "arxanas/git-branchless@master",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "rust-062-hatchzip",
+      "source": "xevrion/hatchzip@main",
+      "ecosystem": "rust",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "python-001-sherlock",
+      "source": "sherlock-project/sherlock@master",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-002-agent-reach",
+      "source": "Panniantong/Agent-Reach@main",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-003-aider",
+      "source": "Aider-AI/aider@main",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-004-ifixai",
+      "source": "ifixai-ai/iFixAi@main",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-006-cheat.sh",
+      "source": "chubin/cheat.sh@master",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-007-cli",
+      "source": "httpie/cli@master",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-008-claude-code-templates",
+      "source": "davila7/claude-code-templates@main",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-009-moneyprinterv2",
+      "source": "FujiwaraChoki/MoneyPrinterV2@main",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-010-tqdm",
+      "source": "tqdm/tqdm@master",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-011-python-fire",
+      "source": "google/python-fire@master",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-015-shell-gpt",
+      "source": "TheR1D/shell_gpt@main",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-018-f-ck-data-brokers",
+      "source": "gary23w/f-ck_data_brokers@main",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-019-soup",
+      "source": "MakazhanAlpamys/Soup@main",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-021-q",
+      "source": "harelba/q@master",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-022-visidata",
+      "source": "saulpw/visidata@develop",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-023-awesome-agentic-ai-zh",
+      "source": "WenyuChiou/awesome-agentic-ai-zh@main",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-024-http-prompt",
+      "source": "httpie/http-prompt@master",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-026-jc",
+      "source": "kellyjonbrazil/jc@master",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-027-all-uncensored-ai",
+      "source": "51bodila/all-uncensored-ai@main",
+      "ecosystem": "python",
+      "generator": "syft",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-029-gitsome",
+      "source": "donnemartin/gitsome@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-031-buku",
+      "source": "jarun/buku@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-032-isort",
+      "source": "PyCQA/isort@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "python-035-ngxtop",
+      "source": "lebinh/ngxtop@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-036-ouroboros",
+      "source": "Q00/ouroboros@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "python-037-gpt-image2-skill",
+      "source": "wuyoscar/GPT-Image2-Skill@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-038-alive-progress",
+      "source": "rsalmei/alive-progress@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-039-dev-setup",
+      "source": "donnemartin/dev-setup@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-040-httpstat",
+      "source": "reorx/httpstat@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "python-041-legit",
+      "source": "frostming/legit@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-043-aliens-eye",
+      "source": "arxhr007/Aliens_eye@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-044-saws",
+      "source": "donnemartin/saws@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-046-s-tui",
+      "source": "amanusk/s-tui@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-048-s3cmd",
+      "source": "s3tools/s3cmd@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-049-codex-keysmith",
+      "source": "Jia-Ethan/codex-keysmith@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-050-asitop",
+      "source": "tlkh/asitop@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-051-tmuxp",
+      "source": "tmux-python/tmuxp@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "python-054-haxor-news",
+      "source": "donnemartin/haxor-news@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-056-tox",
+      "source": "tox-dev/tox@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-057-schemathesis",
+      "source": "schemathesis/schemathesis@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-058-harness-anything",
+      "source": "yb2460/harness-anything@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-059-claude-codex-bridge",
+      "source": "SeemSeam/claude_codex_bridge@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-060-bullet",
+      "source": "bchao1/bullet@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-061-ddgr",
+      "source": "jarun/ddgr@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-062-doitlive",
+      "source": "sloria/doitlive@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-063-ytmdl",
+      "source": "deepjyoti30/ytmdl@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-064-kb",
+      "source": "gnebbia/kb@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-066-harbor",
+      "source": "av/harbor@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "python-067-archivy",
+      "source": "archivy/archivy@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-069-pg-activity",
+      "source": "dalibo/pg_activity@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-070-fuxi",
+      "source": "fuxicodex/Fuxi@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-072-yq",
+      "source": "kislyuk/yq@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-075-aeneas",
+      "source": "readbeyond/aeneas@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-077-awesome-cli-apps-in-a-csv",
+      "source": "toolleeo/awesome-cli-apps-in-a-csv@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-078-semantra-python",
+      "source": "freedmand/semantra-python@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-079-gtts",
+      "source": "pndurette/gTTS@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-080-rasterio",
+      "source": "rasterio/rasterio@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-082-refurb",
+      "source": "dosisod/refurb@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-083-grok-register",
+      "source": "AaronL725/grok-register@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-085-sclack",
+      "source": "haskellcamargo/sclack@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-086-claude-real-video",
+      "source": "HUANGCHIHHUNGLeo/claude-real-video@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-089-dulus",
+      "source": "KevRojo/Dulus@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-090-letsfg",
+      "source": "LetsFG/LetsFG@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-091-instill-core",
+      "source": "instill-ai/instill-core@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-092-radian",
+      "source": "randy3k/radian@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-093-sqlite-utils",
+      "source": "simonw/sqlite-utils@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-094-fastsdcpu",
+      "source": "rupeshs/fastsdcpu@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-095-dronesploit",
+      "source": "dronesploit/dronesploit@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-096-glom",
+      "source": "mahmoud/glom@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-098-doit",
+      "source": "pydoit/doit@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-099-radon",
+      "source": "rubik/radon@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "python-101-corecoder",
+      "source": "he-yufeng/CoreCoder@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-102-pyinquirer",
+      "source": "CITGuru/PyInquirer@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-103-gita",
+      "source": "nosarthur/gita@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-104-gitless",
+      "source": "gitless-vcs/gitless@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-105-longhorizon-harness",
+      "source": "AMAP-ML/LongHorizon-Harness@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-106-vdirsyncer",
+      "source": "pimutils/vdirsyncer@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-107-fsociety",
+      "source": "fsociety-team/fsociety@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-108-manage-fastapi",
+      "source": "ycd/manage-fastapi@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-109-socialscan",
+      "source": "iojw/socialscan@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-110-video-to-ascii",
+      "source": "joelibaceta/video-to-ascii@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-112-yt-fts",
+      "source": "NotJoeMartinez/yt-fts@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-114-bilix",
+      "source": "HFrost0/bilix@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-117-bub",
+      "source": "bubbuild/bub@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "python-118-subsai",
+      "source": "absadiki/subsai@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-119-rkn-block-checker",
+      "source": "MayersScott/rkn-block-checker@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-120-moondownloader",
+      "source": "LeyckerS/moondownloader@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-122-wordops",
+      "source": "WordOps/WordOps@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-124-adobe-packager",
+      "source": "Drovosek01/adobe-packager@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-125-phonego",
+      "source": "HKUDS/PhoneGo@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-126-geo-optimizer-skill",
+      "source": "Auriti-Labs/geo-optimizer-skill@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-127-pyp",
+      "source": "hauntsaninja/pyp@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-128-elodie",
+      "source": "jmathai/elodie@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-131-whipper",
+      "source": "whipper-team/whipper@develop",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-132-mssql-cli",
+      "source": "dbcli/mssql-cli@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-133-epr",
+      "source": "wustho/epr@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "Under four unique reachable URLs"
+    },
+    {
+      "id": "python-134-s4cmd",
+      "source": "bloomreach/s4cmd@master",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-135-gorilla-cli",
+      "source": "gorilla-llm/gorilla-cli@main",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-136-mov-cli",
+      "source": "mov-cli/mov-cli@v4",
+      "ecosystem": "python",
+      "generator": "trivy",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-000-full-stack-fastapi-template",
+      "source": "fastapi/full-stack-fastapi-template@master",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-002-snk",
+      "source": "Platane/snk@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-004-danger-js",
+      "source": "danger/danger-js@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-005-build-push-action",
+      "source": "docker/build-push-action@master",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-010-ts-nextjs-tailwind-starter",
+      "source": "theodorusclarence/ts-nextjs-tailwind-starter@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-012-terraform-aws-github-runner",
+      "source": "github-aws-runners/terraform-aws-github-runner@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-013-changed-files",
+      "source": "tj-actions/changed-files@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-014-typescript-action",
+      "source": "actions/typescript-action@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "npm-019-openqodex",
+      "source": "openqodex/openqodex@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-020-tauri-action",
+      "source": "tauri-apps/tauri-action@dev",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-022-actions-hugo",
+      "source": "peaceiris/actions-hugo@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "npm-023-login-action",
+      "source": "docker/login-action@master",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-025-setup-buildx-action",
+      "source": "docker/setup-buildx-action@master",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-026-action-setup",
+      "source": "pnpm/action-setup@master",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-031-metadata-action",
+      "source": "docker/metadata-action@master",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-032-actions",
+      "source": "r-lib/actions@v2-branch",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-033-ai-codereviewer",
+      "source": "villesau/ai-codereviewer@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-035-expo-github-action",
+      "source": "expo/expo-github-action@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-036-node-typescript-koa-rest",
+      "source": "javieraviles/node-typescript-koa-rest@master",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "npm-037-next-starter",
+      "source": "Skolaczk/next-starter@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "Inventory generation failed"
+    },
+    {
+      "id": "npm-039-cancel-workflow-action",
+      "source": "styfle/cancel-workflow-action@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-040-angular-cli-ghpages",
+      "source": "angular-schule/angular-cli-ghpages@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-041-changelogithub",
+      "source": "made-in-common/changelogithub@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-044-aislop",
+      "source": "scanaislop/aislop@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-045-local-ci",
+      "source": "redwoodjs/local-ci@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-046-action-hosting-deploy",
+      "source": "FirebaseExtended/action-hosting-deploy@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "npm-047-electron-app",
+      "source": "daltonmenezes/electron-app@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-048-electron-shadcn",
+      "source": "LuanRoger/electron-shadcn@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "npm-050-expo-react-native-cicd",
+      "source": "TanayK07/expo-react-native-cicd@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-052-vercel-action",
+      "source": "amondnet/vercel-action@master",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-053-feedme",
+      "source": "Seanium/FeedMe@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-054-setup-bun",
+      "source": "oven-sh/setup-bun@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-056-nextjs-prisma-boilerplate",
+      "source": "nemanjam/nextjs-prisma-boilerplate@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-057-actions-up",
+      "source": "azat-io/actions-up@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-060-setup-qemu-action",
+      "source": "docker/setup-qemu-action@master",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-063-github-action",
+      "source": "renovatebot/github-action@main",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-064-install-qt-action",
+      "source": "jurplel/install-qt-action@master",
+      "ecosystem": "npm",
+      "generator": "cyclonedx-npm",
+      "status": "HTTP Error 404: Not Found"
+    }
+  ],
+  "protocol": "a5b675d4a8f6914c087eccc06bd88a7c7d79a6ba552940a469208076bc1909f4",
+  "pool": "f688b3b66a05ab162b2f381523ea0cc9d71c6f6f051979c1f4eceec1024e2d66",
+  "trivy": "e9f115fe62504938cabe510c16f2a0b0e960460213c23f06cddbae9ef9afeeaf",
+  "syft": "6366744e9178dfdd1be0509e847f8823c08643d12f01add9ecbef005612ed2ff",
+  "npm_lock": "ab23274a9f291eea69c1c4744970ed54e14fb5e3e0d2161b1a626b676f9bd8a6"
+}

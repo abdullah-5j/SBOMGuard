@@ -1,0 +1,46 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "module-a-root",
+      "name": "module-a",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/module-a@1.0.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "module-a-feature",
+      "name": "feature-a",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/feature-a@1.0.0",
+      "group": "com.example"
+    },
+    {
+      "type": "library",
+      "bom-ref": "module-a-dep",
+      "name": "util-a",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/util-a@1.0.0",
+      "group": "com.example"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "module-a-feature",
+      "dependsOn": [
+        "module-a-dep"
+      ]
+    },
+    {
+      "ref": "module-a-root",
+      "dependsOn": [
+        "module-a-feature"
+      ]
+    }
+  ]
+}

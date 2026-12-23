@@ -1,0 +1,119 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:c0dc95b0-5e50-4051-9dd7-61b08e270201",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-21T21:18:48Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "supplier": {
+            "name": "Interlynk",
+            "url": [
+              "https://interlynk.io"
+            ],
+            "contact": [
+              {
+                "email": "support@interlynk.io"
+              }
+            ]
+          },
+          "name": "sbomasm",
+          "version": "v2.1.3",
+          "description": "Assembler \u0026 Editor for your sboms",
+          "licenses": [
+            {
+              "license": {
+                "id": "Apache-2.0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "app@1.0.0",
+      "type": "application",
+      "name": "app",
+      "version": "1.0.0"
+    },
+    "licenses": [
+      {
+        "license": {
+          "id": "CC0-1.0"
+        }
+      }
+    ]
+  },
+  "components": [
+    {
+      "bom-ref": "pkg:maven/com.example/module-a@1.0.0",
+      "type": "application",
+      "name": "module-a",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/module-a@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.example/module-b@1.0.0",
+      "type": "application",
+      "name": "module-b",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/module-b@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.example/bridge@1.0.0",
+      "type": "library",
+      "group": "com.example",
+      "name": "bridge",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/bridge@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.example/util-a@1.0.0",
+      "type": "library",
+      "group": "com.example",
+      "name": "util-a",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/util-a@1.0.0"
+    },
+    {
+      "bom-ref": "pkg:maven/com.example/util-b@1.0.0",
+      "type": "library",
+      "group": "com.example",
+      "name": "util-b",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/util-b@1.0.0"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:maven/com.example/bridge@1.0.0",
+      "dependsOn": [
+        "pkg:maven/com.example/util-a@1.0.0",
+        "pkg:maven/com.example/util-b@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.example/module-a@1.0.0",
+      "dependsOn": [
+        "pkg:maven/com.example/bridge@1.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.example/module-b@1.0.0",
+      "dependsOn": [
+        "pkg:maven/com.example/bridge@1.0.0"
+      ]
+    },
+    {
+      "ref": "app@1.0.0",
+      "dependsOn": [
+        "pkg:maven/com.example/module-a@1.0.0",
+        "pkg:maven/com.example/module-b@1.0.0"
+      ]
+    }
+  ]
+}

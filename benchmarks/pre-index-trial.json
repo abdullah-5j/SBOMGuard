@@ -1,0 +1,109 @@
+{
+  "version": "sbomguard 0.1.0-rc.1",
+  "binary_sha256": "807b2d52da1376736a9b91c7c968f7a2523763c5a9d85fb97d056115f9ec671c",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "logical_cpus": 12,
+  "ram_gib": 15.7,
+  "python": "3.14.7",
+  "psutil": "7.2.2",
+  "metric": "sampled peak working set",
+  "cases": [
+    {
+      "shape": "tree",
+      "merged_nodes": 1000,
+      "merged_links": 998,
+      "input_bytes": 259077,
+      "samples_ms": [
+        83.995,
+        63.163
+      ],
+      "median_ms": 73.579,
+      "peak_mib": 12.92
+    },
+    {
+      "shape": "tree",
+      "merged_nodes": 5000,
+      "merged_links": 4998,
+      "input_bytes": 1333077,
+      "samples_ms": [
+        256.064,
+        277.903
+      ],
+      "median_ms": 266.984,
+      "peak_mib": 40.48
+    },
+    {
+      "shape": "tree",
+      "merged_nodes": 10000,
+      "merged_links": 9998,
+      "input_bytes": 2688077,
+      "samples_ms": [
+        532.266,
+        463.777
+      ],
+      "median_ms": 498.021,
+      "peak_mib": 74.21
+    },
+    {
+      "shape": "tree",
+      "merged_nodes": 20000,
+      "merged_links": 19998,
+      "input_bytes": 5398077,
+      "samples_ms": [
+        1092.349,
+        999.324
+      ],
+      "median_ms": 1045.836,
+      "peak_mib": 141.22
+    },
+    {
+      "shape": "dag",
+      "merged_nodes": 10000,
+      "merged_links": 19988,
+      "input_bytes": 2833549,
+      "samples_ms": [
+        729.124,
+        641.784
+      ],
+      "median_ms": 685.454,
+      "peak_mib": 106.57
+    },
+    {
+      "shape": "redirect",
+      "merged_nodes": 10000,
+      "merged_links": 9998,
+      "input_bytes": 2688077,
+      "samples_ms": [
+        584.972,
+        548.923
+      ],
+      "median_ms": 566.947,
+      "peak_mib": 73.9
+    },
+    {
+      "shape": "versions",
+      "merged_nodes": 1000,
+      "merged_links": 998,
+      "input_bytes": 259517,
+      "samples_ms": [
+        801.47,
+        733.214
+      ],
+      "median_ms": 767.342,
+      "peak_mib": 12.9
+    },
+    {
+      "shape": "versions",
+      "merged_nodes": 5000,
+      "merged_links": 4998,
+      "input_bytes": 1337517,
+      "samples_ms": [
+        19809.944,
+        23033.185
+      ],
+      "median_ms": 21421.565,
+      "peak_mib": 40.61
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:bd57d466-ce4f-40c5-ab18-cee9eec23032",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-21T21:18:59Z",
+    "component": {
+      "type": "application",
+      "bom-ref": "app@1.0.0",
+      "name": "app",
+      "version": "1.0.0"
+    }
+  },
+  "components": [
+    {
+      "type": "application",
+      "bom-ref": "module-a@1.0.0:module-a-root",
+      "name": "module-a",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/module-a@1.0.0",
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "module-a@1.0.0:module-a-feature",
+          "group": "com.example",
+          "name": "feature-a",
+          "version": "1.0.0",
+          "purl": "pkg:maven/com.example/feature-a@1.0.0"
+        },
+        {
+          "type": "library",
+          "bom-ref": "module-a@1.0.0:dep",
+          "group": "com.example",
+          "name": "util-a",
+          "version": "1.0.0",
+          "purl": "pkg:maven/com.example/util-a@1.0.0"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "module-b@1.0.0:module-b-root",
+      "name": "module-b",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/module-b@1.0.0",
+      "components": [
+        {
+          "type": "library",
+          "bom-ref": "module-b@1.0.0:module-b-feature",
+          "group": "com.example",
+          "name": "feature-b",
+          "version": "1.0.0",
+          "purl": "pkg:maven/com.example/feature-b@1.0.0"
+        },
+        {
+          "type": "library",
+          "bom-ref": "module-b@1.0.0:dep",
+          "group": "com.example",
+          "name": "util-b",
+          "version": "1.0.0",
+          "purl": "pkg:maven/com.example/util-b@1.0.0"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "module-a@1.0.0:module-a-feature",
+      "dependsOn": [
+        "module-a@1.0.0:dep"
+      ]
+    },
+    {
+      "ref": "module-a@1.0.0:module-a-root",
+      "dependsOn": [
+        "module-a@1.0.0:module-a-feature"
+      ]
+    },
+    {
+      "ref": "module-b@1.0.0:module-b-feature",
+      "dependsOn": [
+        "module-b@1.0.0:dep"
+      ]
+    },
+    {
+      "ref": "module-b@1.0.0:module-b-root",
+      "dependsOn": [
+        "module-b@1.0.0:module-b-feature"
+      ]
+    },
+    {
+      "ref": "app@1.0.0",
+      "dependsOn": [
+        "module-a@1.0.0:module-a-root",
+        "module-b@1.0.0:module-b-root"
+      ]
+    }
+  ],
+  "declarations": {
+    "targets": {}
+  },
+  "definitions": {}
+}

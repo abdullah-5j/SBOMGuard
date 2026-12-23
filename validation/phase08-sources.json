@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "org.apache.maven.plugins:maven-surefire-report-plugin:3.6.0-M1",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-surefire-report-plugin/3.6.0-M1/maven-surefire-report-plugin-3.6.0-M1-cyclonedx.json",
+    "sha256": "ba1255788bf8b7eef2d77fcb86804aa864e056deee63a0507fe0b7b2f1ae2810",
+    "size": 205561,
+    "repo": "apache/maven-surefire",
+    "nodes": 68,
+    "edges": 198,
+    "vcs": "https://github.com/apache/maven-surefire/tree/surefire-3.6.0-M1/maven-surefire-report-plugin"
+  },
+  {
+    "id": "org.apache.ant:ant-cyclonedx:0.1",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/ant/ant-cyclonedx/0.1/ant-cyclonedx-0.1-cyclonedx.json",
+    "sha256": "4dd7caccaa6fbea738309b85be7875fce4eca717e2249cc4a1d9949e50803b35",
+    "size": 45582,
+    "repo": "apache/ant-antlibs-cyclonedx",
+    "nodes": 17,
+    "edges": 19,
+    "vcs": "https://gitbox.apache.org/repos/asf/ant-antlibs-cyclonedx.git"
+  },
+  {
+    "id": "org.apache.mina:mina-transport-serial:2.0.29",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/mina/mina-transport-serial/2.0.29/mina-transport-serial-2.0.29-cyclonedx.json",
+    "sha256": "8393c319a70a07d65c25a3ce9de1d92108a8f748bb8c555401fb818a729b25bd",
+    "size": 11971,
+    "repo": "apache/mina",
+    "nodes": 5,
+    "edges": 7,
+    "vcs": "https://github.com/apache/mina/tree/2.0.29/mina-transport-serial"
+  },
+  {
+    "id": "org.apache.directory.api:api-integ-osgi:2.1.8",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/directory/api/api-integ-osgi/2.1.8/api-integ-osgi-2.1.8-cyclonedx.json",
+    "sha256": "cba8a39e68c0dd1b2424402cb9d627eb3709217bb391644e1e0ed2b5d7680161",
+    "size": 91950,
+    "repo": "apache/directory-ldap-api",
+    "nodes": 29,
+    "edges": 78,
+    "vcs": "https://github.com/apache/directory-ldap-api/tree/2.1.8/api-integ-osgi"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-dependency-plugin:3.11.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-dependency-plugin/3.11.0/maven-dependency-plugin-3.11.0-cyclonedx.json",
+    "sha256": "8696c47f478f6e3310577430f640a2dd2450b863ecd4ea5e3ad58f91ef59f4f5",
+    "size": 219886,
+    "repo": "apache/maven-dependency-plugin",
+    "nodes": 72,
+    "edges": 225,
+    "vcs": "https://github.com/apache/maven-dependency-plugin/tree/maven-dependency-plugin-3.11.0"
+  },
+  {
+    "id": "org.apache.syncope.ext.openfga:syncope-ext-openfga-provisioning-java:4.0.6",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/syncope/ext/openfga/syncope-ext-openfga-provisioning-java/4.0.6/syncope-ext-openfga-provisioning-java-4.0.6-cyclonedx.json",
+    "sha256": "e567c0f2e10b4f51ed93900619a5c6392d9340d8c0503f23f7abe98593279a7c",
+    "size": 266520,
+    "repo": "apache/syncope",
+    "nodes": 97,
+    "edges": 194,
+    "vcs": "https://gitbox.apache.org/repos/asf?p=syncope.git/syncope-ext/syncope-ext-openfga/syncope-ext-openfga-provisioning-java"
+  },
+  {
+    "id": "org.apache.commons:commons-configuration2:2.15.1",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-configuration2/2.15.1/commons-configuration2-2.15.1-cyclonedx.json",
+    "sha256": "99f72e6b0764aa36ec57a460de016be30f87e8d0593191c94bd829871e7cf677",
+    "size": 71388,
+    "repo": "apache/commons-configuration",
+    "nodes": 25,
+    "edges": 32,
+    "vcs": "https://gitbox.apache.org/repos/asf?p=commons-configuration.git"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-site-plugin:3.22.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-site-plugin/3.22.0/maven-site-plugin-3.22.0-cyclonedx.json",
+    "sha256": "3b99420b65ca30f5b4a6e8fd31f9e46bd9fbf89f0305f2a49383eb3530d6041e",
+    "size": 311663,
+    "repo": "apache/maven-site-plugin",
+    "nodes": 107,
+    "edges": 341,
+    "vcs": "https://github.com/apache/maven-site-plugin/tree/maven-site-plugin-3.22.0"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-changelog-plugin:3.0.0-M2",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-changelog-plugin/3.0.0-M2/maven-changelog-plugin-3.0.0-M2-cyclonedx.json",
+    "sha256": "58efb0d75e1dcac9faf76e4ce7e2917b29cadb479acebbab1b30ad116cdf6c4a",
+    "size": 216619,
+    "repo": "apache/maven-changelog-plugin",
+    "nodes": 73,
+    "edges": 206,
+    "vcs": "https://github.com/apache/maven-changelog-plugin/tree/maven-changelog-plugin-3.0.0-M2"
+  },
+  {
+    "id": "org.apache.maven.extensions:maven-build-cache-extension:1.2.3",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/extensions/maven-build-cache-extension/1.2.3/maven-build-cache-extension-1.2.3-cyclonedx.json",
+    "sha256": "3965962176b2eb5a7aa554503874b04591f9f58e2f35d4d14baef55bef99d47f",
+    "size": 190104,
+    "repo": "apache/maven-build-cache-extension",
+    "nodes": 63,
+    "edges": 161,
+    "vcs": "https://github.com/apache/maven-build-cache-extension/tree/maven-build-cache-extension-1.2.3"
+  },
+  {
+    "id": "org.apache.spark:spark-mllib_2.13:4.1.2",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/spark/spark-mllib_2.13/4.1.2/spark-mllib_2.13-4.1.2-cyclonedx.json",
+    "sha256": "9eefdf30e6ba8c68503b0e15e21563734e4263c47f43a5e67eaeeab936e33369",
+    "size": 629405,
+    "repo": "apache/spark",
+    "nodes": 225,
+    "edges": 555,
+    "vcs": "scm:git:git@github.com:apache/spark.git/spark-mllib_2.13"
+  },
+  {
+    "id": "org.apache.maven.extensions:maven-enforcer-extension:3.6.3",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/extensions/maven-enforcer-extension/3.6.3/maven-enforcer-extension-3.6.3-cyclonedx.json",
+    "sha256": "adeb5ba58db342bd670605ced15694fee55576ef5740c6a61faa0ac0a243b89b",
+    "size": 101686,
+    "repo": "apache/maven-enforcer",
+    "nodes": 34,
+    "edges": 81,
+    "vcs": "https://github.com/apache/maven-enforcer/tree/enforcer-3.6.3/maven-enforcer-extension"
+  },
+  {
+    "id": "org.apache.cxf:cxf-distribution-javadoc:3.6.11",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/cxf/cxf-distribution-javadoc/3.6.11/cxf-distribution-javadoc-3.6.11-cyclonedx.json",
+    "sha256": "2b72e1b953f3f435b4fcbdd6a7e535bfaea7633b9d63a26fc0f5b06e95fc6b47",
+    "size": 850954,
+    "repo": "apache/cxf",
+    "nodes": 307,
+    "edges": 733,
+    "vcs": "https://gitbox.apache.org/repos/asf?p=cxf.git;a=summary/cxf-parent/cxf-distribution-javadoc"
+  },
+  {
+    "id": "org.apache.maven.resolver:maven-resolver-tools:2.0.18",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-tools/2.0.18/maven-resolver-tools-2.0.18-cyclonedx.json",
+    "sha256": "092b93b5ac21f4691ac429a4335cc8d763c372ef6a753e53a09ba1f4586a7e68",
+    "size": 297640,
+    "repo": "apache/maven-resolver",
+    "nodes": 107,
+    "edges": 285,
+    "vcs": "https://github.com/apache/maven-resolver/tree/maven-resolver-2.0.18/maven-resolver-tools"
+  },
+  {
+    "id": "org.apache.maven:maven-compat:3.9.16",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/maven-compat/3.9.16/maven-compat-3.9.16-cyclonedx.json",
+    "sha256": "768c8df995fbd61978c1d419b0530199a7b92fbcc129cb468354c4620981d4b7",
+    "size": 102911,
+    "repo": "apache/maven",
+    "nodes": 34,
+    "edges": 94,
+    "vcs": "https://github.com/apache/maven/tree/maven-3.9.16/maven-compat"
+  },
+  {
+    "id": "org.apache.maven.shared:maven-dependency-analyzer:1.17.1",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-dependency-analyzer/1.17.1/maven-dependency-analyzer-1.17.1-cyclonedx.json",
+    "sha256": "e744e773ce8e09db711c553b29773e94281a1b41e4c10e3f7f1dbf5560d971c6",
+    "size": 101879,
+    "repo": "apache/maven-dependency-analyzer",
+    "nodes": 34,
+    "edges": 83,
+    "vcs": "https://github.com/apache/maven-dependency-analyzer/tree/maven-dependency-analyzer-1.17.1"
+  },
+  {
+    "id": "org.apache.maven.reporting:maven-reporting-exec:2.0.1",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-exec/2.0.1/maven-reporting-exec-2.0.1-cyclonedx.json",
+    "sha256": "031785d4a9812574cdafb11a4c76bd9bbd7350b5f28bd70dd69eb2753f9e88a4",
+    "size": 116987,
+    "repo": "apache/maven-reporting-exec",
+    "nodes": 40,
+    "edges": 92,
+    "vcs": "https://github.com/apache/maven-reporting-exec/tree/maven-reporting-exec-2.0.1"
+  },
+  {
+    "id": "org.apache.parquet:parquet-hadoop-bundle:1.17.1",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/parquet/parquet-hadoop-bundle/1.17.1/parquet-hadoop-bundle-1.17.1-cyclonedx.json",
+    "sha256": "e8d8e0f4a757edb6ed581146485b8115d60113d89950a25e4e70998c90ff77a2",
+    "size": 70790,
+    "repo": "apache/parquet-mr",
+    "nodes": 26,
+    "edges": 43,
+    "vcs": "scm:git:git@github.com:apache/parquet-mr.git/parquet-hadoop-bundle"
+  },
+  {
+    "id": "org.apache.jena:jena-querybuilder:6.1.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/jena/jena-querybuilder/6.1.0/jena-querybuilder-6.1.0-cyclonedx.json",
+    "sha256": "10bf0530668d8517d4f5778b160a2fadd635d219e7a0628bc4f0e6023bc33838",
+    "size": 72237,
+    "repo": "apache/jena",
+    "nodes": 27,
+    "edges": 34,
+    "vcs": "https://gitbox.apache.org/repos/asf/jena.git/jena-querybuilder"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-invoker-plugin:3.10.1",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-invoker-plugin/3.10.1/maven-invoker-plugin-3.10.1-cyclonedx.json",
+    "sha256": "8803e1bc5dec8029370c8f40a314e90258c39bcae4105329fd6116d16f2ae1e0",
+    "size": 217540,
+    "repo": "apache/maven-invoker-plugin",
+    "nodes": 72,
+    "edges": 217,
+    "vcs": "https://github.com/apache/maven-invoker-plugin/tree/maven-invoker-plugin-3.10.1"
+  },
+  {
+    "id": "org.apache.commons:commons-statistics-interval:1.3",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-statistics-interval/1.3/commons-statistics-interval-1.3-cyclonedx.json",
+    "sha256": "b0d9b7724b76f375470049f9560598c606496d7a4929be5b56a58a65ff382044",
+    "size": 28187,
+    "repo": "apache/commons-statistics",
+    "nodes": 9,
+    "edges": 13,
+    "vcs": "https://gitbox.apache.org/repos/asf?p=commons-statistics.git/commons-statistics-interval"
+  },
+  {
+    "id": "org.apache.commons:commons-numbers-combinatorics:1.3",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-numbers-combinatorics/1.3/commons-numbers-combinatorics-1.3-cyclonedx.json",
+    "sha256": "7c99cdc926e05c58fbb42632cc7db1947e10532d09a5f293efc207770158f260",
+    "size": 12969,
+    "repo": "apache/commons-numbers",
+    "nodes": 4,
+    "edges": 5,
+    "vcs": "https://gitbox.apache.org/repos/asf/commons-numbers.git/commons-numbers-combinatorics"
+  },
+  {
+    "id": "org.apache.maven.shared:maven-script-interpreter:1.7",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-script-interpreter/1.7/maven-script-interpreter-1.7-cyclonedx.json",
+    "sha256": "ab5a9e3b1241829851c1062db04bd43ad0e14d4dbe06f5f782d58152fba4b3b0",
+    "size": 14535,
+    "repo": "apache/maven-script-interpreter",
+    "nodes": 5,
+    "edges": 4,
+    "vcs": "https://github.com/apache/maven-script-interpreter/tree/maven-script-interpreter-1.7"
+  },
+  {
+    "id": "org.apache.openmeetings:openmeetings-db:9.0.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/openmeetings/openmeetings-db/9.0.0/openmeetings-db-9.0.0-cyclonedx.json",
+    "sha256": "9b4d29649814518a181e6837e054189acae58ea0de58f9f5be453826c43c9f96",
+    "size": 419426,
+    "repo": "apache/openmeetings",
+    "nodes": 152,
+    "edges": 282,
+    "vcs": "https://github.com/apache/openmeetings/tree/9.0.0/openmeetings-db"
+  },
+  {
+    "id": "org.apache.maven.doxia:doxia-site-scm-context:2.1.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/doxia/doxia-site-scm-context/2.1.0/doxia-site-scm-context-2.1.0-cyclonedx.json",
+    "sha256": "b28c48310009a12ba2db25bfd741e3dd5cf87686175e1ebe1c439ad89f75bff4",
+    "size": 141949,
+    "repo": "apache/maven-doxia-sitetools",
+    "nodes": 47,
+    "edges": 128,
+    "vcs": "https://github.com/apache/maven-doxia-sitetools/tree/doxia-sitetools-2.1.0/doxia-site-scm-context"
+  },
+  {
+    "id": "org.apache.arrow:flight-sql-jdbc-driver:19.0.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/arrow/flight-sql-jdbc-driver/19.0.0/flight-sql-jdbc-driver-19.0.0-cyclonedx.json",
+    "sha256": "e323dd21e3ec4d3da7f5e4e7ad3b139885340817279c55ea13740081af714912",
+    "size": 190141,
+    "repo": "apache/arrow-java",
+    "nodes": 72,
+    "edges": 178,
+    "vcs": "https://github.com/apache/arrow-java/tree/v19.0.0"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-jlink-plugin:3.3.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jlink-plugin/3.3.0/maven-jlink-plugin-3.3.0-cyclonedx.json",
+    "sha256": "38684c84756f84d81dfeba70ff6728442ca1eeb9aa0a3bad89f74009ad415656",
+    "size": 157475,
+    "repo": "apache/maven-jlink-plugin",
+    "nodes": 54,
+    "edges": 127,
+    "vcs": "https://github.com/apache/maven-jlink-plugin/tree/maven-jlink-plugin-3.3.0"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-resources-plugin:3.5.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-resources-plugin/3.5.0/maven-resources-plugin-3.5.0-cyclonedx.json",
+    "sha256": "6753ae4f037d653f2dd2e5714e04668b97fc9781e1ac2d12bb377260734d87d2",
+    "size": 111510,
+    "repo": "apache/maven-resources-plugin",
+    "nodes": 37,
+    "edges": 94,
+    "vcs": "https://github.com/apache/maven-resources-plugin/tree/maven-resources-plugin-3.5.0"
+  },
+  {
+    "id": "org.apache.maven.shared:maven-filtering:3.5.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-filtering/3.5.0/maven-filtering-3.5.0-cyclonedx.json",
+    "sha256": "930e2d59c2c2c7fe20e7f993615753ca65f665f0957238b4fcb1da7f461a7456",
+    "size": 104936,
+    "repo": "apache/maven-filtering",
+    "nodes": 35,
+    "edges": 91,
+    "vcs": "https://github.com/apache/maven-filtering/tree/maven-filtering-3.5.0"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-shade-plugin:3.6.2",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-shade-plugin/3.6.2/maven-shade-plugin-3.6.2-cyclonedx.json",
+    "sha256": "2a8931cb72c9e9f1fa5b7db6288136d49c4de094c7cee2b003baf7b1c71cbf27",
+    "size": 112662,
+    "repo": "apache/maven-shade-plugin",
+    "nodes": 38,
+    "edges": 94,
+    "vcs": "https://github.com/apache/maven-shade-plugin/tree/maven-shade-plugin-3.6.2"
+  },
+  {
+    "id": "org.apache.orc:orc-tools:2.3.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/orc/orc-tools/2.3.0/orc-tools-2.3.0-cyclonedx.json",
+    "sha256": "c24dae59d5d54c17824940cd7c4cdd51cfe10b7b7bbfc67bfa0f1a1a50d63d4d",
+    "size": 87885,
+    "repo": "apache/maven-apache-parent",
+    "nodes": 33,
+    "edges": 44,
+    "vcs": "https://github.com/apache/maven-apache-parent/tree/apache-34/orc/orc-tools"
+  },
+  {
+    "id": "org.apache.commons:commons-fileupload2-portlet:2.0.0-M5",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-fileupload2-portlet/2.0.0-M5/commons-fileupload2-portlet-2.0.0-M5-cyclonedx.json",
+    "sha256": "f4fd66b7f1152ed9916fb0afa7ba00ab6f5216135e9a4da2bb04820441447914",
+    "size": 16966,
+    "repo": "apache/commons-fileupload",
+    "nodes": 6,
+    "edges": 7,
+    "vcs": "https://gitbox.apache.org/repos/asf?p=commons-fileupload.git/commons-fileupload2-portlet"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-compiler-plugin:4.0.0-beta-4",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-compiler-plugin/4.0.0-beta-4/maven-compiler-plugin-4.0.0-beta-4-cyclonedx.json",
+    "sha256": "45a4891210c700cd6df06a349f982927ec00037f833a252fcf6c469da68f7e98",
+    "size": 30159,
+    "repo": "apache/maven-compiler-plugin",
+    "nodes": 10,
+    "edges": 21,
+    "vcs": "https://github.com/apache/maven-compiler-plugin/tree/maven-compiler-plugin-4.0.0-beta-4"
+  },
+  {
+    "id": "org.apache.commons:commons-release-plugin:1.9.2",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-release-plugin/1.9.2/commons-release-plugin-1.9.2-cyclonedx.json",
+    "sha256": "4a66bd561858eef80d2b27cd317d1d749a8c56e68c91aeab81766d955ed6fbb3",
+    "size": 186748,
+    "repo": "apache/commons-release-plugin",
+    "nodes": 63,
+    "edges": 164,
+    "vcs": "https://gitbox.apache.org/repos/asf?p=commons-release-plugin.git"
+  },
+  {
+    "id": "org.apache.commons:commons-pool2:2.13.1",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-pool2/2.13.1/commons-pool2-2.13.1-cyclonedx.json",
+    "sha256": "82b1f757b21397faea1fdf4cd3a3d934685da8b6aebe4bb0bc5e89cc7eba0656",
+    "size": 17002,
+    "repo": "apache/commons-pool",
+    "nodes": 6,
+    "edges": 8,
+    "vcs": "https://gitbox.apache.org/repos/asf?p=commons-pool.git"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-jdeps-plugin:3.2.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jdeps-plugin/3.2.0/maven-jdeps-plugin-3.2.0-cyclonedx.json",
+    "sha256": "7bd2be9257c7ee4901cab78be8c274e49c54d01038a201ab028594b580e17277",
+    "size": 105521,
+    "repo": "apache/maven-jdeps-plugin",
+    "nodes": 35,
+    "edges": 84,
+    "vcs": "https://github.com/apache/maven-jdeps-plugin/tree/maven-jdeps-plugin-3.2.0"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-jmod-plugin:3.0.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jmod-plugin/3.0.0/maven-jmod-plugin-3.0.0-cyclonedx.json",
+    "sha256": "bd85e6554dba63f0d00e02d7cd585da1a9446ce099070d60b7afd6b6b3bef998",
+    "size": 110511,
+    "repo": "apache/maven-jmod-plugin",
+    "nodes": 37,
+    "edges": 88,
+    "vcs": "https://github.com/apache/maven-jmod-plugin/tree/maven-jmod-plugin-3.0.0"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-scripting-plugin:3.1.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-scripting-plugin/3.1.0/maven-scripting-plugin-3.1.0-cyclonedx.json",
+    "sha256": "fbdcb2cc0d074ee68325bc55760f368a8258b1afd12800fa30bfa26cce491090",
+    "size": 102136,
+    "repo": "apache/maven-scripting-plugin",
+    "nodes": 34,
+    "edges": 80,
+    "vcs": "https://github.com/apache/maven-scripting-plugin/tree/maven-scripting-plugin-3.1.0"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-jdeprscan-plugin:3.0.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jdeprscan-plugin/3.0.0/maven-jdeprscan-plugin-3.0.0-cyclonedx.json",
+    "sha256": "1b7a7d0ed0c60cea4e317828969d8de138e67b972d8ffc65b223c5d95d91a20b",
+    "size": 105520,
+    "repo": "apache/maven-jdeprscan-plugin",
+    "nodes": 35,
+    "edges": 83,
+    "vcs": "https://github.com/apache/maven-jdeprscan-plugin/tree/maven-jdeprscan-plugin-3.0.0"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-release-plugin:3.3.1",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-release-plugin/3.3.1/maven-release-plugin-3.3.1-cyclonedx.json",
+    "sha256": "9e218aa211c20b02b34bd69eb9975edf823880f6d67f64478cb14d0378aec891",
+    "size": 183018,
+    "repo": "apache/maven-release",
+    "nodes": 60,
+    "edges": 176,
+    "vcs": "https://github.com/apache/maven-release/tree/maven-release-3.3.1/maven-release-plugin"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-acr-plugin:3.2.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-acr-plugin/3.2.0/maven-acr-plugin-3.2.0-cyclonedx.json",
+    "sha256": "1eb45b20232a674d5fd18717dec26b95c9e3ad8c5b0910925ddeb4ed0460c602",
+    "size": 142014,
+    "repo": "apache/maven-acr-plugin",
+    "nodes": 49,
+    "edges": 113,
+    "vcs": "https://github.com/apache/maven-acr-plugin/tree/maven-acr-plugin-3.2.0"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-doap-plugin:3.0.0-M1",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-doap-plugin/3.0.0-M1/maven-doap-plugin-3.0.0-M1-cyclonedx.json",
+    "sha256": "719599dce41620649f790b55cc3c79c10313ad0ad574989184f2379ded8a97f4",
+    "size": 165116,
+    "repo": "apache/maven-doap-plugin",
+    "nodes": 55,
+    "edges": 139,
+    "vcs": "https://github.com/apache/maven-doap-plugin/tree/maven-doap-plugin-3.0.0-M1"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-war-plugin:3.5.1",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-war-plugin/3.5.1/maven-war-plugin-3.5.1-cyclonedx.json",
+    "sha256": "78d9d75d01da704fd2829829aca1854677684ba66305b7aeccbcb85709c66f2e",
+    "size": 143184,
+    "repo": "apache/maven-war-plugin",
+    "nodes": 48,
+    "edges": 123,
+    "vcs": "https://github.com/apache/maven-war-plugin/tree/maven-war-plugin-3.5.1"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-assembly-plugin:3.8.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-assembly-plugin/3.8.0/maven-assembly-plugin-3.8.0-cyclonedx.json",
+    "sha256": "5e7f437bc05886f7acf54b0e871ef6a8c4f627840802f7dd4a4f078b9f69f3e4",
+    "size": 143539,
+    "repo": "apache/maven-assembly-plugin",
+    "nodes": 48,
+    "edges": 124,
+    "vcs": "https://github.com/apache/maven-assembly-plugin/tree/maven-assembly-plugin-3.8.0"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-source-plugin:3.4.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-source-plugin/3.4.0/maven-source-plugin-3.4.0-cyclonedx.json",
+    "sha256": "1bac327998cfc0a3e8db7115bc60d3878592f360cc5a05cbee3ea6efdde68de3",
+    "size": 133394,
+    "repo": "apache/maven-source-plugin",
+    "nodes": 45,
+    "edges": 102,
+    "vcs": "https://github.com/apache/maven-source-plugin/tree/maven-source-plugin-3.4.0"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-ejb-plugin:3.3.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-ejb-plugin/3.3.0/maven-ejb-plugin-3.3.0-cyclonedx.json",
+    "sha256": "d075299178ea6b9c1b93ad0aa6680d9f695969739f15ef036b66391668deb77d",
+    "size": 137181,
+    "repo": "apache/maven-ejb-plugin",
+    "nodes": 46,
+    "edges": 118,
+    "vcs": "https://github.com/apache/maven-ejb-plugin/tree/maven-ejb-plugin-3.3.0"
+  },
+  {
+    "id": "commons-validator:commons-validator:1.10.1",
+    "url": "https://repo.maven.apache.org/maven2/commons-validator/commons-validator/1.10.1/commons-validator-1.10.1-cyclonedx.json",
+    "sha256": "1606c8ba24e09fdf827306c8fc6d4307b3808f5f6f7d03bdb3d660f79b52cad5",
+    "size": 15897,
+    "repo": "apache/commons-validator",
+    "nodes": 5,
+    "edges": 6,
+    "vcs": "https://gitbox.apache.org/repos/asf?p=commons-validator.git/commons-validator"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-jar-plugin:3.5.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-jar-plugin/3.5.0/maven-jar-plugin-3.5.0-cyclonedx.json",
+    "sha256": "31188bfc602111c6e42a243f3c84bce42d6c8377222db77dc621262fea8af0b3",
+    "size": 136588,
+    "repo": "apache/maven-jar-plugin",
+    "nodes": 46,
+    "edges": 107,
+    "vcs": "https://github.com/apache/maven-jar-plugin/tree/maven-jar-plugin-3.5.0"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-rar-plugin:3.1.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-rar-plugin/3.1.0/maven-rar-plugin-3.1.0-cyclonedx.json",
+    "sha256": "4a55e946ec3456afcf97ecb0764ac9b036486ce97a222c91a52ecd8958817a69",
+    "size": 139918,
+    "repo": "apache/maven-rar-plugin",
+    "nodes": 47,
+    "edges": 117,
+    "vcs": "https://github.com/apache/maven-rar-plugin/tree/maven-rar-plugin-3.1.0"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-plugin-report-plugin:3.15.2",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugin-report-plugin/3.15.2/maven-plugin-report-plugin-3.15.2-cyclonedx.json",
+    "sha256": "f48828e994434182c10b644fd1f461c056d8e27065e239284b2e9dd80d6128ba",
+    "size": 218111,
+    "repo": "apache/maven-plugin-tools",
+    "nodes": 72,
+    "edges": 213,
+    "vcs": "https://github.com/apache/maven-plugin-tools/tree/maven-plugin-tools-3.15.2/maven-plugin-report-plugin"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-antrun-plugin:3.2.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-antrun-plugin/3.2.0/maven-antrun-plugin-3.2.0-cyclonedx.json",
+    "sha256": "1ed63e4696888dafd50af0a089d8036f90e57120c663a2c41b9c1829df26fc6a",
+    "size": 110629,
+    "repo": "apache/maven-antrun-plugin",
+    "nodes": 37,
+    "edges": 89,
+    "vcs": "https://github.com/apache/maven-antrun-plugin/tree/maven-antrun-plugin-3.2.0"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-pmd-plugin:3.28.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-pmd-plugin/3.28.0/maven-pmd-plugin-3.28.0-cyclonedx.json",
+    "sha256": "7e8f9cf2e3947fae87cea403ad75cfd8f0f80b96ff1d63f81e946a690f530f52",
+    "size": 253755,
+    "repo": "apache/maven-pmd-plugin",
+    "nodes": 85,
+    "edges": 238,
+    "vcs": "https://github.com/apache/maven-pmd-plugin/tree/maven-pmd-plugin-3.28.0"
+  },
+  {
+    "id": "org.apache.maven.shared:maven-archiver:4.0.0-beta-5",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-archiver/4.0.0-beta-5/maven-archiver-4.0.0-beta-5-cyclonedx.json",
+    "sha256": "4a5640aa85816564e59beadb16f48fb1635a6c57968e40c83facede2f698951e",
+    "size": 62593,
+    "repo": "apache/maven-archiver",
+    "nodes": 22,
+    "edges": 37,
+    "vcs": "https://github.com/apache/maven-archiver/tree/maven-archiver-4.0.0-beta-5"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-artifact-plugin:3.6.1",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-artifact-plugin/3.6.1/maven-artifact-plugin-3.6.1-cyclonedx.json",
+    "sha256": "53ede4a8aacbcbdec1bfaddb08561d40274b9b21d39261305e02fc6b8b22b28b",
+    "size": 202550,
+    "repo": "apache/maven-artifact-plugin",
+    "nodes": 69,
+    "edges": 182,
+    "vcs": "https://github.com/apache/maven-artifact-plugin/tree/maven-artifact-plugin-3.6.1"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-scm-plugin:2.2.1",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-scm-plugin/2.2.1/maven-scm-plugin-2.2.1-cyclonedx.json",
+    "sha256": "a4c80ca89b438b4dde99b44c442a53f85cbf89955b42e0ea167d3be8670df6de",
+    "size": 195072,
+    "repo": "apache/maven-scm",
+    "nodes": 65,
+    "edges": 176,
+    "vcs": "https://github.com/apache/maven-scm/tree/maven-scm-2.2.1/maven-scm-plugin"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-javadoc-plugin:3.12.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-javadoc-plugin/3.12.0/maven-javadoc-plugin-3.12.0-cyclonedx.json",
+    "sha256": "25ea13f1a2907a03a5a166feddc311482eb47de48e9405a7eef18e0c6d080fdc",
+    "size": 227101,
+    "repo": "apache/maven-javadoc-plugin",
+    "nodes": 76,
+    "edges": 225,
+    "vcs": "https://github.com/apache/maven-javadoc-plugin/tree/maven-javadoc-plugin-3.12.0"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-wrapper-plugin:3.3.4",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-wrapper-plugin/3.3.4/maven-wrapper-plugin-3.3.4-cyclonedx.json",
+    "sha256": "46962bb6f4ebe7fcf145381c4cccf178f8ce3a7e331db35be7b2e73e8225c1ec",
+    "size": 127848,
+    "repo": "apache/maven-wrapper",
+    "nodes": 43,
+    "edges": 102,
+    "vcs": "https://github.com/apache/maven-wrapper/tree/maven-wrapper-3.3.4/maven-wrapper-plugin"
+  },
+  {
+    "id": "org.apache.commons:commons-csv:1.14.1",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-csv/1.14.1/commons-csv-1.14.1-cyclonedx.json",
+    "sha256": "6c06e3675f556b7820dd77b2a9e1469d0c460aa7b5c534c89d0812ef30788f3a",
+    "size": 14473,
+    "repo": "apache/commons-csv",
+    "nodes": 5,
+    "edges": 4,
+    "vcs": "https://gitbox.apache.org/repos/asf?p=commons-csv.git"
+  },
+  {
+    "id": "org.apache.commons:commons-compress:1.28.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0-cyclonedx.json",
+    "sha256": "91005013e6e049cb2bff73f4d2274e33384a26622780979dfb23afc68522830c",
+    "size": 22496,
+    "repo": "apache/commons-compress",
+    "nodes": 8,
+    "edges": 7,
+    "vcs": "https://gitbox.apache.org/repos/asf?p=commons-compress.git"
+  },
+  {
+    "id": "org.membrane-soa:membrane-api-gateway:6.2.0",
+    "url": "https://repo.maven.apache.org/maven2/org/membrane-soa/membrane-api-gateway/6.2.0/membrane-api-gateway-6.2.0-cyclonedx.json",
+    "sha256": "406bc4234f8d7e45b4f9af904bcf3082835f0c4c855ee16d00109d59e5be5445",
+    "size": 365084,
+    "repo": "membrane/api-gateway",
+    "nodes": 140,
+    "edges": 295,
+    "vcs": "https://github.com/membrane/api-gateway/membrane-api-gateway"
+  },
+  {
+    "id": "edu.hm.hafner:pmd-java:7.15.0-metrics",
+    "url": "https://repo.maven.apache.org/maven2/edu/hm/hafner/pmd-java/7.15.0-metrics/pmd-java-7.15.0-metrics-cyclonedx.json",
+    "sha256": "6d6eb3b21c9a240a67d4efdb68d4bab6af5c79af4b7021363487c839f1d05042",
+    "size": 51885,
+    "repo": "pmd/pmd",
+    "nodes": 19,
+    "edges": 25,
+    "vcs": "https://github.com/pmd/pmd/pmd-java"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-gpg-plugin:3.2.8",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-gpg-plugin/3.2.8/maven-gpg-plugin-3.2.8-cyclonedx.json",
+    "sha256": "c5293af02766168eb84d4ecbb5b6196c94ae43443fb7d2516e7cb979c0bc972e",
+    "size": 118952,
+    "repo": "apache/maven-gpg-plugin",
+    "nodes": 40,
+    "edges": 97,
+    "vcs": "https://github.com/apache/maven-gpg-plugin/tree/maven-gpg-plugin-3.2.8"
+  },
+  {
+    "id": "org.owasp.esapi:esapi:2.7.0.0",
+    "url": "https://repo.maven.apache.org/maven2/org/owasp/esapi/esapi/2.7.0.0/esapi-2.7.0.0-cyclonedx.json",
+    "sha256": "0c432901aac1796311b94880ca53d52612359e81f299126decc0a5700e1504c9",
+    "size": 68099,
+    "repo": "esapi/esapi-java-legacy",
+    "nodes": 30,
+    "edges": 36,
+    "vcs": "https://github.com/ESAPI/esapi-java-legacy"
+  },
+  {
+    "id": "io.telicent.jena.graphql:telicent-graph-schema:0.10.4",
+    "url": "https://repo.maven.apache.org/maven2/io/telicent/jena/graphql/telicent-graph-schema/0.10.4/telicent-graph-schema-0.10.4-cyclonedx.json",
+    "sha256": "b1c1d04da09c1a3f125fe8db78cad3b461fc16d9a188de499a5b93898fe41e72",
+    "size": 105972,
+    "repo": "telicent-oss/graphql-jena",
+    "nodes": 40,
+    "edges": 62,
+    "vcs": "https://github.com/telicent-oss/graphql-jena/telicent-graph-schema"
+  },
+  {
+    "id": "io.dropwizard.metrics:metrics-jetty12:4.2.33",
+    "url": "https://repo.maven.apache.org/maven2/io/dropwizard/metrics/metrics-jetty12/4.2.33/metrics-jetty12-4.2.33-cyclonedx.json",
+    "sha256": "80785a2c2321adbdd679b17c9c7da38980d77ec96f0adbc71412693347aea7fb",
+    "size": 22817,
+    "repo": "dropwizard/metrics",
+    "nodes": 8,
+    "edges": 17,
+    "vcs": "https://github.com/dropwizard/metrics/metrics-jetty12/"
+  },
+  {
+    "id": "io.telicent.jena:jena-fmod-kafka:2.0.1",
+    "url": "https://repo.maven.apache.org/maven2/io/telicent/jena/jena-fmod-kafka/2.0.1/jena-fmod-kafka-2.0.1-cyclonedx.json",
+    "sha256": "eac3f2574f5cb77155eab9f820be4ae6bd217ebea5a0d037edb8e19fe60efa52",
+    "size": 172253,
+    "repo": "telicent-oss/jena-fuseki-kafka",
+    "nodes": 64,
+    "edges": 119,
+    "vcs": "https://github.com/telicent-oss/jena-fuseki-kafka/jena-fmod-kafka"
+  },
+  {
+    "id": "io.telicent.smart-caches.graph:scg-system:0.83.16",
+    "url": "https://repo.maven.apache.org/maven2/io/telicent/smart-caches/graph/scg-system/0.83.16/scg-system-0.83.16-cyclonedx.json",
+    "sha256": "03691469e8ba718836885e8be932a0120e1e95a2e99984e889256f8c9c2309be",
+    "size": 346326,
+    "repo": "telicent-oss/smart-cache-graph",
+    "nodes": 126,
+    "edges": 260,
+    "vcs": "https://github.com/telicent-oss/smart-cache-graph/scg-system"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-ear-plugin:3.4.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-ear-plugin/3.4.0/maven-ear-plugin-3.4.0-cyclonedx.json",
+    "sha256": "0bad0d3cefe6324753f89f4aef0d8515b4f9da573e64f1eda6b2b22d3308b48c",
+    "size": 142937,
+    "repo": "apache/maven-ear-plugin",
+    "nodes": 48,
+    "edges": 121,
+    "vcs": "https://github.com/apache/maven-ear-plugin/tree/maven-ear-plugin-3.4.0"
+  },
+  {
+    "id": "io.telicent.public:fuseki-yaml-config:2.0.0",
+    "url": "https://repo.maven.apache.org/maven2/io/telicent/public/fuseki-yaml-config/2.0.0/fuseki-yaml-config-2.0.0-cyclonedx.json",
+    "sha256": "21ddf0a557bd1e59d3473d351c78d1d487335882d51ec1fc2c2d6fa62344ceee",
+    "size": 351823,
+    "repo": "telicent-oss/fuseki-yaml-config",
+    "nodes": 127,
+    "edges": 278,
+    "vcs": "https://github.com/telicent-oss/fuseki-yaml-config"
+  },
+  {
+    "id": "com.yahoo.athenz:athenz-server-notification-slack:1.12.19",
+    "url": "https://repo.maven.apache.org/maven2/com/yahoo/athenz/athenz-server-notification-slack/1.12.19/athenz-server-notification-slack-1.12.19-cyclonedx.json",
+    "sha256": "5336a4d0b2b2ffa9ac8a1f39be25c04914f65420b4e4d6fe324c87ece7feb1b0",
+    "size": 366049,
+    "repo": "athenz/athenz",
+    "nodes": 136,
+    "edges": 399,
+    "vcs": "https://github.com/AthenZ/athenz/libs/java/athenz-server-notification-slack"
+  },
+  {
+    "id": "org.zapodot:embedded-db-junit:2.2.3",
+    "url": "https://repo.maven.apache.org/maven2/org/zapodot/embedded-db-junit/2.2.3/embedded-db-junit-2.2.3-cyclonedx.json",
+    "sha256": "aff204962f228591ad186777f39cf24aa24e6fea3253dd978abdefb78d719b88",
+    "size": 20953,
+    "repo": "zapodot/embedded-db-junit",
+    "nodes": 8,
+    "edges": 11,
+    "vcs": "https://github.com/zapodot/embedded-db-junit/embedded-db-junit"
+  },
+  {
+    "id": "io.docops:docops-extension-server:2025.00",
+    "url": "https://repo.maven.apache.org/maven2/io/docops/docops-extension-server/2025.00/docops-extension-server-2025.00-cyclonedx.json",
+    "sha256": "28f0b9338448dbad268256c24a7d307ba5a9fcb0fa89524d71c1401e86c8ea91",
+    "size": 462105,
+    "repo": "docops-info/docops-button-render",
+    "nodes": 183,
+    "edges": 326,
+    "vcs": "https://github.com/docops-info/docops-button-render"
+  },
+  {
+    "id": "io.telicent:rdf-abac-evaluator:1.2.7",
+    "url": "https://repo.maven.apache.org/maven2/io/telicent/rdf-abac-evaluator/1.2.7/rdf-abac-evaluator-1.2.7-cyclonedx.json",
+    "sha256": "393b3b9e4340270df996288efe47370b93fbcb66891ee78c7276c00db7734b86",
+    "size": 274998,
+    "repo": "telicent-oss/rdf-abac-evaluator",
+    "nodes": 98,
+    "edges": 168,
+    "vcs": "https://github.com/telicent-oss/rdf-abac-evaluator"
+  },
+  {
+    "id": "org.openapitools.openapidiff:openapi-diff-cli:2.1.2",
+    "url": "https://repo.maven.apache.org/maven2/org/openapitools/openapidiff/openapi-diff-cli/2.1.2/openapi-diff-cli-2.1.2-cyclonedx.json",
+    "sha256": "c610211f1159515586fc6c62b8b86944756e5770fe4cf967c7a6142b0fa38508",
+    "size": 159699,
+    "repo": "openapitools/openapi-diff",
+    "nodes": 59,
+    "edges": 121,
+    "vcs": "https://github.com/OpenAPITools/openapi-diff/openapi-diff-cli"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-clean-plugin:3.5.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.5.0/maven-clean-plugin-3.5.0-cyclonedx.json",
+    "sha256": "e9f673ea8a3a02bb01ddd72481b6a25bd29ab1efdcf9711655f9035c73090aee",
+    "size": 99900,
+    "repo": "apache/maven-clean-plugin",
+    "nodes": 33,
+    "edges": 80,
+    "vcs": "https://github.com/apache/maven-clean-plugin/tree/maven-clean-plugin-3.5.0"
+  },
+  {
+    "id": "io.dropwizard:dropwizard-json-logging:3.0.14",
+    "url": "https://repo.maven.apache.org/maven2/io/dropwizard/dropwizard-json-logging/3.0.14/dropwizard-json-logging-3.0.14-cyclonedx.json",
+    "sha256": "caff44ec6070f3461465485655ea5467521ca2bc2ea0896f9f8fcc386a7a7c04",
+    "size": 107279,
+    "repo": "dropwizard/dropwizard",
+    "nodes": 38,
+    "edges": 88,
+    "vcs": "https://github.com/dropwizard/dropwizard/dropwizard-bom/dropwizard-dependencies/dropwizard-parent/dropwizard-json-logging"
+  },
+  {
+    "id": "com.vesoft:nebula-connector_spark3:5.1.0",
+    "url": "https://repo.maven.apache.org/maven2/com/vesoft/nebula-connector_spark3/5.1.0/nebula-connector_spark3-5.1.0-cyclonedx.json",
+    "sha256": "35229546e11f7d6df1e61aecd1d8f6a5ade9f88c6fd8c18ca91922d474a29ced",
+    "size": 402765,
+    "repo": "vesoft-inc/nebula-ng",
+    "nodes": 182,
+    "edges": 439,
+    "vcs": "https://github.com/vesoft-inc/nebula-ng/nebula-connector_spark3"
+  },
+  {
+    "id": "org.primefaces.extensions:primefaces-extensions:15.0.4.1",
+    "url": "https://repo.maven.apache.org/maven2/org/primefaces/extensions/primefaces-extensions/15.0.4.1/primefaces-extensions-15.0.4.1-cyclonedx.json",
+    "sha256": "84b6c1c2ae288ce76ac662f15a68aa12d63cbfa64640d5b787dff13bd19720e7",
+    "size": 92061,
+    "repo": "primefaces-extensions/primefaces-extensions",
+    "nodes": 35,
+    "edges": 48,
+    "vcs": "https://github.com/primefaces-extensions/primefaces-extensions/primefaces-extensions"
+  },
+  {
+    "id": "org.apache.maven.plugins:maven-changes-plugin:3.0.0-M3",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-changes-plugin/3.0.0-M3/maven-changes-plugin-3.0.0-M3-cyclonedx.json",
+    "sha256": "eded24c5f67d00659b43672f7e2e2876f60ca0de50c79249a595ba9ed2645a5f",
+    "size": 266105,
+    "repo": "apache/maven-changes-plugin",
+    "nodes": 91,
+    "edges": 246,
+    "vcs": "https://github.com/apache/maven-changes-plugin/tree/maven-changes-plugin-3.0.0-M3"
+  },
+  {
+    "id": "ru.vyarus.guicey:guicey-validation:8.0.0-rc.4",
+    "url": "https://repo.maven.apache.org/maven2/ru/vyarus/guicey/guicey-validation/8.0.0-rc.4/guicey-validation-8.0.0-rc.4-cyclonedx.json",
+    "sha256": "f95e19ba129ee1de6a932e2ac18ad3c5c0269b3b38242fcb8243d9bec341c33a",
+    "size": 2359010,
+    "repo": "xvik/dropwizard-guicey",
+    "nodes": 125,
+    "edges": 561,
+    "vcs": "https://github.com/xvik/dropwizard-guicey.git"
+  },
+  {
+    "id": "com.buschmais.jqassistant.plugin:junit:2.7.0",
+    "url": "https://repo.maven.apache.org/maven2/com/buschmais/jqassistant/plugin/junit/2.7.0/junit-2.7.0-cyclonedx.json",
+    "sha256": "3ffd3b9b8537d5ef2cf4a3648dee0144ffb29a1eb4960218b131fb534f33ef9b",
+    "size": 50965,
+    "repo": "jqassistant/jqassistant",
+    "nodes": 18,
+    "edges": 25,
+    "vcs": "https://github.com/jqassistant/jqassistant/parent/junit/"
+  },
+  {
+    "id": "org.jdbi:jdbi3-guava-cache:3.49.3",
+    "url": "https://repo.maven.apache.org/maven2/org/jdbi/jdbi3-guava-cache/3.49.3/jdbi3-guava-cache-3.49.3-cyclonedx.json",
+    "sha256": "87ab469a2c3e21f3dd4df772c5754ff1125916dca6ea1fadf54328088494b2c5",
+    "size": 27130,
+    "repo": "jdbi/jdbi3-guava-cache",
+    "nodes": 10,
+    "edges": 9,
+    "vcs": "https://github.com/jdbi/jdbi3-guava-cache/"
+  },
+  {
+    "id": "org.owasp.antisamy:antisamy:1.7.8",
+    "url": "https://repo.maven.apache.org/maven2/org/owasp/antisamy/antisamy/1.7.8/antisamy-1.7.8-cyclonedx.json",
+    "sha256": "28c68a1d6a49012fab2df45fbd52021f744b7b83827ee5b38064a4ac00dfaf01",
+    "size": 52186,
+    "repo": "nahsra/antisamy",
+    "nodes": 19,
+    "edges": 23,
+    "vcs": "scm:git:git@github.com:nahsra/antisamy.git"
+  },
+  {
+    "id": "io.github.chains-project:maven-lockfile:5.5.2",
+    "url": "https://repo.maven.apache.org/maven2/io/github/chains-project/maven-lockfile/5.5.2/maven-lockfile-5.5.2-cyclonedx.json",
+    "sha256": "7652f9235b617011ecf8073cc402109c9de9c74aa2330f44b0c6cb449a69718a",
+    "size": 210122,
+    "repo": "chains-project/maven-lockfile",
+    "nodes": 73,
+    "edges": 174,
+    "vcs": "https://github.com/chains-project/maven-lockfile/tree/v5.5.2/maven_plugin"
+  },
+  {
+    "id": "org.jreleaser:jreleaser-webhooks-java-sdk:1.18.0",
+    "url": "https://repo.maven.apache.org/maven2/org/jreleaser/jreleaser-webhooks-java-sdk/1.18.0/jreleaser-webhooks-java-sdk-1.18.0-cyclonedx.json",
+    "sha256": "a4d17b8764af363937926fab77dacd07b3663c56e9a7c1798e7f43b60e948ffd",
+    "size": 86587,
+    "repo": "jreleaser/jreleaser",
+    "nodes": 39,
+    "edges": 71,
+    "vcs": "https://github.com/jreleaser/jreleaser"
+  },
+  {
+    "id": "com.flowlogix.depchain:shiro-jakarta:56",
+    "url": "https://repo.maven.apache.org/maven2/com/flowlogix/depchain/shiro-jakarta/56/shiro-jakarta-56-cyclonedx.json",
+    "sha256": "b890815b60431993948ebb3b88ddcdc53d5a3f7e98cf581ca1143ec2d66b810a",
+    "size": 84538,
+    "repo": "flowlogix/depchain",
+    "nodes": 28,
+    "edges": 42,
+    "vcs": "https://github.com/flowlogix/depchain/tree/main"
+  },
+  {
+    "id": "com.github.camel-tooling:camel-lsp-server:1.31.0",
+    "url": "https://repo.maven.apache.org/maven2/com/github/camel-tooling/camel-lsp-server/1.31.0/camel-lsp-server-1.31.0-cyclonedx.json",
+    "sha256": "c66352941c6da5986debf1537c0544442a03859ecfae499860516e6313c4ffaf",
+    "size": 376796,
+    "repo": "camel-tooling/camel-language-server",
+    "nodes": 134,
+    "edges": 342,
+    "vcs": "https://github.com/camel-tooling/camel-language-server"
+  },
+  {
+    "id": "com.github.mwiede:jsch:0.2.25",
+    "url": "https://repo.maven.apache.org/maven2/com/github/mwiede/jsch/0.2.25/jsch-0.2.25-cyclonedx.json",
+    "sha256": "d36748f09058689539087b73a663d07f811cddb6a41b1edaf64c449f4d9c4442",
+    "size": 19505,
+    "repo": "mwiede/jsch",
+    "nodes": 7,
+    "edges": 7,
+    "vcs": "https://github.com/mwiede/jsch"
+  },
+  {
+    "id": "org.sonarsource.scanner.maven:sonar-maven-plugin:5.1.0.4751",
+    "url": "https://repo.maven.apache.org/maven2/org/sonarsource/scanner/maven/sonar-maven-plugin/5.1.0.4751/sonar-maven-plugin-5.1.0.4751-cyclonedx.json",
+    "sha256": "4b8aed8daf0ad190492c9b4258e48e48cb08e9413ab9097ce7c0a0c92b12490f",
+    "size": 221188,
+    "repo": "sonarsource/sonar-scanner-maven",
+    "nodes": 81,
+    "edges": 182,
+    "vcs": "https://github.com/SonarSource/sonar-scanner-maven/sonar-maven-plugin"
+  },
+  {
+    "id": "com.flowlogix:flowlogix-datamodel:9.0.10",
+    "url": "https://repo.maven.apache.org/maven2/com/flowlogix/flowlogix-datamodel/9.0.10/flowlogix-datamodel-9.0.10-cyclonedx.json",
+    "sha256": "e873d4e7142a57cf927f60eac5e0d5bf9e590c4fdab8747bb21970b23d41c711",
+    "size": 112568,
+    "repo": "flowlogix/flowlogix",
+    "nodes": 39,
+    "edges": 42,
+    "vcs": "https://github.com/flowlogix/flowlogix"
+  },
+  {
+    "id": "de.frachtwerk:essencium-backend:2.10.2",
+    "url": "https://repo.maven.apache.org/maven2/de/frachtwerk/essencium-backend/2.10.2/essencium-backend-2.10.2-cyclonedx.json",
+    "sha256": "0a54aa8cb5dbcccb6cabe91bab3550227f310ea0e8d6fc2cb5f631f002ba3abd",
+    "size": 348486,
+    "repo": "frachtwerk/essencium-backend",
+    "nodes": 132,
+    "edges": 301,
+    "vcs": "https://github.com/Frachtwerk/essencium-backend/tree/main"
+  },
+  {
+    "id": "fr.inria.gforge.spoon:spoon-javadoc:11.2.1-beta-8",
+    "url": "https://repo.maven.apache.org/maven2/fr/inria/gforge/spoon/spoon-javadoc/11.2.1-beta-8/spoon-javadoc-11.2.1-beta-8-cyclonedx.json",
+    "sha256": "b54c6b0a5e950b4fa6bcc359037cefa424cc58e1422f8b56ae76de6104d88989",
+    "size": 52471,
+    "repo": "inria/spoon-javadoc",
+    "nodes": 19,
+    "edges": 22,
+    "vcs": "https://github.com/INRIA/spoon-javadoc"
+  },
+  {
+    "id": "au.com.acegi:xml-format-maven-plugin:4.1.0",
+    "url": "https://repo.maven.apache.org/maven2/au/com/acegi/xml-format-maven-plugin/4.1.0/xml-format-maven-plugin-4.1.0-cyclonedx.json",
+    "sha256": "47d8d4c8d2c8beea948069557e276ad94db91949a81f62f32388d8848c1d609a",
+    "size": 121554,
+    "repo": "acegi/xml-format-maven-plugin",
+    "nodes": 42,
+    "edges": 89,
+    "vcs": "https://github.com/acegi/xml-format-maven-plugin"
+  },
+  {
+    "id": "com.github.spotbugs:spotbugs-maven-plugin:4.9.3.0",
+    "url": "https://repo.maven.apache.org/maven2/com/github/spotbugs/spotbugs-maven-plugin/4.9.3.0/spotbugs-maven-plugin-4.9.3.0-cyclonedx.json",
+    "sha256": "f50e7c1951e8be5b83c1ed5479e544c1bf44f41568fde3caa3f6c86cf285179e",
+    "size": 304791,
+    "repo": "spotbugs/spotbugs-maven-plugin",
+    "nodes": 103,
+    "edges": 266,
+    "vcs": "https://github.com/spotbugs/spotbugs-maven-plugin"
+  },
+  {
+    "id": "nl.basjes.maven.enforcer.codeowners:codeowners-enforcer-rules:1.11.3",
+    "url": "https://repo.maven.apache.org/maven2/nl/basjes/maven/enforcer/codeowners/codeowners-enforcer-rules/1.11.3/codeowners-enforcer-rules-1.11.3-cyclonedx.json",
+    "sha256": "6e978b13a43786edccca08f8d1a380593d9aa6eb16a8ecbb431b71e1ab8786c5",
+    "size": 197306,
+    "repo": "nielsbasjes/codeowners",
+    "nodes": 66,
+    "edges": 130,
+    "vcs": "https://github.com/nielsbasjes/codeowners"
+  },
+  {
+    "id": "com.github.hazendaz.maven:whitespace-maven-plugin:1.5.0",
+    "url": "https://repo.maven.apache.org/maven2/com/github/hazendaz/maven/whitespace-maven-plugin/1.5.0/whitespace-maven-plugin-1.5.0-cyclonedx.json",
+    "sha256": "07aea49e5452b7b1219df4704a60c2fec12f78c12395b4587558ba28283d0b13",
+    "size": 57935,
+    "repo": "hazendaz/whitespace-maven-plugin",
+    "nodes": 20,
+    "edges": 23,
+    "vcs": "https://github.com/hazendaz/whitespace-maven-plugin"
+  },
+  {
+    "id": "nl.basjes.parse.useragent:yauaa-trino:7.30.0",
+    "url": "https://repo.maven.apache.org/maven2/nl/basjes/parse/useragent/yauaa-trino/7.30.0/yauaa-trino-7.30.0-cyclonedx.json",
+    "sha256": "33ffc0a25ee94035190cf0bc4100d93a0aa175345ad9e077ff124dc863c02782",
+    "size": 48834,
+    "repo": "nielsbasjes/yauaa",
+    "nodes": 19,
+    "edges": 20,
+    "vcs": "https://github.com/nielsbasjes/yauaa"
+  },
+  {
+    "id": "io.smallrye.reactive:vertx-mutiny-generator:3.18.1",
+    "url": "https://repo.maven.apache.org/maven2/io/smallrye/reactive/vertx-mutiny-generator/3.18.1/vertx-mutiny-generator-3.18.1-cyclonedx.json",
+    "sha256": "01893a1bf28b6285e837f6d726a948a7b4eb47cfc5492cec35263f730d78137a",
+    "size": 56935,
+    "repo": "smallrye/smallrye-mutiny-vertx-bindings",
+    "nodes": 21,
+    "edges": 67,
+    "vcs": "https://github.com/smallrye/smallrye-mutiny-vertx-bindings/vertx-mutiny-generator"
+  },
+  {
+    "id": "io.telicent.smart-caches:projectors-core:0.29.1",
+    "url": "https://repo.maven.apache.org/maven2/io/telicent/smart-caches/projectors-core/0.29.1/projectors-core-0.29.1-cyclonedx.json",
+    "sha256": "ba729e944c53ef5f592e185a723d5ae6d2c19512975c8e860b4289e438a18216",
+    "size": 51498,
+    "repo": "telicent-oss/smart-caches-core",
+    "nodes": 19,
+    "edges": 30,
+    "vcs": "https://github.com/telicent-oss/smart-caches-core/projectors-core"
+  },
+  {
+    "id": "org.apache.maven.indexer:search-backend-indexer:7.1.6",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/indexer/search-backend-indexer/7.1.6/search-backend-indexer-7.1.6-cyclonedx.json",
+    "sha256": "2df8d6589c61ae380b4da823d624bb9c59098a8a08df616c3be1aef765b75ac1",
+    "size": 50342,
+    "repo": "apache/maven-indexer",
+    "nodes": 18,
+    "edges": 28,
+    "vcs": "https://github.com/apache/maven-indexer/tree/maven-indexer-7.1.6/search-backend-indexer"
+  }
+]

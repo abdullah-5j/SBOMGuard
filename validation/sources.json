@@ -1,0 +1,146 @@
+[
+  {
+    "id": "trivy",
+    "category": "release",
+    "spec": "1.6",
+    "url": "https://github.com/aquasecurity/trivy/releases/download/v0.77.0/bom.json",
+    "sha256": "ed08fbbfcb3afb3103b7ff3184460153d04f328bc8edf71e55e881cd93653def"
+  },
+  {
+    "id": "gomod",
+    "category": "release",
+    "spec": "1.6",
+    "url": "https://github.com/CycloneDX/cyclonedx-gomod/releases/download/v1.12.0/cyclonedx-gomod_1.12.0_darwin_amd64.bom.json",
+    "sha256": "bb53d2202ac69465ba6851dc92c9fdd10bf94caf75a0efe70a23e4531364e27b"
+  },
+  {
+    "id": "cdxgen11-7",
+    "category": "release",
+    "spec": "1.6",
+    "url": "https://github.com/CycloneDX/cdxgen/releases/download/v11.7.0/sbom-build.cdx.json",
+    "sha256": "3d5178b9afd7c14c40d7ae425f154ef604d707cf9b37cb937e02473d903cdc79"
+  },
+  {
+    "id": "cdxgen11-11",
+    "category": "release",
+    "spec": "1.6",
+    "url": "https://github.com/CycloneDX/cdxgen/releases/download/v11.11.0/sbom-build.cdx.json",
+    "sha256": "fd305d77d5673fac4717ff4cee2fb44b83bee48c5e178cf58af7e51bde9ceb55"
+  },
+  {
+    "id": "cdxgen12",
+    "category": "release",
+    "spec": "1.6",
+    "url": "https://github.com/CycloneDX/cdxgen/releases/download/v12.0.0/sbom-build.cdx.json",
+    "sha256": "7165ec42fd5ad738b5b1b45b4fcb47f152047ec061fe131d8aecf1d0b63d3a29"
+  },
+  {
+    "id": "npm-dev",
+    "category": "example",
+    "spec": "1.6",
+    "url": "https://raw.githubusercontent.com/CycloneDX/cyclonedx-node-npm/d9be4d94e02492d072bbe92ac623328e857ea267/demo/dev-dependencies/example-results/flat/bom.1.6.json",
+    "sha256": "a880ba1bba34609704a0272692ad068f603b14127df2a06499918e0e00f57519"
+  },
+  {
+    "id": "npm-workspaces",
+    "category": "example",
+    "spec": "1.6",
+    "url": "https://raw.githubusercontent.com/CycloneDX/cyclonedx-node-npm/d9be4d94e02492d072bbe92ac623328e857ea267/demo/local-workspaces/example-results/bare/bom.1.6.json",
+    "sha256": "dd2054af71c75ec1fdae047ae8c6939c49ec93716622ae064a1873d621a69212"
+  },
+  {
+    "id": "npm-integrity",
+    "category": "example",
+    "spec": "1.6",
+    "url": "https://raw.githubusercontent.com/CycloneDX/cyclonedx-node-npm/d9be4d94e02492d072bbe92ac623328e857ea267/demo/package-integrity/example-results/bare/bom.1.6.json",
+    "sha256": "f9e41387286a1be1dfa65ebb0833fefdf856ac93d4504226d0ed3a03934e461e"
+  },
+  {
+    "id": "npm-local",
+    "category": "example",
+    "spec": "1.6",
+    "url": "https://raw.githubusercontent.com/CycloneDX/cyclonedx-node-npm/d9be4d94e02492d072bbe92ac623328e857ea267/demo/local-dependencies/example-results/bare/bom.1.6.json",
+    "sha256": "c1490958f468912f4ef327345e54a47b5432c391e4121533719e2542685ba057"
+  },
+  {
+    "id": "python-pdm",
+    "category": "example",
+    "spec": "1.6",
+    "url": "https://raw.githubusercontent.com/CycloneDX/cyclonedx-python/180d13778276ce622deaff8145c4d0f54e2bfcbe/tests/_data/snapshots/environment/plain_via-pdm_1.6.json.bin",
+    "sha256": "79c1c0fdcde9a59d6770e1817729ce1e7a8c4baa16158dd1b5c267980c14c285"
+  },
+  {
+    "id": "python-poetry",
+    "category": "example",
+    "spec": "1.6",
+    "url": "https://raw.githubusercontent.com/CycloneDX/cyclonedx-python/180d13778276ce622deaff8145c4d0f54e2bfcbe/tests/_data/snapshots/poetry/plain_local_lock10_1.6.json.bin",
+    "sha256": "3479abed4e594d055ec7b89445488136317f3431348d8bc1753f4a5a85733c96"
+  },
+  {
+    "id": "python-pipenv",
+    "category": "example",
+    "spec": "1.6",
+    "url": "https://raw.githubusercontent.com/CycloneDX/cyclonedx-python/180d13778276ce622deaff8145c4d0f54e2bfcbe/tests/_data/snapshots/pipenv/plain_category-deps_1.6.json.bin",
+    "sha256": "9289398c5d8926cac1aedd42288ff2399d65cb7c0a60cf754a1a1c934015f564"
+  },
+  {
+    "id": "python-frozen",
+    "category": "example",
+    "spec": "1.6",
+    "url": "https://raw.githubusercontent.com/CycloneDX/cyclonedx-python/180d13778276ce622deaff8145c4d0f54e2bfcbe/tests/_data/snapshots/requirements/stream_frozen_1.6.json.bin",
+    "sha256": "9e4010dbb9714576bbf1b47065096da18b644c6c2dc7af0d7dda3000fc0cce32"
+  },
+  {
+    "id": "python-group",
+    "category": "example",
+    "spec": "1.6",
+    "url": "https://raw.githubusercontent.com/CycloneDX/cyclonedx-python/180d13778276ce622deaff8145c4d0f54e2bfcbe/tests/_data/snapshots/poetry/no-dev_group-deps_lock20_1.6.json.bin",
+    "sha256": "790a051e42a79f3ea78565fc3fb8c0f05ca63c0f5341245db93f2969c9c02cc7"
+  },
+  {
+    "id": "dt-api",
+    "category": "boundary",
+    "spec": "1.4",
+    "url": "https://github.com/DependencyTrack/dependency-track/releases/download/5.2.3/bom.json",
+    "sha256": "974a3e13ad6157648c651c2fbfd922ce3a64793bf08bbe55fe3c39edd6592967"
+  },
+  {
+    "id": "dt-frontend",
+    "category": "boundary",
+    "spec": "1.3",
+    "url": "https://github.com/DependencyTrack/frontend/releases/download/5.2.3/bom.json",
+    "sha256": "91d4dd3869da4d29aa3f66362078947a730f02a3f17ca3d1412e5caed1fde007"
+  },
+  {
+    "id": "dt-api4",
+    "category": "boundary",
+    "spec": "1.5",
+    "url": "https://github.com/DependencyTrack/dependency-track/releases/download/4.13.6/bom.json",
+    "sha256": "18870ea28a003fe4ee51b982d5215e71ca992d453d55edfff2ab20c78cb9e97d"
+  },
+  {
+    "id": "cdxgen13",
+    "category": "boundary",
+    "spec": "1.7",
+    "url": "https://github.com/CycloneDX/cdxgen/releases/download/v13.11.0/sbom-build.cdx.json",
+    "sha256": "833f3d2ce6d1446d0e9fbf7dc82635c0132b4876a476ed4d1e967071ce992995"
+  },
+  {
+    "id": "bom-1.6.schema",
+    "category": "schema",
+    "url": "https://raw.githubusercontent.com/CycloneDX/specification/52dc6af1178c975df9b4e880ed34fee682daa7de/schema/bom-1.6.schema.json",
+    "sha256": "18f57f7482593bad9f21b4feed09084640cbeff419d62ad5090c5ceccca5b37d"
+  },
+  {
+    "id": "jsf-0.82.schema",
+    "category": "schema",
+    "url": "https://raw.githubusercontent.com/CycloneDX/specification/52dc6af1178c975df9b4e880ed34fee682daa7de/schema/jsf-0.82.schema.json",
+    "sha256": "8bae002c25e723db7ee1f26afde680ae1a2b1a8f6b4b4b0fd65dc3becb090aae"
+  },
+  {
+    "id": "spdx.schema",
+    "category": "schema",
+    "url": "https://raw.githubusercontent.com/CycloneDX/specification/52dc6af1178c975df9b4e880ed34fee682daa7de/schema/spdx.schema.json",
+    "sha256": "4b345e2329f209f34e960ae2a8e7cb46a166907e6a45e94978565925dc47b359"
+  }
+]

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use SBOMGuard in your research, please cite this software and identify the study protocol."
+type: software
+title: "SBOMGuard"
+version: "0.1.0-rc.7"
+authors:
+  - given-names: Muhammad
+    family-names: Abdullah
+license: MIT
+abstract: "Local verification of component identity and declared dependency paths across CycloneDX merges."
+keywords:
+  - CycloneDX
+  - SBOM
+  - software supply chain
+  - dependency graphs

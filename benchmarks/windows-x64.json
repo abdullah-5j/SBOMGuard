@@ -1,0 +1,149 @@
+{
+  "version": "sbomguard 0.1.0-rc.1",
+  "binary_sha256": "f336e8de489a0d48ebe8e381feac9835a42bf7dc12231893f8d35868e4fff64f",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "logical_cpus": 12,
+  "ram_gib": 15.7,
+  "python": "3.14.7",
+  "psutil": "7.2.2",
+  "metric": "sampled peak working set",
+  "cases": [
+    {
+      "shape": "tree",
+      "merged_nodes": 1000,
+      "merged_links": 998,
+      "input_bytes": 259077,
+      "samples_ms": [
+        108.805,
+        92.801,
+        86.932,
+        72.083,
+        110.592,
+        106.074,
+        69.884
+      ],
+      "median_ms": 92.801,
+      "peak_mib": 12.93
+    },
+    {
+      "shape": "tree",
+      "merged_nodes": 5000,
+      "merged_links": 4998,
+      "input_bytes": 1333077,
+      "samples_ms": [
+        289.758,
+        304.413,
+        342.794,
+        303.79,
+        229.218,
+        232.587,
+        265.342
+      ],
+      "median_ms": 289.758,
+      "peak_mib": 40.75
+    },
+    {
+      "shape": "tree",
+      "merged_nodes": 10000,
+      "merged_links": 9998,
+      "input_bytes": 2688077,
+      "samples_ms": [
+        545.698,
+        598.72,
+        484.654,
+        525.451,
+        524.267,
+        458.28,
+        509.957
+      ],
+      "median_ms": 524.267,
+      "peak_mib": 74.34
+    },
+    {
+      "shape": "tree",
+      "merged_nodes": 20000,
+      "merged_links": 19998,
+      "input_bytes": 5398077,
+      "samples_ms": [
+        1144.979,
+        1007.099,
+        595.892,
+        508.118,
+        621.087,
+        567.972,
+        502.804
+      ],
+      "median_ms": 595.892,
+      "peak_mib": 141.3
+    },
+    {
+      "shape": "dag",
+      "merged_nodes": 10000,
+      "merged_links": 19988,
+      "input_bytes": 2833549,
+      "samples_ms": [
+        397.212,
+        406.859,
+        316.311,
+        342.441,
+        327.762,
+        316.119,
+        303.727
+      ],
+      "median_ms": 327.762,
+      "peak_mib": 106.63
+    },
+    {
+      "shape": "redirect",
+      "merged_nodes": 10000,
+      "merged_links": 9998,
+      "input_bytes": 2688077,
+      "samples_ms": [
+        382.93,
+        421.568,
+        353.748,
+        230.621,
+        226.998,
+        449.991,
+        438.212
+      ],
+      "median_ms": 382.93,
+      "peak_mib": 74.05
+    },
+    {
+      "shape": "versions",
+      "merged_nodes": 1000,
+      "merged_links": 998,
+      "input_bytes": 259517,
+      "samples_ms": [
+        87.647,
+        93.946,
+        79.013,
+        64.167,
+        69.081,
+        72.715,
+        80.435
+      ],
+      "median_ms": 79.013,
+      "peak_mib": 12.93
+    },
+    {
+      "shape": "versions",
+      "merged_nodes": 5000,
+      "merged_links": 4998,
+      "input_bytes": 1337517,
+      "samples_ms": [
+        303.874,
+        276.624,
+        329.263,
+        306.814,
+        309.483,
+        280.494,
+        287.298
+      ],
+      "median_ms": 303.874,
+      "peak_mib": 40.34
+    }
+  ]
+}

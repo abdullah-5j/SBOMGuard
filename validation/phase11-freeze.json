@@ -1,0 +1,36 @@
+{
+  "version": "0.1.0-rc.4",
+  "binary": "181a9ad1df6d6f7a9edf7ec6731de76b28797fcbff876b56f0db919e2fb2a9e7",
+  "archives": {
+    "sbomguard-0.1.0-rc.4-source.zip": "5b0b1ccc5090847947d4a2a8336aa4500c2b17b9d266e2a620071d1eaddde37b",
+    "sbomguard-0.1.0-rc.4-x86_64-pc-windows-msvc.zip": "4bafef300993dca722110934d752eec9311ecdee22e46784f66e52e32e272229"
+  },
+  "files": {
+    "Cargo.lock": "7222152d0d5c33e659b43a37e3b69856fc64d6a774f6070ea80134a9e771874f",
+    "Cargo.toml": "7487a5cbdd9b7f08aa5604931717ce6d7b4384ef85dd445444d43a7d6f3bd821",
+    "crates/sbomguard-cli/Cargo.toml": "22807c5eef24346d20203732be3bccd7197a1f501e984ac590e667e54d4465ea",
+    "crates/sbomguard-cli/src/html.rs": "32d60bcfb99aa97f89aace20b17e1fe2db304c47c5d3d1ce737592f7efd5c87e",
+    "crates/sbomguard-cli/src/main.rs": "e9bbc6641a4a5724a3023c7915043073f6fd2c97cef95edccc37cde4cd24057e",
+    "crates/sbomguard-cli/src/report-head.html": "06880d362285f868b59538281380e68ed81e011720fd867b1b826815fcc91060",
+    "crates/sbomguard-cli/tests/cli.rs": "19549e31787a623423eb6a639cb53bd51a517edd787ed84f54708cf05a1f4cd9",
+    "crates/sbomguard-core/Cargo.toml": "b4c94dfeb1389a0a87b8d9a4b2dbb582c1740eea4fd856201b8345a7aa4770ae",
+    "crates/sbomguard-core/src/context.rs": "4f42da6df2b81203357736185bda72b9126a1e6374ad6caf35bc68c9aebcb54c",
+    "crates/sbomguard-core/src/document.rs": "5a9e68f29e04cc376d9325508465f8c1bbbec0f9c9f2b56d44e5b02a91c709ee",
+    "crates/sbomguard-core/src/graph.rs": "8b12aa1574643f992cd59cf72077e60db0391ff7b926c63a6b82aa20e4c848ae",
+    "crates/sbomguard-core/src/identity.rs": "35568a9d509a6bbc5e8a8e25e1b4db22540a3fef675a26e564cf5e6fe6db5c2a",
+    "crates/sbomguard-core/src/lib.rs": "a8fa234b50c0d7972a54d759ccde526c265fcf2a71eff8e8768626f460691e14",
+    "crates/sbomguard-core/src/provenance.rs": "743832fe0fe18c14ef44eaa278358b55775e6989294618b4b4ca2e8e678849ff",
+    "crates/sbomguard-core/src/reconcile.rs": "378e6aa4163b830bdfc0930ef78e95e0a9145d644e67022a3b7f666f769cf584",
+    "crates/sbomguard-core/src/report.rs": "25e79834378049f41922eda0ac31a7af11adbc6c13a540e4fc5b3d3970a30671",
+    "crates/sbomguard-core/src/scope.rs": "190dbb0b1ac2f71703e3c9e521ee23b1979d2c34b4e1890ced06c6065ca3a834",
+    "crates/sbomguard-core/src/wire.rs": "cabb746cefea2b7284acd93170eead44b28512989e304c9882b83ff19972996f",
+    "crates/sbomguard-core/tests/behavior.rs": "5349ddc58cea01cc7fee4682f1ae6dc1e1051a603c05fcd8db9c99b513d31976",
+    "crates/sbomguard-core/tests/phase03.rs": "eb626c450db402cfb11607b45471903dcd58dbc6c72a696d7cb9ecc68a2d168a",
+    "crates/sbomguard-core/tests/phase04.rs": "40c59c6d4e926b8b34a90642f9ab636ce13738911798eab40864a8e1ff932220",
+    "crates/sbomguard-core/tests/phase05.rs": "32c8dae61caa671ca8ab0dfcfa8d367135239ea337f99440ac3148b8f71246d5",
+    "crates/sbomguard-core/tests/phase06.rs": "a93baf3e7ca328a753502273b5d4b197da5ed04f0400adb5a94119db64e3bba6",
+    "crates/sbomguard-core/tests/phase07.rs": "30fe577d2b2f463b7c97944416642d269b447eada3dc5ec8e36ed3d3b7f26092",
+    "crates/sbomguard-core/tests/phase10.rs": "c3356606e7cf0519e8cd12ec40d1e21a60ffe6a7523347e24793c67afc99020f",
+    "crates/sbomguard-core/tests/regression.rs": "d495737505cf96d9d385119f044396e81b9818d4e29de9197b149fafc76acb88"
+  }
+}

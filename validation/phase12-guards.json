@@ -1,0 +1,8 @@
+{
+  "binary": "32b42d131f1df2f5f6d0eaaa0e5977e7fc39c7c699324c8c3524d8c546b6cba8",
+  "passed": {
+    "version_only": 45,
+    "competing": 45,
+    "unrelated": 45
+  }
+}

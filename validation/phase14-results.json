@@ -1,0 +1,4013 @@
+{
+  "binaries": [
+    "d04abf221ce7be185d52f91b1fb04284d929700fae86be8ae79d519809265f6c",
+    "a78415873193bca2886940c01675aacd503bb4f4e64ecf7a03ccc226f383e960"
+  ],
+  "labels": "793171934eeefe919591011a89178a3a0b62740aba8a84d7ee6402b12bfe6472",
+  "invocations": 4725,
+  "skipped": [
+    [
+      "container-caddy",
+      "npm-repository-dispatch",
+      "enriched",
+      "Eligible gaining roots already versioned"
+    ],
+    [
+      "npm-find-comment",
+      "container-golang",
+      "enriched",
+      "Eligible gaining roots already versioned"
+    ],
+    [
+      "container-rust",
+      "npm-create-or-update-comment",
+      "enriched",
+      "Eligible gaining roots already versioned"
+    ],
+    [
+      "npm-create-issue-from-file",
+      "container-varnish",
+      "enriched",
+      "Eligible gaining roots already versioned"
+    ],
+    [
+      "container-rabbitmq",
+      "npm-slash-command-dispatch",
+      "enriched",
+      "Eligible gaining roots already versioned"
+    ]
+  ],
+  "same_mappings": 945,
+  "real": {
+    "n": 700,
+    "scored": 699,
+    "valid": 698,
+    "verdicts": {
+      "Review": 597,
+      "Inconsistent": 103
+    },
+    "scopes": {
+      "scored": 699,
+      "broken_references": 1
+    },
+    "events": {
+      "tp": 120,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "outputs": {
+      "tp": 105,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 594,
+      "fpr": 0.0
+    },
+    "default": {
+      "all": 103,
+      "positive": 102,
+      "negative": 0,
+      "errors": 0
+    },
+    "strict": {
+      "all": 700,
+      "positive": 105,
+      "negative": 594,
+      "errors": 0
+    },
+    "assignments": 0,
+    "occurrences": 0,
+    "wrong": 0,
+    "invalid": 0,
+    "unscored_flags": 0,
+    "findings": {
+      "SG007": 11566,
+      "SG003": 102,
+      "SG004": 678,
+      "SG006": 678,
+      "SG005": 150,
+      "SG009": 120,
+      "SG001": 6
+    },
+    "gain_expected": 0,
+    "gain_hits": 0,
+    "peers": 0,
+    "unsupported": 0,
+    "missing": 102,
+    "missing_hits": 102,
+    "missing_extra": 0,
+    "missed_absent": 0,
+    "duplicates": 6,
+    "duplicate_hits": 6,
+    "duplicate_extra": 0,
+    "dangling": 0,
+    "dangling_hits": 0,
+    "dangling_extra": 0,
+    "graph": {
+      "all": 700,
+      "positive": 105,
+      "negative": 594,
+      "errors": 0
+    },
+    "relief": 0,
+    "root_checks": 1440,
+    "wrong_roots": 0,
+    "pairs": 50,
+    "assembly": {
+      "all": 476,
+      "positive": 105,
+      "negative": 370,
+      "errors": 0
+    },
+    "prior_graph": 700,
+    "prior_tp": 120,
+    "added": 0,
+    "isolated": 0,
+    "omitted_leaves": 27040,
+    "by_mode": {
+      "asm-assembly": {
+        "n": 100,
+        "scored": 100,
+        "valid": 100,
+        "verdicts": {
+          "Inconsistent": 34,
+          "Review": 66
+        },
+        "scopes": {
+          "scored": 100
+        },
+        "events": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 35,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 65,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 34,
+          "positive": 34,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 100,
+          "positive": 35,
+          "negative": 65,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 1652,
+          "SG003": 34,
+          "SG004": 226,
+          "SG006": 226,
+          "SG005": 50,
+          "SG009": 40
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 34,
+        "missing_hits": 34,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 100,
+          "positive": 35,
+          "negative": 65,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 212,
+        "wrong_roots": 0,
+        "pairs": 50,
+        "assembly": {
+          "all": 44,
+          "positive": 35,
+          "negative": 9,
+          "errors": 0
+        },
+        "prior_graph": 100,
+        "prior_tp": 40,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 6760
+      },
+      "asm-flat": {
+        "n": 100,
+        "scored": 100,
+        "valid": 100,
+        "verdicts": {
+          "Inconsistent": 34,
+          "Review": 66
+        },
+        "scopes": {
+          "scored": 100
+        },
+        "events": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 35,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 65,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 34,
+          "positive": 34,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 100,
+          "positive": 35,
+          "negative": 65,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 1652,
+          "SG003": 34,
+          "SG004": 226,
+          "SG006": 226,
+          "SG005": 50,
+          "SG009": 40
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 34,
+        "missing_hits": 34,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 100,
+          "positive": 35,
+          "negative": 65,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 212,
+        "wrong_roots": 0,
+        "pairs": 50,
+        "assembly": {
+          "all": 44,
+          "positive": 35,
+          "negative": 9,
+          "errors": 0
+        },
+        "prior_graph": 100,
+        "prior_tp": 40,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 6760
+      },
+      "asm-hier": {
+        "n": 100,
+        "scored": 99,
+        "valid": 100,
+        "verdicts": {
+          "Inconsistent": 35,
+          "Review": 65
+        },
+        "scopes": {
+          "scored": 99,
+          "broken_references": 1
+        },
+        "events": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 35,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 64,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 35,
+          "positive": 34,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 100,
+          "positive": 35,
+          "negative": 64,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 1646,
+          "SG003": 34,
+          "SG004": 226,
+          "SG006": 226,
+          "SG005": 50,
+          "SG009": 40,
+          "SG001": 6
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 34,
+        "missing_hits": 34,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 6,
+        "duplicate_hits": 6,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 100,
+          "positive": 35,
+          "negative": 64,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 210,
+        "wrong_roots": 0,
+        "pairs": 50,
+        "assembly": {
+          "all": 44,
+          "positive": 35,
+          "negative": 8,
+          "errors": 0
+        },
+        "prior_graph": 100,
+        "prior_tp": 40,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 6760
+      },
+      "cdx-flat": {
+        "n": 100,
+        "scored": 100,
+        "valid": 100,
+        "verdicts": {
+          "Review": 100
+        },
+        "scopes": {
+          "scored": 100
+        },
+        "events": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null
+        },
+        "outputs": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 100,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 0,
+          "positive": 0,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 100,
+          "positive": 0,
+          "negative": 100,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 1654
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 0,
+        "missing_hits": 0,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 100,
+          "positive": 0,
+          "negative": 100,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 212,
+        "wrong_roots": 0,
+        "pairs": 50,
+        "assembly": {
+          "all": 100,
+          "positive": 0,
+          "negative": 100,
+          "errors": 0
+        },
+        "prior_graph": 100,
+        "prior_tp": 0,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 0
+      },
+      "cdx-hier": {
+        "n": 100,
+        "scored": 100,
+        "valid": 100,
+        "verdicts": {
+          "Review": 100
+        },
+        "scopes": {
+          "scored": 100
+        },
+        "events": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null
+        },
+        "outputs": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 100,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 0,
+          "positive": 0,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 100,
+          "positive": 0,
+          "negative": 100,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 1654
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 0,
+        "missing_hits": 0,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 100,
+          "positive": 0,
+          "negative": 100,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 212,
+        "wrong_roots": 0,
+        "pairs": 50,
+        "assembly": {
+          "all": 44,
+          "positive": 0,
+          "negative": 44,
+          "errors": 0
+        },
+        "prior_graph": 100,
+        "prior_tp": 0,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 6760
+      },
+      "ev-flat": {
+        "n": 100,
+        "scored": 100,
+        "valid": 99,
+        "verdicts": {
+          "Review": 100
+        },
+        "scopes": {
+          "scored": 100
+        },
+        "events": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null
+        },
+        "outputs": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 100,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 0,
+          "positive": 0,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 100,
+          "positive": 0,
+          "negative": 100,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 1654
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 0,
+        "missing_hits": 0,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 100,
+          "positive": 0,
+          "negative": 100,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 191,
+        "wrong_roots": 0,
+        "pairs": 50,
+        "assembly": {
+          "all": 100,
+          "positive": 0,
+          "negative": 100,
+          "errors": 0
+        },
+        "prior_graph": 100,
+        "prior_tp": 0,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 0
+      },
+      "ev-hier": {
+        "n": 100,
+        "scored": 100,
+        "valid": 99,
+        "verdicts": {
+          "Review": 100
+        },
+        "scopes": {
+          "scored": 100
+        },
+        "events": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null
+        },
+        "outputs": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 100,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 0,
+          "positive": 0,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 100,
+          "positive": 0,
+          "negative": 100,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 1654
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 0,
+        "missing_hits": 0,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 100,
+          "positive": 0,
+          "negative": 100,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 191,
+        "wrong_roots": 0,
+        "pairs": 50,
+        "assembly": {
+          "all": 100,
+          "positive": 0,
+          "negative": 100,
+          "errors": 0
+        },
+        "prior_graph": 100,
+        "prior_tp": 0,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 0
+      }
+    },
+    "by_generators": {
+      "cyclonedx-npm + syft": {
+        "n": 84,
+        "scored": 84,
+        "valid": 84,
+        "verdicts": {
+          "Review": 60,
+          "Inconsistent": 24
+        },
+        "scopes": {
+          "scored": 84
+        },
+        "events": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 60,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 24,
+          "positive": 24,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 84,
+          "positive": 24,
+          "negative": 60,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 2464,
+          "SG003": 24,
+          "SG004": 162,
+          "SG006": 162,
+          "SG005": 36,
+          "SG009": 24
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 24,
+        "missing_hits": 24,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 84,
+          "positive": 24,
+          "negative": 60,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 156,
+        "wrong_roots": 0,
+        "pairs": 6,
+        "assembly": {
+          "all": 84,
+          "positive": 24,
+          "negative": 60,
+          "errors": 0
+        },
+        "prior_graph": 84,
+        "prior_tp": 24,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 0
+      },
+      "cyclonedx-npm + trivy": {
+        "n": 196,
+        "scored": 196,
+        "valid": 196,
+        "verdicts": {
+          "Review": 118,
+          "Inconsistent": 78
+        },
+        "scopes": {
+          "scored": 196
+        },
+        "events": {
+          "tp": 78,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 78,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 118,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 78,
+          "positive": 78,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 196,
+          "positive": 78,
+          "negative": 118,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 5608,
+          "SG003": 78,
+          "SG004": 516,
+          "SG006": 516,
+          "SG005": 114,
+          "SG009": 78
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 78,
+        "missing_hits": 78,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 196,
+          "positive": 78,
+          "negative": 118,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 570,
+        "wrong_roots": 0,
+        "pairs": 14,
+        "assembly": {
+          "all": 196,
+          "positive": 78,
+          "negative": 118,
+          "errors": 0
+        },
+        "prior_graph": 196,
+        "prior_tp": 78,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 0
+      },
+      "syft + trivy": {
+        "n": 196,
+        "scored": 196,
+        "valid": 196,
+        "verdicts": {
+          "Review": 196
+        },
+        "scopes": {
+          "scored": 196
+        },
+        "events": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null
+        },
+        "outputs": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 196,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 0,
+          "positive": 0,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 196,
+          "positive": 0,
+          "negative": 196,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 938
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 0,
+        "missing_hits": 0,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 196,
+          "positive": 0,
+          "negative": 196,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 220,
+        "wrong_roots": 0,
+        "pairs": 14,
+        "assembly": {
+          "all": 92,
+          "positive": 0,
+          "negative": 92,
+          "errors": 0
+        },
+        "prior_graph": 196,
+        "prior_tp": 0,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 8792
+      },
+      "trivy + trivy": {
+        "n": 224,
+        "scored": 223,
+        "valid": 222,
+        "verdicts": {
+          "Review": 223,
+          "Inconsistent": 1
+        },
+        "scopes": {
+          "scored": 223,
+          "broken_references": 1
+        },
+        "events": {
+          "tp": 18,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 220,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 1,
+          "positive": 0,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 224,
+          "positive": 3,
+          "negative": 220,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 2556,
+          "SG009": 18,
+          "SG001": 6
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 0,
+        "missing_hits": 0,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 6,
+        "duplicate_hits": 6,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 224,
+          "positive": 3,
+          "negative": 220,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 494,
+        "wrong_roots": 0,
+        "pairs": 16,
+        "assembly": {
+          "all": 104,
+          "positive": 3,
+          "negative": 100,
+          "errors": 0
+        },
+        "prior_graph": 224,
+        "prior_tp": 18,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 18248
+      }
+    },
+    "by_ecosystems": {
+      "container + go": {
+        "n": 70,
+        "scored": 69,
+        "valid": 68,
+        "verdicts": {
+          "Review": 69,
+          "Inconsistent": 1
+        },
+        "scopes": {
+          "scored": 69,
+          "broken_references": 1
+        },
+        "events": {
+          "tp": 18,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 66,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 1,
+          "positive": 0,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 70,
+          "positive": 3,
+          "negative": 66,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 1226,
+          "SG009": 18,
+          "SG001": 6
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 0,
+        "missing_hits": 0,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 6,
+        "duplicate_hits": 6,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 70,
+          "positive": 3,
+          "negative": 66,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 150,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 38,
+          "positive": 3,
+          "negative": 34,
+          "errors": 0
+        },
+        "prior_graph": 70,
+        "prior_tp": 18,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 6432
+      },
+      "container + npm": {
+        "n": 70,
+        "scored": 70,
+        "valid": 70,
+        "verdicts": {
+          "Review": 40,
+          "Inconsistent": 30
+        },
+        "scopes": {
+          "scored": 70
+        },
+        "events": {
+          "tp": 30,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 30,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 40,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 30,
+          "positive": 30,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 70,
+          "positive": 30,
+          "negative": 40,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 2072,
+          "SG003": 30,
+          "SG004": 210,
+          "SG006": 210,
+          "SG005": 60,
+          "SG009": 30
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 30,
+        "missing_hits": 30,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 70,
+          "positive": 30,
+          "negative": 40,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 210,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 70,
+          "positive": 30,
+          "negative": 40,
+          "errors": 0
+        },
+        "prior_graph": 70,
+        "prior_tp": 30,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 0
+      },
+      "container + python": {
+        "n": 70,
+        "scored": 70,
+        "valid": 70,
+        "verdicts": {
+          "Review": 70
+        },
+        "scopes": {
+          "scored": 70
+        },
+        "events": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null
+        },
+        "outputs": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 70,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 0,
+          "positive": 0,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 70,
+          "positive": 0,
+          "negative": 70,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 672
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 0,
+        "missing_hits": 0,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 70,
+          "positive": 0,
+          "negative": 70,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 112,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 38,
+          "positive": 0,
+          "negative": 38,
+          "errors": 0
+        },
+        "prior_graph": 70,
+        "prior_tp": 0,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 1696
+      },
+      "container + rust": {
+        "n": 70,
+        "scored": 70,
+        "valid": 70,
+        "verdicts": {
+          "Review": 70
+        },
+        "scopes": {
+          "scored": 70
+        },
+        "events": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null
+        },
+        "outputs": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 70,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 0,
+          "positive": 0,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 70,
+          "positive": 0,
+          "negative": 70,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 756
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 0,
+        "missing_hits": 0,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 70,
+          "positive": 0,
+          "negative": 70,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 172,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 30,
+          "positive": 0,
+          "negative": 30,
+          "errors": 0
+        },
+        "prior_graph": 70,
+        "prior_tp": 0,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 2288
+      },
+      "go + npm": {
+        "n": 70,
+        "scored": 70,
+        "valid": 70,
+        "verdicts": {
+          "Review": 40,
+          "Inconsistent": 30
+        },
+        "scopes": {
+          "scored": 70
+        },
+        "events": {
+          "tp": 30,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 30,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 40,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 30,
+          "positive": 30,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 70,
+          "positive": 30,
+          "negative": 40,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 1828,
+          "SG003": 30,
+          "SG004": 192,
+          "SG006": 192,
+          "SG009": 30,
+          "SG005": 30
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 30,
+        "missing_hits": 30,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 70,
+          "positive": 30,
+          "negative": 40,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 200,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 70,
+          "positive": 30,
+          "negative": 40,
+          "errors": 0
+        },
+        "prior_graph": 70,
+        "prior_tp": 30,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 0
+      },
+      "go + python": {
+        "n": 70,
+        "scored": 70,
+        "valid": 70,
+        "verdicts": {
+          "Review": 70
+        },
+        "scopes": {
+          "scored": 70
+        },
+        "events": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null
+        },
+        "outputs": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 70,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 0,
+          "positive": 0,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 70,
+          "positive": 0,
+          "negative": 70,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 322
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 0,
+        "missing_hits": 0,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 70,
+          "positive": 0,
+          "negative": 70,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 112,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 30,
+          "positive": 0,
+          "negative": 30,
+          "errors": 0
+        },
+        "prior_graph": 70,
+        "prior_tp": 0,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 2256
+      },
+      "go + rust": {
+        "n": 70,
+        "scored": 70,
+        "valid": 70,
+        "verdicts": {
+          "Review": 70
+        },
+        "scopes": {
+          "scored": 70
+        },
+        "events": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null
+        },
+        "outputs": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 70,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 0,
+          "positive": 0,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 70,
+          "positive": 0,
+          "negative": 70,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 308
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 0,
+        "missing_hits": 0,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 70,
+          "positive": 0,
+          "negative": 70,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 98,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 30,
+          "positive": 0,
+          "negative": 30,
+          "errors": 0
+        },
+        "prior_graph": 70,
+        "prior_tp": 0,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 12096
+      },
+      "npm + python": {
+        "n": 70,
+        "scored": 70,
+        "valid": 70,
+        "verdicts": {
+          "Review": 46,
+          "Inconsistent": 24
+        },
+        "scopes": {
+          "scored": 70
+        },
+        "events": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 46,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 24,
+          "positive": 24,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 70,
+          "positive": 24,
+          "negative": 46,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 1582,
+          "SG003": 24,
+          "SG004": 162,
+          "SG006": 162,
+          "SG005": 24,
+          "SG009": 24
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 24,
+        "missing_hits": 24,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 70,
+          "positive": 24,
+          "negative": 46,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 158,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 70,
+          "positive": 24,
+          "negative": 46,
+          "errors": 0
+        },
+        "prior_graph": 70,
+        "prior_tp": 24,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 0
+      },
+      "npm + rust": {
+        "n": 70,
+        "scored": 70,
+        "valid": 70,
+        "verdicts": {
+          "Review": 52,
+          "Inconsistent": 18
+        },
+        "scopes": {
+          "scored": 70
+        },
+        "events": {
+          "tp": 18,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 18,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 52,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 18,
+          "positive": 18,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 70,
+          "positive": 18,
+          "negative": 52,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 2590,
+          "SG003": 18,
+          "SG004": 114,
+          "SG006": 114,
+          "SG005": 36,
+          "SG009": 18
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 18,
+        "missing_hits": 18,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 70,
+          "positive": 18,
+          "negative": 52,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 158,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 70,
+          "positive": 18,
+          "negative": 52,
+          "errors": 0
+        },
+        "prior_graph": 70,
+        "prior_tp": 18,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 0
+      },
+      "python + rust": {
+        "n": 70,
+        "scored": 70,
+        "valid": 70,
+        "verdicts": {
+          "Review": 70
+        },
+        "scopes": {
+          "scored": 70
+        },
+        "events": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null
+        },
+        "outputs": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 70,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 0,
+          "positive": 0,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 70,
+          "positive": 0,
+          "negative": 70,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 210
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 0,
+        "missing_hits": 0,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 70,
+          "positive": 0,
+          "negative": 70,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 70,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 30,
+          "positive": 0,
+          "negative": 30,
+          "errors": 0
+        },
+        "prior_graph": 70,
+        "prior_tp": 0,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 2272
+      }
+    },
+    "by_root_status": {
+      "both_reachable": {
+        "n": 420,
+        "scored": 419,
+        "valid": 418,
+        "verdicts": {
+          "Review": 341,
+          "Inconsistent": 79
+        },
+        "scopes": {
+          "scored": 419,
+          "broken_references": 1
+        },
+        "events": {
+          "tp": 96,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 81,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 338,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 79,
+          "positive": 78,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 420,
+          "positive": 81,
+          "negative": 338,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 8164,
+          "SG003": 78,
+          "SG004": 516,
+          "SG006": 516,
+          "SG005": 114,
+          "SG009": 96,
+          "SG001": 6
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 78,
+        "missing_hits": 78,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 6,
+        "duplicate_hits": 6,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 420,
+          "positive": 81,
+          "negative": 338,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 1064,
+        "wrong_roots": 0,
+        "pairs": 30,
+        "assembly": {
+          "all": 300,
+          "positive": 81,
+          "negative": 218,
+          "errors": 0
+        },
+        "prior_graph": 420,
+        "prior_tp": 96,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 18248
+      },
+      "one_isolated": {
+        "n": 280,
+        "scored": 280,
+        "valid": 280,
+        "verdicts": {
+          "Review": 256,
+          "Inconsistent": 24
+        },
+        "scopes": {
+          "scored": 280
+        },
+        "events": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 256,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 24,
+          "positive": 24,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 280,
+          "positive": 24,
+          "negative": 256,
+          "errors": 0
+        },
+        "assignments": 0,
+        "occurrences": 0,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 3402,
+          "SG003": 24,
+          "SG004": 162,
+          "SG006": 162,
+          "SG005": 36,
+          "SG009": 24
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 24,
+        "missing_hits": 24,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 280,
+          "positive": 24,
+          "negative": 256,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 376,
+        "wrong_roots": 0,
+        "pairs": 20,
+        "assembly": {
+          "all": 176,
+          "positive": 24,
+          "negative": 152,
+          "errors": 0
+        },
+        "prior_graph": 280,
+        "prior_tp": 24,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 8792
+      }
+    }
+  },
+  "controls": {
+    "n": 245,
+    "scored": 245,
+    "valid": 245,
+    "verdicts": {
+      "Review": 153,
+      "Inconsistent": 92
+    },
+    "scopes": {
+      "scored": 245
+    },
+    "events": {
+      "tp": 1777,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "outputs": {
+      "tp": 195,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 50,
+      "fpr": 0.0
+    },
+    "default": {
+      "all": 92,
+      "positive": 92,
+      "negative": 0,
+      "errors": 0
+    },
+    "strict": {
+      "all": 245,
+      "positive": 195,
+      "negative": 50,
+      "errors": 0
+    },
+    "assignments": 107045,
+    "occurrences": 117733,
+    "wrong": 0,
+    "invalid": 0,
+    "unscored_flags": 0,
+    "findings": {
+      "SG007": 3987,
+      "SG004": 181,
+      "SG009": 424,
+      "SG003": 50,
+      "SG008": 1353,
+      "SG006": 5
+    },
+    "gain_expected": 1353,
+    "gain_hits": 1353,
+    "peers": 1353,
+    "unsupported": 0,
+    "missing": 50,
+    "missing_hits": 50,
+    "missing_extra": 0,
+    "missed_absent": 0,
+    "duplicates": 0,
+    "duplicate_hits": 0,
+    "duplicate_extra": 0,
+    "dangling": 0,
+    "dangling_hits": 0,
+    "dangling_extra": 0,
+    "graph": {
+      "all": 217,
+      "positive": 195,
+      "negative": 22,
+      "errors": 0
+    },
+    "relief": 28,
+    "root_checks": 547,
+    "wrong_roots": 0,
+    "pairs": 50,
+    "assembly": {
+      "all": 217,
+      "positive": 195,
+      "negative": 22,
+      "errors": 0
+    },
+    "prior_graph": 225,
+    "prior_tp": 1622,
+    "added": 155,
+    "isolated": 20,
+    "omitted_leaves": 0,
+    "by_mode": {
+      "clean": {
+        "n": 50,
+        "scored": 50,
+        "valid": 50,
+        "verdicts": {
+          "Review": 50
+        },
+        "scopes": {
+          "scored": 50
+        },
+        "events": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null
+        },
+        "outputs": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "tn": 50,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 0,
+          "positive": 0,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 50,
+          "positive": 0,
+          "negative": 50,
+          "errors": 0
+        },
+        "assignments": 22057,
+        "occurrences": 24252,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 827
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 0,
+        "missing_hits": 0,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 22,
+          "positive": 0,
+          "negative": 22,
+          "errors": 0
+        },
+        "relief": 28,
+        "root_checks": 106,
+        "wrong_roots": 0,
+        "pairs": 50,
+        "assembly": {
+          "all": 22,
+          "positive": 0,
+          "negative": 22,
+          "errors": 0
+        },
+        "prior_graph": 30,
+        "prior_tp": 0,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 0
+      },
+      "enriched": {
+        "n": 45,
+        "scored": 45,
+        "valid": 45,
+        "verdicts": {
+          "Review": 45
+        },
+        "scopes": {
+          "scored": 45
+        },
+        "events": {
+          "tp": 665,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 45,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "fpr": null
+        },
+        "default": {
+          "all": 0,
+          "positive": 0,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 45,
+          "positive": 45,
+          "negative": 0,
+          "errors": 0
+        },
+        "assignments": 18867,
+        "occurrences": 20725,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 679,
+          "SG008": 665
+        },
+        "gain_expected": 665,
+        "gain_hits": 665,
+        "peers": 665,
+        "unsupported": 0,
+        "missing": 0,
+        "missing_hits": 0,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 45,
+          "positive": 45,
+          "negative": 0,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 111,
+        "wrong_roots": 0,
+        "pairs": 45,
+        "assembly": {
+          "all": 45,
+          "positive": 45,
+          "negative": 0,
+          "errors": 0
+        },
+        "prior_graph": 45,
+        "prior_tp": 512,
+        "added": 153,
+        "isolated": 20,
+        "omitted_leaves": 0
+      },
+      "gain": {
+        "n": 50,
+        "scored": 50,
+        "valid": 50,
+        "verdicts": {
+          "Review": 45,
+          "Inconsistent": 5
+        },
+        "scopes": {
+          "scored": 50
+        },
+        "events": {
+          "tp": 688,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 50,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "fpr": null
+        },
+        "default": {
+          "all": 5,
+          "positive": 5,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 50,
+          "positive": 50,
+          "negative": 0,
+          "errors": 0
+        },
+        "assignments": 22057,
+        "occurrences": 24252,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 827,
+          "SG008": 688,
+          "SG006": 5
+        },
+        "gain_expected": 688,
+        "gain_hits": 688,
+        "peers": 688,
+        "unsupported": 0,
+        "missing": 0,
+        "missing_hits": 0,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 50,
+          "positive": 50,
+          "negative": 0,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 124,
+        "wrong_roots": 0,
+        "pairs": 50,
+        "assembly": {
+          "all": 50,
+          "positive": 50,
+          "negative": 0,
+          "errors": 0
+        },
+        "prior_graph": 50,
+        "prior_tp": 686,
+        "added": 2,
+        "isolated": 0,
+        "omitted_leaves": 0
+      },
+      "loss": {
+        "n": 50,
+        "scored": 50,
+        "valid": 50,
+        "verdicts": {
+          "Inconsistent": 37,
+          "Review": 13
+        },
+        "scopes": {
+          "scored": 50
+        },
+        "events": {
+          "tp": 212,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 50,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "fpr": null
+        },
+        "default": {
+          "all": 37,
+          "positive": 37,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 50,
+          "positive": 50,
+          "negative": 0,
+          "errors": 0
+        },
+        "assignments": 22057,
+        "occurrences": 24252,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 827,
+          "SG004": 43,
+          "SG009": 212
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 0,
+        "missing_hits": 0,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 50,
+          "positive": 50,
+          "negative": 0,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 103,
+        "wrong_roots": 0,
+        "pairs": 50,
+        "assembly": {
+          "all": 50,
+          "positive": 50,
+          "negative": 0,
+          "errors": 0
+        },
+        "prior_graph": 50,
+        "prior_tp": 212,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 0
+      },
+      "removal": {
+        "n": 50,
+        "scored": 50,
+        "valid": 50,
+        "verdicts": {
+          "Inconsistent": 50
+        },
+        "scopes": {
+          "scored": 50
+        },
+        "events": {
+          "tp": 212,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 50,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 0,
+          "fpr": null
+        },
+        "default": {
+          "all": 50,
+          "positive": 50,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 50,
+          "positive": 50,
+          "negative": 0,
+          "errors": 0
+        },
+        "assignments": 22007,
+        "occurrences": 24252,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 827,
+          "SG003": 50,
+          "SG004": 138,
+          "SG009": 212
+        },
+        "gain_expected": 0,
+        "gain_hits": 0,
+        "peers": 0,
+        "unsupported": 0,
+        "missing": 50,
+        "missing_hits": 50,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 50,
+          "positive": 50,
+          "negative": 0,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 103,
+        "wrong_roots": 0,
+        "pairs": 50,
+        "assembly": {
+          "all": 50,
+          "positive": 50,
+          "negative": 0,
+          "errors": 0
+        },
+        "prior_graph": 50,
+        "prior_tp": 212,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 0
+      }
+    },
+    "by_generators": {
+      "cyclonedx-npm + syft": {
+        "n": 30,
+        "scored": 30,
+        "valid": 30,
+        "verdicts": {
+          "Review": 18,
+          "Inconsistent": 12
+        },
+        "scopes": {
+          "scored": 30
+        },
+        "events": {
+          "tp": 172,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 6,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 12,
+          "positive": 12,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 30,
+          "positive": 24,
+          "negative": 6,
+          "errors": 0
+        },
+        "assignments": 18279,
+        "occurrences": 21360,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 880,
+          "SG004": 25,
+          "SG009": 62,
+          "SG003": 6,
+          "SG008": 110
+        },
+        "gain_expected": 110,
+        "gain_hits": 110,
+        "peers": 110,
+        "unsupported": 0,
+        "missing": 6,
+        "missing_hits": 6,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 30,
+          "positive": 24,
+          "negative": 6,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 64,
+        "wrong_roots": 0,
+        "pairs": 6,
+        "assembly": {
+          "all": 30,
+          "positive": 24,
+          "negative": 6,
+          "errors": 0
+        },
+        "prior_graph": 30,
+        "prior_tp": 117,
+        "added": 55,
+        "isolated": 6,
+        "omitted_leaves": 0
+      },
+      "cyclonedx-npm + trivy": {
+        "n": 65,
+        "scored": 65,
+        "valid": 65,
+        "verdicts": {
+          "Review": 36,
+          "Inconsistent": 29
+        },
+        "scopes": {
+          "scored": 65
+        },
+        "events": {
+          "tp": 813,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 51,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 14,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 29,
+          "positive": 29,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 65,
+          "positive": 51,
+          "negative": 14,
+          "errors": 0
+        },
+        "assignments": 41026,
+        "occurrences": 46363,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 1857,
+          "SG009": 238,
+          "SG003": 14,
+          "SG008": 575,
+          "SG004": 51,
+          "SG006": 5
+        },
+        "gain_expected": 575,
+        "gain_hits": 575,
+        "peers": 575,
+        "unsupported": 0,
+        "missing": 14,
+        "missing_hits": 14,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 65,
+          "positive": 51,
+          "negative": 14,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 193,
+        "wrong_roots": 0,
+        "pairs": 14,
+        "assembly": {
+          "all": 65,
+          "positive": 51,
+          "negative": 14,
+          "errors": 0
+        },
+        "prior_graph": 65,
+        "prior_tp": 813,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 0
+      },
+      "syft + trivy": {
+        "n": 70,
+        "scored": 70,
+        "valid": 70,
+        "verdicts": {
+          "Review": 45,
+          "Inconsistent": 25
+        },
+        "scopes": {
+          "scored": 70
+        },
+        "events": {
+          "tp": 250,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 56,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 14,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 25,
+          "positive": 25,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 70,
+          "positive": 56,
+          "negative": 14,
+          "errors": 0
+        },
+        "assignments": 26516,
+        "occurrences": 26880,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 335,
+          "SG009": 58,
+          "SG003": 14,
+          "SG008": 192,
+          "SG004": 64
+        },
+        "gain_expected": 192,
+        "gain_hits": 192,
+        "peers": 192,
+        "unsupported": 0,
+        "missing": 14,
+        "missing_hits": 14,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 57,
+          "positive": 56,
+          "negative": 1,
+          "errors": 0
+        },
+        "relief": 13,
+        "root_checks": 108,
+        "wrong_roots": 0,
+        "pairs": 14,
+        "assembly": {
+          "all": 57,
+          "positive": 56,
+          "negative": 1,
+          "errors": 0
+        },
+        "prior_graph": 59,
+        "prior_tp": 154,
+        "added": 96,
+        "isolated": 14,
+        "omitted_leaves": 0
+      },
+      "trivy + trivy": {
+        "n": 80,
+        "scored": 80,
+        "valid": 80,
+        "verdicts": {
+          "Review": 54,
+          "Inconsistent": 26
+        },
+        "scopes": {
+          "scored": 80
+        },
+        "events": {
+          "tp": 542,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 64,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 16,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 26,
+          "positive": 26,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 80,
+          "positive": 64,
+          "negative": 16,
+          "errors": 0
+        },
+        "assignments": 21224,
+        "occurrences": 23130,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 915,
+          "SG009": 66,
+          "SG003": 16,
+          "SG008": 476,
+          "SG004": 41
+        },
+        "gain_expected": 476,
+        "gain_hits": 476,
+        "peers": 476,
+        "unsupported": 0,
+        "missing": 16,
+        "missing_hits": 16,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 65,
+          "positive": 64,
+          "negative": 1,
+          "errors": 0
+        },
+        "relief": 15,
+        "root_checks": 182,
+        "wrong_roots": 0,
+        "pairs": 16,
+        "assembly": {
+          "all": 65,
+          "positive": 64,
+          "negative": 1,
+          "errors": 0
+        },
+        "prior_graph": 71,
+        "prior_tp": 538,
+        "added": 4,
+        "isolated": 0,
+        "omitted_leaves": 0
+      }
+    },
+    "by_ecosystems": {
+      "container + go": {
+        "n": 25,
+        "scored": 25,
+        "valid": 25,
+        "verdicts": {
+          "Review": 17,
+          "Inconsistent": 8
+        },
+        "scopes": {
+          "scored": 25
+        },
+        "events": {
+          "tp": 184,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 5,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 8,
+          "positive": 8,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 25,
+          "positive": 20,
+          "negative": 5,
+          "errors": 0
+        },
+        "assignments": 6025,
+        "occurrences": 7445,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 440,
+          "SG004": 17,
+          "SG009": 36,
+          "SG003": 5,
+          "SG008": 148
+        },
+        "gain_expected": 148,
+        "gain_hits": 148,
+        "peers": 148,
+        "unsupported": 0,
+        "missing": 5,
+        "missing_hits": 5,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 21,
+          "positive": 20,
+          "negative": 1,
+          "errors": 0
+        },
+        "relief": 4,
+        "root_checks": 57,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 21,
+          "positive": 20,
+          "negative": 1,
+          "errors": 0
+        },
+        "prior_graph": 23,
+        "prior_tp": 184,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 0
+      },
+      "container + npm": {
+        "n": 20,
+        "scored": 20,
+        "valid": 20,
+        "verdicts": {
+          "Review": 5,
+          "Inconsistent": 15
+        },
+        "scopes": {
+          "scored": 20
+        },
+        "events": {
+          "tp": 41,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 5,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 15,
+          "positive": 15,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 20,
+          "positive": 15,
+          "negative": 5,
+          "errors": 0
+        },
+        "assignments": 12755,
+        "occurrences": 14108,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 592,
+          "SG004": 16,
+          "SG009": 18,
+          "SG003": 5,
+          "SG006": 5,
+          "SG008": 23
+        },
+        "gain_expected": 23,
+        "gain_hits": 23,
+        "peers": 23,
+        "unsupported": 0,
+        "missing": 5,
+        "missing_hits": 5,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 20,
+          "positive": 15,
+          "negative": 5,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 60,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 20,
+          "positive": 15,
+          "negative": 5,
+          "errors": 0
+        },
+        "prior_graph": 20,
+        "prior_tp": 41,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 0
+      },
+      "container + python": {
+        "n": 25,
+        "scored": 25,
+        "valid": 25,
+        "verdicts": {
+          "Review": 16,
+          "Inconsistent": 9
+        },
+        "scopes": {
+          "scored": 25
+        },
+        "events": {
+          "tp": 392,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 5,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 9,
+          "positive": 9,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 25,
+          "positive": 20,
+          "negative": 5,
+          "errors": 0
+        },
+        "assignments": 5305,
+        "occurrences": 5565,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 240,
+          "SG004": 42,
+          "SG009": 46,
+          "SG003": 5,
+          "SG008": 346
+        },
+        "gain_expected": 346,
+        "gain_hits": 346,
+        "peers": 346,
+        "unsupported": 0,
+        "missing": 5,
+        "missing_hits": 5,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 21,
+          "positive": 20,
+          "negative": 1,
+          "errors": 0
+        },
+        "relief": 4,
+        "root_checks": 44,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 21,
+          "positive": 20,
+          "negative": 1,
+          "errors": 0
+        },
+        "prior_graph": 22,
+        "prior_tp": 326,
+        "added": 66,
+        "isolated": 2,
+        "omitted_leaves": 0
+      },
+      "container + rust": {
+        "n": 25,
+        "scored": 25,
+        "valid": 25,
+        "verdicts": {
+          "Review": 15,
+          "Inconsistent": 10
+        },
+        "scopes": {
+          "scored": 25
+        },
+        "events": {
+          "tp": 138,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 5,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 10,
+          "positive": 10,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 25,
+          "positive": 20,
+          "negative": 5,
+          "errors": 0
+        },
+        "assignments": 9605,
+        "occurrences": 9880,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 270,
+          "SG004": 16,
+          "SG009": 10,
+          "SG003": 5,
+          "SG008": 128
+        },
+        "gain_expected": 128,
+        "gain_hits": 128,
+        "peers": 128,
+        "unsupported": 0,
+        "missing": 5,
+        "missing_hits": 5,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 20,
+          "positive": 20,
+          "negative": 0,
+          "errors": 0
+        },
+        "relief": 5,
+        "root_checks": 69,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 20,
+          "positive": 20,
+          "negative": 0,
+          "errors": 0
+        },
+        "prior_graph": 25,
+        "prior_tp": 120,
+        "added": 18,
+        "isolated": 2,
+        "omitted_leaves": 0
+      },
+      "go + npm": {
+        "n": 25,
+        "scored": 25,
+        "valid": 25,
+        "verdicts": {
+          "Review": 18,
+          "Inconsistent": 7
+        },
+        "scopes": {
+          "scored": 25
+        },
+        "events": {
+          "tp": 692,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 5,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 7,
+          "positive": 7,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 25,
+          "positive": 20,
+          "negative": 5,
+          "errors": 0
+        },
+        "assignments": 15580,
+        "occurrences": 17705,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 655,
+          "SG009": 148,
+          "SG003": 5,
+          "SG008": 544,
+          "SG004": 18
+        },
+        "gain_expected": 544,
+        "gain_hits": 544,
+        "peers": 544,
+        "unsupported": 0,
+        "missing": 5,
+        "missing_hits": 5,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 25,
+          "positive": 20,
+          "negative": 5,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 73,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 25,
+          "positive": 20,
+          "negative": 5,
+          "errors": 0
+        },
+        "prior_graph": 25,
+        "prior_tp": 692,
+        "added": 0,
+        "isolated": 0,
+        "omitted_leaves": 0
+      },
+      "go + python": {
+        "n": 25,
+        "scored": 25,
+        "valid": 25,
+        "verdicts": {
+          "Review": 20,
+          "Inconsistent": 5
+        },
+        "scopes": {
+          "scored": 25
+        },
+        "events": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 5,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 5,
+          "positive": 5,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 25,
+          "positive": 20,
+          "negative": 5,
+          "errors": 0
+        },
+        "assignments": 3260,
+        "occurrences": 3380,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 115,
+          "SG009": 10,
+          "SG003": 5,
+          "SG008": 10
+        },
+        "gain_expected": 10,
+        "gain_hits": 10,
+        "peers": 10,
+        "unsupported": 0,
+        "missing": 5,
+        "missing_hits": 5,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 20,
+          "positive": 20,
+          "negative": 0,
+          "errors": 0
+        },
+        "relief": 5,
+        "root_checks": 44,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 20,
+          "positive": 20,
+          "negative": 0,
+          "errors": 0
+        },
+        "prior_graph": 20,
+        "prior_tp": 18,
+        "added": 2,
+        "isolated": 2,
+        "omitted_leaves": 0
+      },
+      "go + rust": {
+        "n": 25,
+        "scored": 25,
+        "valid": 25,
+        "verdicts": {
+          "Review": 16,
+          "Inconsistent": 9
+        },
+        "scopes": {
+          "scored": 25
+        },
+        "events": {
+          "tp": 30,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 5,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 9,
+          "positive": 9,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 25,
+          "positive": 20,
+          "negative": 5,
+          "errors": 0
+        },
+        "assignments": 15915,
+        "occurrences": 16030,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 110,
+          "SG009": 10,
+          "SG003": 5,
+          "SG008": 20,
+          "SG004": 9
+        },
+        "gain_expected": 20,
+        "gain_hits": 20,
+        "peers": 20,
+        "unsupported": 0,
+        "missing": 5,
+        "missing_hits": 5,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 20,
+          "positive": 20,
+          "negative": 0,
+          "errors": 0
+        },
+        "relief": 5,
+        "root_checks": 41,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 20,
+          "positive": 20,
+          "negative": 0,
+          "errors": 0
+        },
+        "prior_graph": 20,
+        "prior_tp": 24,
+        "added": 6,
+        "isolated": 3,
+        "omitted_leaves": 0
+      },
+      "npm + python": {
+        "n": 25,
+        "scored": 25,
+        "valid": 25,
+        "verdicts": {
+          "Review": 16,
+          "Inconsistent": 9
+        },
+        "scopes": {
+          "scored": 25
+        },
+        "events": {
+          "tp": 148,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 5,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 9,
+          "positive": 9,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 25,
+          "positive": 20,
+          "negative": 5,
+          "errors": 0
+        },
+        "assignments": 12310,
+        "occurrences": 14540,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 565,
+          "SG004": 19,
+          "SG009": 52,
+          "SG003": 5,
+          "SG008": 96
+        },
+        "gain_expected": 96,
+        "gain_hits": 96,
+        "peers": 96,
+        "unsupported": 0,
+        "missing": 5,
+        "missing_hits": 5,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 25,
+          "positive": 20,
+          "negative": 5,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 62,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 25,
+          "positive": 20,
+          "negative": 5,
+          "errors": 0
+        },
+        "prior_graph": 25,
+        "prior_tp": 102,
+        "added": 46,
+        "isolated": 3,
+        "omitted_leaves": 0
+      },
+      "npm + rust": {
+        "n": 25,
+        "scored": 25,
+        "valid": 25,
+        "verdicts": {
+          "Review": 15,
+          "Inconsistent": 10
+        },
+        "scopes": {
+          "scored": 25
+        },
+        "events": {
+          "tp": 104,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 5,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 10,
+          "positive": 10,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 25,
+          "positive": 20,
+          "negative": 5,
+          "errors": 0
+        },
+        "assignments": 18660,
+        "occurrences": 21370,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 925,
+          "SG004": 23,
+          "SG009": 82,
+          "SG003": 5,
+          "SG008": 22
+        },
+        "gain_expected": 22,
+        "gain_hits": 22,
+        "peers": 22,
+        "unsupported": 0,
+        "missing": 5,
+        "missing_hits": 5,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 25,
+          "positive": 20,
+          "negative": 5,
+          "errors": 0
+        },
+        "relief": 0,
+        "root_checks": 62,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 25,
+          "positive": 20,
+          "negative": 5,
+          "errors": 0
+        },
+        "prior_graph": 25,
+        "prior_tp": 95,
+        "added": 9,
+        "isolated": 3,
+        "omitted_leaves": 0
+      },
+      "python + rust": {
+        "n": 25,
+        "scored": 25,
+        "valid": 25,
+        "verdicts": {
+          "Review": 15,
+          "Inconsistent": 10
+        },
+        "scopes": {
+          "scored": 25
+        },
+        "events": {
+          "tp": 28,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 5,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 10,
+          "positive": 10,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 25,
+          "positive": 20,
+          "negative": 5,
+          "errors": 0
+        },
+        "assignments": 7630,
+        "occurrences": 7710,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 75,
+          "SG004": 21,
+          "SG009": 12,
+          "SG003": 5,
+          "SG008": 16
+        },
+        "gain_expected": 16,
+        "gain_hits": 16,
+        "peers": 16,
+        "unsupported": 0,
+        "missing": 5,
+        "missing_hits": 5,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 20,
+          "positive": 20,
+          "negative": 0,
+          "errors": 0
+        },
+        "relief": 5,
+        "root_checks": 35,
+        "wrong_roots": 0,
+        "pairs": 5,
+        "assembly": {
+          "all": 20,
+          "positive": 20,
+          "negative": 0,
+          "errors": 0
+        },
+        "prior_graph": 20,
+        "prior_tp": 20,
+        "added": 8,
+        "isolated": 5,
+        "omitted_leaves": 0
+      }
+    },
+    "by_root_status": {
+      "both_reachable": {
+        "n": 145,
+        "scored": 145,
+        "valid": 145,
+        "verdicts": {
+          "Review": 90,
+          "Inconsistent": 55
+        },
+        "scopes": {
+          "scored": 145
+        },
+        "events": {
+          "tp": 1355,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 115,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 30,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 55,
+          "positive": 55,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 145,
+          "positive": 115,
+          "negative": 30,
+          "errors": 0
+        },
+        "assignments": 62250,
+        "occurrences": 69493,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 2772,
+          "SG009": 304,
+          "SG003": 30,
+          "SG008": 1051,
+          "SG004": 92,
+          "SG006": 5
+        },
+        "gain_expected": 1051,
+        "gain_hits": 1051,
+        "peers": 1051,
+        "unsupported": 0,
+        "missing": 30,
+        "missing_hits": 30,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 130,
+          "positive": 115,
+          "negative": 15,
+          "errors": 0
+        },
+        "relief": 15,
+        "root_checks": 375,
+        "wrong_roots": 0,
+        "pairs": 30,
+        "assembly": {
+          "all": 130,
+          "positive": 115,
+          "negative": 15,
+          "errors": 0
+        },
+        "prior_graph": 136,
+        "prior_tp": 1351,
+        "added": 4,
+        "isolated": 0,
+        "omitted_leaves": 0
+      },
+      "one_isolated": {
+        "n": 100,
+        "scored": 100,
+        "valid": 100,
+        "verdicts": {
+          "Review": 63,
+          "Inconsistent": 37
+        },
+        "scopes": {
+          "scored": 100
+        },
+        "events": {
+          "tp": 422,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "outputs": {
+          "tp": 80,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tn": 20,
+          "fpr": 0.0
+        },
+        "default": {
+          "all": 37,
+          "positive": 37,
+          "negative": 0,
+          "errors": 0
+        },
+        "strict": {
+          "all": 100,
+          "positive": 80,
+          "negative": 20,
+          "errors": 0
+        },
+        "assignments": 44795,
+        "occurrences": 48240,
+        "wrong": 0,
+        "invalid": 0,
+        "unscored_flags": 0,
+        "findings": {
+          "SG007": 1215,
+          "SG004": 89,
+          "SG009": 120,
+          "SG003": 20,
+          "SG008": 302
+        },
+        "gain_expected": 302,
+        "gain_hits": 302,
+        "peers": 302,
+        "unsupported": 0,
+        "missing": 20,
+        "missing_hits": 20,
+        "missing_extra": 0,
+        "missed_absent": 0,
+        "duplicates": 0,
+        "duplicate_hits": 0,
+        "duplicate_extra": 0,
+        "dangling": 0,
+        "dangling_hits": 0,
+        "dangling_extra": 0,
+        "graph": {
+          "all": 87,
+          "positive": 80,
+          "negative": 7,
+          "errors": 0
+        },
+        "relief": 13,
+        "root_checks": 172,
+        "wrong_roots": 0,
+        "pairs": 20,
+        "assembly": {
+          "all": 87,
+          "positive": 80,
+          "negative": 7,
+          "errors": 0
+        },
+        "prior_graph": 89,
+        "prior_tp": 271,
+        "added": 151,
+        "isolated": 20,
+        "omitted_leaves": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+    "bomFormat": "CycloneDX",
+    "specVersion": "1.6",
+    "version": 2,
+    "metadata": {
+        "component": {
+            "type": "application",
+            "bom-ref": "module-b-root",
+            "name": "module-b",
+            "version": "1.0.0",
+            "purl": "pkg:maven/com.example/module-b@1.0.0"
+        },
+        "timestamp": "2026-12-21T21:18:54+00:00",
+        "tools": {
+            "components": [
+                {
+                    "type": "application",
+                    "name": "cyclonedx-editor-validator",
+                    "publisher": "Festo SE & Co. KG",
+                    "version": "1.2.8"
+                }
+            ]
+        }
+    },
+    "components": [
+        {
+            "type": "library",
+            "bom-ref": "module-b-bridge",
+            "name": "bridge",
+            "version": "1.0.0",
+            "purl": "pkg:maven/com.example/bridge@1.0.0",
+            "group": "com.example"
+        },
+        {
+            "type": "library",
+            "bom-ref": "module-b-dep",
+            "name": "util-b",
+            "version": "1.0.0",
+            "purl": "pkg:maven/com.example/util-b@1.0.0",
+            "group": "com.example"
+        },
+        {
+            "type": "library",
+            "bom-ref": "module-a-dep",
+            "name": "util-a",
+            "version": "1.0.0",
+            "purl": "pkg:maven/com.example/util-a@1.0.0",
+            "group": "com.example"
+        },
+        {
+            "type": "application",
+            "bom-ref": "module-a-root",
+            "name": "module-a",
+            "version": "1.0.0",
+            "purl": "pkg:maven/com.example/module-a@1.0.0"
+        }
+    ],
+    "dependencies": [
+        {
+            "ref": "module-b-bridge",
+            "dependsOn": [
+                "module-b-dep",
+                "module-a-dep"
+            ]
+        },
+        {
+            "ref": "module-a-root",
+            "dependsOn": [
+                "module-b-bridge"
+            ]
+        },
+        {
+            "ref": "module-b-root",
+            "dependsOn": [
+                "module-b-bridge",
+                "module-a-root"
+            ]
+        }
+    ],
+    "serialNumber": "urn:uuid:3eece9b2-595e-4f0f-99c3-3b0620433d7a"
+}

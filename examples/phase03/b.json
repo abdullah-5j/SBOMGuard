@@ -1,0 +1,12 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "components": [
+    {
+      "type": "library",
+      "name": "helper",
+      "version": "1",
+      "bom-ref": "local"
+    }
+  ]
+}

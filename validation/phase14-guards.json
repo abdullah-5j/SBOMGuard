@@ -1,0 +1,3090 @@
+{
+  "matches": [
+    {
+      "file": "npm-setup-java_python-starlette_asm-flat.json",
+      "source": "npm-setup-java",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "npm-setup-java_python-starlette_asm-hier.json",
+      "source": "npm-setup-java",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "npm-setup-java_python-starlette_asm-assembly.json",
+      "source": "npm-setup-java",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "python-starlette_npm-setup-java_asm-flat.json",
+      "source": "npm-setup-java",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "python-starlette_npm-setup-java_asm-hier.json",
+      "source": "npm-setup-java",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "python-starlette_npm-setup-java_asm-assembly.json",
+      "source": "npm-setup-java",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "python-markupsafe_npm-setup-dotnet_asm-flat.json",
+      "source": "npm-setup-dotnet",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "python-markupsafe_npm-setup-dotnet_asm-hier.json",
+      "source": "npm-setup-dotnet",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "python-markupsafe_npm-setup-dotnet_asm-assembly.json",
+      "source": "npm-setup-dotnet",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "npm-setup-dotnet_python-markupsafe_asm-flat.json",
+      "source": "npm-setup-dotnet",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "npm-setup-dotnet_python-markupsafe_asm-hier.json",
+      "source": "npm-setup-dotnet",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "npm-setup-dotnet_python-markupsafe_asm-assembly.json",
+      "source": "npm-setup-dotnet",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "python-quart_npm-github-script_asm-flat.json",
+      "source": "npm-github-script",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "python-quart_npm-github-script_asm-hier.json",
+      "source": "npm-github-script",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "python-quart_npm-github-script_asm-assembly.json",
+      "source": "npm-github-script",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "npm-github-script_python-quart_asm-flat.json",
+      "source": "npm-github-script",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "npm-github-script_python-quart_asm-hier.json",
+      "source": "npm-github-script",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "npm-github-script_python-quart_asm-assembly.json",
+      "source": "npm-github-script",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "npm-labeler_python-pydantic-core_asm-flat.json",
+      "source": "npm-labeler",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "npm-labeler_python-pydantic-core_asm-hier.json",
+      "source": "npm-labeler",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "npm-labeler_python-pydantic-core_asm-assembly.json",
+      "source": "npm-labeler",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "python-pydantic-core_npm-labeler_asm-flat.json",
+      "source": "npm-labeler",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "python-pydantic-core_npm-labeler_asm-hier.json",
+      "source": "npm-labeler",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "python-pydantic-core_npm-labeler_asm-assembly.json",
+      "source": "npm-labeler",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "go-lipgloss_npm-stale_asm-flat.json",
+      "source": "npm-stale",
+      "plain_occurrences": 2,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "go-lipgloss_npm-stale_asm-hier.json",
+      "source": "npm-stale",
+      "plain_occurrences": 2,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "go-lipgloss_npm-stale_asm-assembly.json",
+      "source": "npm-stale",
+      "plain_occurrences": 2,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "npm-stale_go-lipgloss_asm-flat.json",
+      "source": "npm-stale",
+      "plain_occurrences": 2,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "npm-stale_go-lipgloss_asm-hier.json",
+      "source": "npm-stale",
+      "plain_occurrences": 2,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "npm-stale_go-lipgloss_asm-assembly.json",
+      "source": "npm-stale",
+      "plain_occurrences": 2,
+      "retained": "pkg:npm/%40jest/expect@30.4.1",
+      "lost": "pkg:npm/expect@30.4.1",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "npm-upload-artifact_go-bubbles_asm-flat.json",
+      "source": "npm-upload-artifact",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.2.0",
+      "lost": "pkg:npm/expect@30.2.0",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "npm-upload-artifact_go-bubbles_asm-hier.json",
+      "source": "npm-upload-artifact",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.2.0",
+      "lost": "pkg:npm/expect@30.2.0",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "npm-upload-artifact_go-bubbles_asm-assembly.json",
+      "source": "npm-upload-artifact",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.2.0",
+      "lost": "pkg:npm/expect@30.2.0",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "go-bubbles_npm-upload-artifact_asm-flat.json",
+      "source": "npm-upload-artifact",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.2.0",
+      "lost": "pkg:npm/expect@30.2.0",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "go-bubbles_npm-upload-artifact_asm-hier.json",
+      "source": "npm-upload-artifact",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.2.0",
+      "lost": "pkg:npm/expect@30.2.0",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "go-bubbles_npm-upload-artifact_asm-assembly.json",
+      "source": "npm-upload-artifact",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.2.0",
+      "lost": "pkg:npm/expect@30.2.0",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "go-gum_npm-download-artifact_asm-flat.json",
+      "source": "npm-download-artifact",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.2.0",
+      "lost": "pkg:npm/expect@30.2.0",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "go-gum_npm-download-artifact_asm-hier.json",
+      "source": "npm-download-artifact",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.2.0",
+      "lost": "pkg:npm/expect@30.2.0",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "go-gum_npm-download-artifact_asm-assembly.json",
+      "source": "npm-download-artifact",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.2.0",
+      "lost": "pkg:npm/expect@30.2.0",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "npm-download-artifact_go-gum_asm-flat.json",
+      "source": "npm-download-artifact",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.2.0",
+      "lost": "pkg:npm/expect@30.2.0",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "npm-download-artifact_go-gum_asm-hier.json",
+      "source": "npm-download-artifact",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.2.0",
+      "lost": "pkg:npm/expect@30.2.0",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "npm-download-artifact_go-gum_asm-assembly.json",
+      "source": "npm-download-artifact",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.2.0",
+      "lost": "pkg:npm/expect@30.2.0",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "npm-configure-pages_go-huh_asm-flat.json",
+      "source": "npm-configure-pages",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "npm-configure-pages_go-huh_asm-hier.json",
+      "source": "npm-configure-pages",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "npm-configure-pages_go-huh_asm-assembly.json",
+      "source": "npm-configure-pages",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "go-huh_npm-configure-pages_asm-flat.json",
+      "source": "npm-configure-pages",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "go-huh_npm-configure-pages_asm-hier.json",
+      "source": "npm-configure-pages",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "go-huh_npm-configure-pages_asm-assembly.json",
+      "source": "npm-configure-pages",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "go-wish_npm-deploy-pages_asm-flat.json",
+      "source": "npm-deploy-pages",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "go-wish_npm-deploy-pages_asm-hier.json",
+      "source": "npm-deploy-pages",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "go-wish_npm-deploy-pages_asm-assembly.json",
+      "source": "npm-deploy-pages",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "npm-deploy-pages_go-wish_asm-flat.json",
+      "source": "npm-deploy-pages",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "npm-deploy-pages_go-wish_asm-hier.json",
+      "source": "npm-deploy-pages",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "npm-deploy-pages_go-wish_asm-assembly.json",
+      "source": "npm-deploy-pages",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "npm-dependency-review-action_rust-xsv_asm-flat.json",
+      "source": "npm-dependency-review-action",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "npm-dependency-review-action_rust-xsv_asm-hier.json",
+      "source": "npm-dependency-review-action",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "npm-dependency-review-action_rust-xsv_asm-assembly.json",
+      "source": "npm-dependency-review-action",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "rust-xsv_npm-dependency-review-action_asm-flat.json",
+      "source": "npm-dependency-review-action",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "rust-xsv_npm-dependency-review-action_asm-hier.json",
+      "source": "npm-dependency-review-action",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "rust-xsv_npm-dependency-review-action_asm-assembly.json",
+      "source": "npm-dependency-review-action",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "rust-dua-cli_npm-delete-package-versions_asm-flat.json",
+      "source": "npm-delete-package-versions",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "rust-dua-cli_npm-delete-package-versions_asm-hier.json",
+      "source": "npm-delete-package-versions",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "rust-dua-cli_npm-delete-package-versions_asm-assembly.json",
+      "source": "npm-delete-package-versions",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "npm-delete-package-versions_rust-dua-cli_asm-flat.json",
+      "source": "npm-delete-package-versions",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "npm-delete-package-versions_rust-dua-cli_asm-hier.json",
+      "source": "npm-delete-package-versions",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "npm-delete-package-versions_rust-dua-cli_asm-assembly.json",
+      "source": "npm-delete-package-versions",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@29.7.0",
+      "lost": "pkg:npm/expect@29.7.0",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "npm-create-pull-request_rust-pastel_asm-flat.json",
+      "source": "npm-create-pull-request",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "npm-create-pull-request_rust-pastel_asm-hier.json",
+      "source": "npm-create-pull-request",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "npm-create-pull-request_rust-pastel_asm-assembly.json",
+      "source": "npm-create-pull-request",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "rust-pastel_npm-create-pull-request_asm-flat.json",
+      "source": "npm-create-pull-request",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "rust-pastel_npm-create-pull-request_asm-hier.json",
+      "source": "npm-create-pull-request",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "rust-pastel_npm-create-pull-request_asm-assembly.json",
+      "source": "npm-create-pull-request",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "container-caddy_npm-repository-dispatch_asm-flat.json",
+      "source": "npm-repository-dispatch",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "container-caddy_npm-repository-dispatch_asm-hier.json",
+      "source": "npm-repository-dispatch",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "container-caddy_npm-repository-dispatch_asm-assembly.json",
+      "source": "npm-repository-dispatch",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "npm-repository-dispatch_container-caddy_asm-flat.json",
+      "source": "npm-repository-dispatch",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "npm-repository-dispatch_container-caddy_asm-hier.json",
+      "source": "npm-repository-dispatch",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "npm-repository-dispatch_container-caddy_asm-assembly.json",
+      "source": "npm-repository-dispatch",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "npm-find-comment_container-golang_asm-flat.json",
+      "source": "npm-find-comment",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "npm-find-comment_container-golang_asm-hier.json",
+      "source": "npm-find-comment",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "npm-find-comment_container-golang_asm-assembly.json",
+      "source": "npm-find-comment",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "container-golang_npm-find-comment_asm-flat.json",
+      "source": "npm-find-comment",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "container-golang_npm-find-comment_asm-hier.json",
+      "source": "npm-find-comment",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "container-golang_npm-find-comment_asm-assembly.json",
+      "source": "npm-find-comment",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "container-rust_npm-create-or-update-comment_asm-flat.json",
+      "source": "npm-create-or-update-comment",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "container-rust_npm-create-or-update-comment_asm-hier.json",
+      "source": "npm-create-or-update-comment",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "container-rust_npm-create-or-update-comment_asm-assembly.json",
+      "source": "npm-create-or-update-comment",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "npm-create-or-update-comment_container-rust_asm-flat.json",
+      "source": "npm-create-or-update-comment",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "npm-create-or-update-comment_container-rust_asm-hier.json",
+      "source": "npm-create-or-update-comment",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "npm-create-or-update-comment_container-rust_asm-assembly.json",
+      "source": "npm-create-or-update-comment",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "npm-create-issue-from-file_container-varnish_asm-flat.json",
+      "source": "npm-create-issue-from-file",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "npm-create-issue-from-file_container-varnish_asm-hier.json",
+      "source": "npm-create-issue-from-file",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "npm-create-issue-from-file_container-varnish_asm-assembly.json",
+      "source": "npm-create-issue-from-file",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "container-varnish_npm-create-issue-from-file_asm-flat.json",
+      "source": "npm-create-issue-from-file",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "container-varnish_npm-create-issue-from-file_asm-hier.json",
+      "source": "npm-create-issue-from-file",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "container-varnish_npm-create-issue-from-file_asm-assembly.json",
+      "source": "npm-create-issue-from-file",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "container-rabbitmq_npm-slash-command-dispatch_asm-flat.json",
+      "source": "npm-slash-command-dispatch",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "container-rabbitmq_npm-slash-command-dispatch_asm-hier.json",
+      "source": "npm-slash-command-dispatch",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "container-rabbitmq_npm-slash-command-dispatch_asm-assembly.json",
+      "source": "npm-slash-command-dispatch",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-assembly"
+    },
+    {
+      "file": "npm-slash-command-dispatch_container-rabbitmq_asm-flat.json",
+      "source": "npm-slash-command-dispatch",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-flat"
+    },
+    {
+      "file": "npm-slash-command-dispatch_container-rabbitmq_asm-hier.json",
+      "source": "npm-slash-command-dispatch",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-hier"
+    },
+    {
+      "file": "npm-slash-command-dispatch_container-rabbitmq_asm-assembly.json",
+      "source": "npm-slash-command-dispatch",
+      "plain_occurrences": 1,
+      "retained": "pkg:npm/%40jest/expect@30.5.2",
+      "lost": "pkg:npm/expect@30.5.2",
+      "mode": "asm-assembly"
+    }
+  ],
+  "challenges": [
+    {
+      "file": "python-flask-sqlalchemy_go-soft-serve_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-log_python-logfire_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-3"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-ruff_go-glamour_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-go-gh_python-pydantic-extra-types_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-18"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-ty_go-lazygit_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-lsd_python-pytest_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-80"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-python-build-standalone_rust-numbat_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-13"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-broot_python-click_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-33"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-trogon_rust-rustscan_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-dysk_python-jinja_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-36"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-textual-web_container-wordpress_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-3"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-textual-dev_container-drupal_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-4"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-mediawiki_python-itsdangerous_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-4"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-mitmproxy_container-mariadb_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-25"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-viper_rust-xh_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-12"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-consul_rust-navi_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-104"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-terraform_rust-bottom_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-138"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-packer_rust-gitui_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-219"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-nomad_rust-zellij_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-182"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-vault_container-mysql_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-284"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-alertmanager_container-erlang_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-92"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-elixir_go-blackbox-exporter_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-2"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "go-pushgateway_container-perl_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-20"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-centos_rust-mdbook_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-6"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-fedora_rust-helix_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-2"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-rockylinux_rust-rustup_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-2"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-almalinux_rust-alacritty_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-5"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-oraclelinux_rust-rustfmt_clean.json",
+      "removed": [
+        "sg11-a-1",
+        "sg11-a-2"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-flask-sqlalchemy_go-soft-serve_cdx-hier.json",
+      "removed": [
+        "projects/python-flask-sqlalchemy@:28370530-bde1-4286-9df8-605f679b2cbe",
+        "projects/python-flask-sqlalchemy@:ac4000f7-6cdd-41b8-8635-494334d3fb56"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-flask-sqlalchemy_go-soft-serve_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/charmbracelet/soft-serve"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-flask-sqlalchemy_go-soft-serve_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/charmbracelet/soft-serve"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-flask-sqlalchemy_go-soft-serve_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/charmbracelet/soft-serve"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-soft-serve_python-flask-sqlalchemy_cdx-hier.json",
+      "removed": [
+        "projects/go-soft-serve@:550915a9-4da1-4b7e-9089-a5e276723c52",
+        "projects/go-soft-serve@:9d6d4e14-1f74-425e-9746-5f30f92fb6b5"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-soft-serve_python-flask-sqlalchemy_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/charmbracelet/soft-serve"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-soft-serve_python-flask-sqlalchemy_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/charmbracelet/soft-serve"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-soft-serve_python-flask-sqlalchemy_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/charmbracelet/soft-serve"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-log_python-logfire_cdx-hier.json",
+      "removed": [
+        "projects/go-log@:31293a20-3b7f-48ea-9733-ac6beba55d91",
+        "projects/go-log@:pkg:golang/charm.land/log/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-log_python-logfire_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/charm.land/log/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-log_python-logfire_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/charm.land/log/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-log_python-logfire_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/charm.land/log/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-logfire_go-log_cdx-hier.json",
+      "removed": [
+        "projects/python-logfire@:pkg:pypi/aiofile@3.12.3?package-id=8bd88db1a2341643",
+        "projects/python-logfire@:pkg:pypi/caio@0.12.10?package-id=903a063e0544d021"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-logfire_go-log_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/charm.land/log/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-logfire_go-log_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/charm.land/log/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-logfire_go-log_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/charm.land/log/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-ruff_go-glamour_cdx-hier.json",
+      "removed": [
+        "projects/python-ruff@:5ece96e6-3600-4e86-9687-48ed04735ac0",
+        "projects/python-ruff@:bb89c077-be35-4981-ae4f-2faaf86c2bbc"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-ruff_go-glamour_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/charm.land/glamour/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-ruff_go-glamour_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/charm.land/glamour/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-ruff_go-glamour_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/charm.land/glamour/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-glamour_python-ruff_cdx-hier.json",
+      "removed": [
+        "projects/go-glamour@:42c689f7-5e2b-4ff2-aa8a-62d3c14c77c0",
+        "projects/go-glamour@:pkg:golang/charm.land/glamour/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-glamour_python-ruff_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/charm.land/glamour/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-glamour_python-ruff_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/charm.land/glamour/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-glamour_python-ruff_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/charm.land/glamour/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-go-gh_python-pydantic-extra-types_cdx-hier.json",
+      "removed": [
+        "projects/go-go-gh@:ab04fc7d-3f2f-4f47-9032-9dde29034ad0",
+        "projects/go-go-gh@:pkg:golang/github.com/cli/go-gh/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-go-gh_python-pydantic-extra-types_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/cli/go-gh/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-go-gh_python-pydantic-extra-types_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/cli/go-gh/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-go-gh_python-pydantic-extra-types_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/cli/go-gh/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-pydantic-extra-types_go-go-gh_cdx-hier.json",
+      "removed": [
+        "projects/python-pydantic-extra-types@:pkg:pypi/coverage@7.16.2?package-id=2f88d11dfd45719b",
+        "projects/python-pydantic-extra-types@:pkg:pypi/tomli@2.5.0?package-id=1e2ee369c44d0c8d"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-pydantic-extra-types_go-go-gh_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/cli/go-gh/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-pydantic-extra-types_go-go-gh_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/cli/go-gh/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-pydantic-extra-types_go-go-gh_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/cli/go-gh/v2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-ty_go-lazygit_cdx-hier.json",
+      "removed": [
+        "projects/python-ty@:6b0abde9-2c53-44e2-8d69-6ededc80c4cc",
+        "projects/python-ty@:8035c11f-e533-49ad-80a1-63239d69ea0f"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-ty_go-lazygit_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/jesseduffield/lazygit"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-ty_go-lazygit_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/jesseduffield/lazygit"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-ty_go-lazygit_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/jesseduffield/lazygit"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-lazygit_python-ty_cdx-hier.json",
+      "removed": [
+        "projects/go-lazygit@:1842cc30-0c90-4be3-8874-a4ac40f5495a",
+        "projects/go-lazygit@:b05a87ff-d9c8-4245-8edc-743a98c7fb4c"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-lazygit_python-ty_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/jesseduffield/lazygit"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-lazygit_python-ty_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/jesseduffield/lazygit"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-lazygit_python-ty_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/jesseduffield/lazygit"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-lsd_python-pytest_cdx-hier.json",
+      "removed": [
+        "projects/rust-lsd@:1763171e-1065-4c54-8dd3-ac161bc457be",
+        "projects/rust-lsd@:766ffcc1-7ba8-4161-97ec-d7ec2eb8a2d7"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-lsd_python-pytest_asm-flat.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/lsd@1.2.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-lsd_python-pytest_asm-hier.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/lsd@1.2.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-lsd_python-pytest_asm-assembly.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/lsd@1.2.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-pytest_rust-lsd_cdx-hier.json",
+      "removed": [
+        "projects/python-pytest@:pkg:pypi/exceptiongroup@1.3.1?package-id=6065105a683623ef",
+        "projects/python-pytest@:pkg:pypi/typing-extensions@4.15.0?package-id=a85dee1e1e0c7922"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-pytest_rust-lsd_asm-flat.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/lsd@1.2.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-pytest_rust-lsd_asm-hier.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/lsd@1.2.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-pytest_rust-lsd_asm-assembly.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/lsd@1.2.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-python-build-standalone_rust-numbat_cdx-hier.json",
+      "removed": [
+        "projects/python-python-build-standalone@:3e91d65b-ef03-49a9-ae6f-ee24cde2ae4e",
+        "projects/python-python-build-standalone@:63ec6a48-e778-4425-83f8-9ca7880777f7"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-python-build-standalone_rust-numbat_asm-flat.json",
+      "removed": [
+        "pkg:cargo/aho-corasick@1.1.3",
+        "pkg:cargo/memchr@2.7.4"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-python-build-standalone_rust-numbat_asm-hier.json",
+      "removed": [
+        "pkg:cargo/aho-corasick@1.1.3",
+        "pkg:cargo/memchr@2.7.4"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-python-build-standalone_rust-numbat_asm-assembly.json",
+      "removed": [
+        "pkg:cargo/aho-corasick@1.1.3",
+        "pkg:cargo/memchr@2.7.4"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-numbat_python-python-build-standalone_cdx-hier.json",
+      "removed": [
+        "projects/rust-numbat@:pkg:cargo/aho-corasick@1.1.3?package-id=8dba6f388861e912",
+        "projects/rust-numbat@:pkg:cargo/memchr@2.7.4?package-id=9c7e143830ace2ca"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-numbat_python-python-build-standalone_asm-flat.json",
+      "removed": [
+        "pkg:cargo/aho-corasick@1.1.3",
+        "pkg:cargo/memchr@2.7.4"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-numbat_python-python-build-standalone_asm-hier.json",
+      "removed": [
+        "pkg:cargo/aho-corasick@1.1.3",
+        "pkg:cargo/memchr@2.7.4"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-numbat_python-python-build-standalone_asm-assembly.json",
+      "removed": [
+        "pkg:cargo/aho-corasick@1.1.3",
+        "pkg:cargo/memchr@2.7.4"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-broot_python-click_cdx-hier.json",
+      "removed": [
+        "projects/rust-broot@:2c80e577-7b83-462d-8310-b3aa3c228a37",
+        "projects/rust-broot@:pkg:cargo/broot@1.63.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-broot_python-click_asm-flat.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/broot@1.63.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-broot_python-click_asm-hier.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/broot@1.63.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-broot_python-click_asm-assembly.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/broot@1.63.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-click_rust-broot_cdx-hier.json",
+      "removed": [
+        "projects/python-click@:pkg:pypi/anyio@4.13.0?package-id=bf659cacc5f28c7b",
+        "projects/python-click@:pkg:pypi/idna@3.11?package-id=7c575566412a01d0"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-click_rust-broot_asm-flat.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/broot@1.63.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-click_rust-broot_asm-hier.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/broot@1.63.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-click_rust-broot_asm-assembly.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/broot@1.63.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-trogon_rust-rustscan_cdx-hier.json",
+      "removed": [
+        "projects/python-trogon@:319797ce-1cad-4f75-ab4e-dc7bc1a64824",
+        "projects/python-trogon@:pkg:pypi/click@8.1.8"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-trogon_rust-rustscan_asm-flat.json",
+      "removed": [
+        "pkg:cargo/aho-corasick@1.1.3",
+        "pkg:cargo/memchr@2.7.4"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-trogon_rust-rustscan_asm-hier.json",
+      "removed": [
+        "pkg:cargo/aho-corasick@1.1.3",
+        "pkg:cargo/memchr@2.7.4"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-trogon_rust-rustscan_asm-assembly.json",
+      "removed": [
+        "pkg:cargo/aho-corasick@1.1.3",
+        "pkg:cargo/memchr@2.7.4"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-rustscan_python-trogon_cdx-hier.json",
+      "removed": [
+        "projects/rust-rustscan@:pkg:cargo/aho-corasick@1.1.3?package-id=8dba6f388861e912",
+        "projects/rust-rustscan@:pkg:cargo/memchr@2.7.4?package-id=9c7e143830ace2ca"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-rustscan_python-trogon_asm-flat.json",
+      "removed": [
+        "pkg:cargo/aho-corasick@1.1.3",
+        "pkg:cargo/memchr@2.7.4"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-rustscan_python-trogon_asm-hier.json",
+      "removed": [
+        "pkg:cargo/aho-corasick@1.1.3",
+        "pkg:cargo/memchr@2.7.4"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-rustscan_python-trogon_asm-assembly.json",
+      "removed": [
+        "pkg:cargo/aho-corasick@1.1.3",
+        "pkg:cargo/memchr@2.7.4"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-dysk_python-jinja_cdx-hier.json",
+      "removed": [
+        "projects/rust-dysk@:86202f34-5b74-4c73-a407-f1107c0a2933",
+        "projects/rust-dysk@:pkg:cargo/dysk@3.8.2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-dysk_python-jinja_asm-flat.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/dysk@3.8.2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-dysk_python-jinja_asm-hier.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/dysk@3.8.2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-dysk_python-jinja_asm-assembly.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/dysk@3.8.2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-jinja_rust-dysk_cdx-hier.json",
+      "removed": [
+        "projects/python-jinja@:pkg:pypi/anyio@4.9.0?package-id=c6cf910799960aab",
+        "projects/python-jinja@:pkg:pypi/exceptiongroup@1.3.0?package-id=86c8abf5382b2bb7"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-jinja_rust-dysk_asm-flat.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/dysk@3.8.2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-jinja_rust-dysk_asm-hier.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/dysk@3.8.2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-jinja_rust-dysk_asm-assembly.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/dysk@3.8.2"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-textual-web_container-wordpress_cdx-hier.json",
+      "removed": [
+        "projects/python-textual-web@:88e43c9c-16bd-4360-a747-8898c9f66ca0",
+        "projects/python-textual-web@:dd4ff893-4e2a-4e8a-8139-f06d05a71b74"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-textual-web_container-wordpress_asm-flat.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.wordpress-phpexts-rundeps@20261217.151420?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-textual-web_container-wordpress_asm-hier.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.wordpress-phpexts-rundeps@20261217.151420?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-textual-web_container-wordpress_asm-assembly.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.wordpress-phpexts-rundeps@20261217.151420?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-wordpress_python-textual-web_cdx-hier.json",
+      "removed": [
+        "docker.io/library/wordpress:php8.3-fpm-alpine@:f49997c8-c25d-4dab-8b74-bac29d0df4c0",
+        "docker.io/library/wordpress:php8.3-fpm-alpine@:pkg:apk/alpine/.wordpress-phpexts-rundeps@20261217.151420?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-wordpress_python-textual-web_asm-flat.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.wordpress-phpexts-rundeps@20261217.151420?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-wordpress_python-textual-web_asm-hier.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.wordpress-phpexts-rundeps@20261217.151420?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-wordpress_python-textual-web_asm-assembly.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.wordpress-phpexts-rundeps@20261217.151420?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-textual-dev_container-drupal_cdx-hier.json",
+      "removed": [
+        "projects/python-textual-dev@:624386af-431b-4a62-9d9e-ec10436f2988",
+        "projects/python-textual-dev@:d9a91e25-9949-41ea-a845-13fe4b538d81"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-textual-dev_container-drupal_asm-flat.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.drupal-phpexts-rundeps@20261218.230012?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-textual-dev_container-drupal_asm-hier.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.drupal-phpexts-rundeps@20261218.230012?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-textual-dev_container-drupal_asm-assembly.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.drupal-phpexts-rundeps@20261218.230012?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-drupal_python-textual-dev_cdx-hier.json",
+      "removed": [
+        "docker.io/library/drupal:11-fpm-alpine@:0736a674-01f6-419c-88d5-0e986b0bd529",
+        "docker.io/library/drupal:11-fpm-alpine@:pkg:apk/alpine/.drupal-phpexts-rundeps@20261218.230012?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-drupal_python-textual-dev_asm-flat.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.drupal-phpexts-rundeps@20261218.230012?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-drupal_python-textual-dev_asm-hier.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.drupal-phpexts-rundeps@20261218.230012?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-drupal_python-textual-dev_asm-assembly.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.drupal-phpexts-rundeps@20261218.230012?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-mediawiki_python-itsdangerous_cdx-hier.json",
+      "removed": [
+        "docker.io/library/mediawiki:1.43-fpm-alpine@:64a92825-b9ba-47a1-bebd-dd326b12093d",
+        "docker.io/library/mediawiki:1.43-fpm-alpine@:pkg:apk/alpine/.mediawiki-phpext-rundeps@20261217.152940?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-mediawiki_python-itsdangerous_asm-flat.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.mediawiki-phpext-rundeps@20261217.152940?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-mediawiki_python-itsdangerous_asm-hier.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.mediawiki-phpext-rundeps@20261217.152940?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-mediawiki_python-itsdangerous_asm-assembly.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.mediawiki-phpext-rundeps@20261217.152940?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-itsdangerous_container-mediawiki_cdx-hier.json",
+      "removed": [
+        "projects/python-itsdangerous@:pkg:pypi/anyio@4.9.0?package-id=c6cf910799960aab",
+        "projects/python-itsdangerous@:pkg:pypi/exceptiongroup@1.3.0?package-id=86c8abf5382b2bb7"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-itsdangerous_container-mediawiki_asm-flat.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.mediawiki-phpext-rundeps@20261217.152940?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-itsdangerous_container-mediawiki_asm-hier.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.mediawiki-phpext-rundeps@20261217.152940?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-itsdangerous_container-mediawiki_asm-assembly.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.mediawiki-phpext-rundeps@20261217.152940?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "python-mitmproxy_container-mariadb_cdx-hier.json",
+      "removed": [
+        "projects/python-mitmproxy@:b117d99a-a8f7-4553-8112-b6c1a333c661",
+        "projects/python-mitmproxy@:e2a97f0b-5f0d-41e2-b4d0-6508b398da1e"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-mitmproxy_container-mariadb_asm-flat.json",
+      "removed": [
+        "pkg:deb/ubuntu/adduser@3.137ubuntu1?arch=all&distro=ubuntu-24.04",
+        "pkg:deb/ubuntu/passwd@4.13%2Bdfsg1-4ubuntu3.2?arch=amd64&distro=ubuntu-24.04&epoch=1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-mitmproxy_container-mariadb_asm-hier.json",
+      "removed": [
+        "pkg:deb/ubuntu/adduser@3.137ubuntu1?arch=all&distro=ubuntu-24.04",
+        "pkg:deb/ubuntu/passwd@4.13%2Bdfsg1-4ubuntu3.2?arch=amd64&distro=ubuntu-24.04&epoch=1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "python-mitmproxy_container-mariadb_asm-assembly.json",
+      "removed": [
+        "pkg:deb/ubuntu/adduser@3.137ubuntu1?arch=all&distro=ubuntu-24.04",
+        "pkg:deb/ubuntu/passwd@4.13%2Bdfsg1-4ubuntu3.2?arch=amd64&distro=ubuntu-24.04&epoch=1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-mariadb_python-mitmproxy_cdx-hier.json",
+      "removed": [
+        "docker.io/library/mariadb:11.7@:449e6c4e-2306-424d-8f88-4c49b9201cbf",
+        "docker.io/library/mariadb:11.7@:pkg:golang/github.com/tianon/gosu"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-mariadb_python-mitmproxy_asm-flat.json",
+      "removed": [
+        "pkg:deb/ubuntu/adduser@3.137ubuntu1?arch=all&distro=ubuntu-24.04",
+        "pkg:deb/ubuntu/passwd@4.13%2Bdfsg1-4ubuntu3.2?arch=amd64&distro=ubuntu-24.04&epoch=1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-mariadb_python-mitmproxy_asm-hier.json",
+      "removed": [
+        "pkg:deb/ubuntu/adduser@3.137ubuntu1?arch=all&distro=ubuntu-24.04",
+        "pkg:deb/ubuntu/passwd@4.13%2Bdfsg1-4ubuntu3.2?arch=amd64&distro=ubuntu-24.04&epoch=1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-mariadb_python-mitmproxy_asm-assembly.json",
+      "removed": [
+        "pkg:deb/ubuntu/adduser@3.137ubuntu1?arch=all&distro=ubuntu-24.04",
+        "pkg:deb/ubuntu/passwd@4.13%2Bdfsg1-4ubuntu3.2?arch=amd64&distro=ubuntu-24.04&epoch=1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-viper_rust-xh_cdx-hier.json",
+      "removed": [
+        "projects/go-viper@:45d20211-df41-4a6f-bd5b-9bbf5b6f6255",
+        "projects/go-viper@:8378f44e-5519-4db6-aefb-d59d1a9996c5"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-viper_rust-xh_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/spf13/viper"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-viper_rust-xh_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/spf13/viper"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-viper_rust-xh_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/spf13/viper"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-xh_go-viper_cdx-hier.json",
+      "removed": [
+        "projects/rust-xh@:pkg:cargo/aho-corasick@1.1.5?package-id=831420f82c9c3371",
+        "projects/rust-xh@:pkg:cargo/memchr@2.8.4?package-id=6805bc1c8fd85d2b"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-xh_go-viper_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/spf13/viper"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-xh_go-viper_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/spf13/viper"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-xh_go-viper_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/spf13/viper"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-consul_rust-navi_cdx-hier.json",
+      "removed": [
+        "projects/go-consul@:128884de-0c76-4662-884e-156c0b20dc09",
+        "projects/go-consul@:9ac9cf7a-a036-43c7-b17d-428962bf9325"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-consul_rust-navi_asm-flat.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/navi@2.25.0-beta1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-consul_rust-navi_asm-hier.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/navi@2.25.0-beta1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-consul_rust-navi_asm-assembly.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/navi@2.25.0-beta1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-navi_go-consul_cdx-hier.json",
+      "removed": [
+        "projects/rust-navi@:cb5da1d8-5014-44fb-8a7f-1276a1572108",
+        "projects/rust-navi@:db488caa-e28a-4b89-8156-e424fcbd5491"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-navi_go-consul_asm-flat.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/navi@2.25.0-beta1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-navi_go-consul_asm-hier.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/navi@2.25.0-beta1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-navi_go-consul_asm-assembly.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/navi@2.25.0-beta1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-terraform_rust-bottom_cdx-hier.json",
+      "removed": [
+        "projects/go-terraform@:a75b43d2-257b-45dd-ba9b-a77dc085c665",
+        "projects/go-terraform@:pkg:golang/github.com/hashicorp/terraform"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-terraform_rust-bottom_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/terraform"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-terraform_rust-bottom_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/terraform"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-terraform_rust-bottom_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/terraform"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-bottom_go-terraform_cdx-hier.json",
+      "removed": [
+        "projects/rust-bottom@:pkg:cargo/aho-corasick@1.1.4?package-id=c5b1f099ae224d14",
+        "projects/rust-bottom@:pkg:cargo/memchr@2.7.6?package-id=3614793c4c9d8e78"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-bottom_go-terraform_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/terraform"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-bottom_go-terraform_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/terraform"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-bottom_go-terraform_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/terraform"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-packer_rust-gitui_cdx-hier.json",
+      "removed": [
+        "projects/go-packer@:9fd57b41-68f5-4307-a006-980a58b2b06b",
+        "projects/go-packer@:pkg:golang/github.com/hashicorp/packer"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-packer_rust-gitui_asm-flat.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/gitui@0.28.1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-packer_rust-gitui_asm-hier.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/gitui@0.28.1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-packer_rust-gitui_asm-assembly.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/gitui@0.28.1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-gitui_go-packer_cdx-hier.json",
+      "removed": [
+        "projects/rust-gitui@:8dd5d48e-7777-4e5d-a7c4-caad36621803",
+        "projects/rust-gitui@:d39973ac-b075-4a3f-a4c1-f688bc109748"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-gitui_go-packer_asm-flat.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/gitui@0.28.1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-gitui_go-packer_asm-hier.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/gitui@0.28.1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-gitui_go-packer_asm-assembly.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/gitui@0.28.1"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-nomad_rust-zellij_cdx-hier.json",
+      "removed": [
+        "projects/go-nomad@:68c0c25c-230b-46b4-91a1-ec556322027f",
+        "projects/go-nomad@:pkg:golang/github.com/hashicorp/nomad"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-nomad_rust-zellij_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/nomad"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-nomad_rust-zellij_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/nomad"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-nomad_rust-zellij_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/nomad"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-zellij_go-nomad_cdx-hier.json",
+      "removed": [
+        "projects/rust-zellij@:pkg:cargo/ab_glyph@0.2.32?package-id=34d0368e527cfc04",
+        "projects/rust-zellij@:pkg:cargo/ab_glyph_rasterizer@0.1.10?package-id=dfaa200ff324da2a"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-zellij_go-nomad_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/nomad"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-zellij_go-nomad_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/nomad"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-zellij_go-nomad_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/nomad"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-vault_container-mysql_cdx-hier.json",
+      "removed": [
+        "projects/go-vault@:e4e4d8ee-e60f-458d-9180-479270381773",
+        "projects/go-vault@:pkg:golang/github.com/hashicorp/vault"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-vault_container-mysql_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/vault"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-vault_container-mysql_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/vault"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-vault_container-mysql_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/vault"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-mysql_go-vault_cdx-hier.json",
+      "removed": [
+        "docker.io/library/mysql:8.4@:6870ffa8-4f20-4036-8744-9ff5fcd04f20",
+        "docker.io/library/mysql:8.4@:pkg:golang/github.com/tianon/gosu@v1.19.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-mysql_go-vault_asm-flat.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/vault"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-mysql_go-vault_asm-hier.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/vault"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-mysql_go-vault_asm-assembly.json",
+      "removed": [
+        "go.mod",
+        "pkg:golang/github.com/hashicorp/vault"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-alertmanager_container-erlang_cdx-hier.json",
+      "removed": [
+        "projects/go-alertmanager@:055ccf8f-fcf7-4b20-aa9f-a611ae36f013",
+        "projects/go-alertmanager@:f9a63825-35db-45db-a84a-35a8c4b686c7"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-alertmanager_container-erlang_asm-flat.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.erlang-rundeps@20261218.181121?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "go-alertmanager_container-erlang_asm-hier.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.erlang-rundeps@20261218.181121?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "go-alertmanager_container-erlang_asm-assembly.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.erlang-rundeps@20261218.181121?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-erlang_go-alertmanager_cdx-hier.json",
+      "removed": [
+        "docker.io/library/erlang:27-alpine@:27c309fa-54c7-479c-a82f-be1080d3af9a",
+        "docker.io/library/erlang:27-alpine@:pkg:apk/alpine/.erlang-rundeps@20261218.181121?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-erlang_go-alertmanager_asm-flat.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.erlang-rundeps@20261218.181121?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-erlang_go-alertmanager_asm-hier.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.erlang-rundeps@20261218.181121?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-erlang_go-alertmanager_asm-assembly.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.erlang-rundeps@20261218.181121?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-elixir_go-blackbox-exporter_cdx-hier.json",
+      "removed": [
+        "docker.io/library/elixir:1.18-alpine@:7a1c95ab-bf36-428a-82c3-e556bd3a2365",
+        "docker.io/library/elixir:1.18-alpine@:pkg:apk/alpine/.erlang-rundeps@20261222.004327?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-elixir_go-blackbox-exporter_asm-flat.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.erlang-rundeps@20261222.004327?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-elixir_go-blackbox-exporter_asm-hier.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.erlang-rundeps@20261222.004327?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-elixir_go-blackbox-exporter_asm-assembly.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.erlang-rundeps@20261222.004327?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "go-blackbox-exporter_container-elixir_cdx-hier.json",
+      "removed": [
+        "projects/go-blackbox-exporter@:4be38c94-21c6-41ab-88c8-3c5196462381",
+        "projects/go-blackbox-exporter@:pkg:golang/github.com/prometheus/blackbox_exporter"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-blackbox-exporter_container-elixir_asm-flat.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.erlang-rundeps@20261222.004327?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "go-blackbox-exporter_container-elixir_asm-hier.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.erlang-rundeps@20261222.004327?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "go-blackbox-exporter_container-elixir_asm-assembly.json",
+      "removed": [
+        "alpine@3.25.1",
+        "pkg:apk/alpine/.erlang-rundeps@20261222.004327?arch=noarch&distro=3.25.1"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "go-pushgateway_container-perl_cdx-hier.json",
+      "removed": [
+        "projects/go-pushgateway@:9a256e7e-fcd3-4b6d-8b84-65c823df7676",
+        "projects/go-pushgateway@:c5e68b6a-a07c-4ce9-8ec4-ac0e3d39dc50"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "go-pushgateway_container-perl_asm-flat.json",
+      "removed": [
+        "debian@13.8",
+        "pkg:deb/debian/apt@3.0.4?arch=amd64&distro=debian-13.8"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "go-pushgateway_container-perl_asm-hier.json",
+      "removed": [
+        "debian@13.8",
+        "pkg:deb/debian/apt@3.0.4?arch=amd64&distro=debian-13.8"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "go-pushgateway_container-perl_asm-assembly.json",
+      "removed": [
+        "debian@13.8",
+        "pkg:deb/debian/apt@3.0.4?arch=amd64&distro=debian-13.8"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-perl_go-pushgateway_cdx-hier.json",
+      "removed": [
+        "docker.io/library/perl:5.40-slim@:782e7029-4890-403d-a096-22e4a92ce696",
+        "docker.io/library/perl:5.40-slim@:pkg:deb/debian/apt@3.0.4?arch=amd64&distro=debian-13.8"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-perl_go-pushgateway_asm-flat.json",
+      "removed": [
+        "debian@13.8",
+        "pkg:deb/debian/apt@3.0.4?arch=amd64&distro=debian-13.8"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-perl_go-pushgateway_asm-hier.json",
+      "removed": [
+        "debian@13.8",
+        "pkg:deb/debian/apt@3.0.4?arch=amd64&distro=debian-13.8"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-perl_go-pushgateway_asm-assembly.json",
+      "removed": [
+        "debian@13.8",
+        "pkg:deb/debian/apt@3.0.4?arch=amd64&distro=debian-13.8"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-centos_rust-mdbook_cdx-hier.json",
+      "removed": [
+        "docker.io/library/centos:7@:3a21ad46-7d8c-4b0b-84b5-5324f9b2c36b",
+        "docker.io/library/centos:7@:pkg:rpm/centos/bc@1.06.95-13.el7?arch=x86_64&distro=centos-7.9.2009"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-centos_rust-mdbook_asm-flat.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/mdbook@0.5.4"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-centos_rust-mdbook_asm-hier.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/mdbook@0.5.4"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-centos_rust-mdbook_asm-assembly.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/mdbook@0.5.4"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-mdbook_container-centos_cdx-hier.json",
+      "removed": [
+        "projects/rust-mdbook@:172ef624-e461-48fb-94fd-a0e0ba8cbb1f",
+        "projects/rust-mdbook@:f16beb9b-cfc8-4857-92c0-d6ba8bdc2894"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-mdbook_container-centos_asm-flat.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/mdbook@0.5.4"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-mdbook_container-centos_asm-hier.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/mdbook@0.5.4"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-mdbook_container-centos_asm-assembly.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/mdbook@0.5.4"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-fedora_rust-helix_cdx-hier.json",
+      "removed": [
+        "docker.io/library/fedora:41@:f85d3897-1443-4250-a80c-ce4b964b89e2",
+        "docker.io/library/fedora:41@:pkg:rpm/fedora/alternatives@1.31-1.fc41?arch=x86_64&distro=fedora-41"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-fedora_rust-helix_asm-flat.json",
+      "removed": [
+        "fedora@41",
+        "pkg:rpm/fedora/alternatives@1.31-1.fc41?arch=x86_64&distro=fedora-41"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-fedora_rust-helix_asm-hier.json",
+      "removed": [
+        "fedora@41",
+        "pkg:rpm/fedora/alternatives@1.31-1.fc41?arch=x86_64&distro=fedora-41"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-fedora_rust-helix_asm-assembly.json",
+      "removed": [
+        "fedora@41",
+        "pkg:rpm/fedora/alternatives@1.31-1.fc41?arch=x86_64&distro=fedora-41"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-helix_container-fedora_cdx-hier.json",
+      "removed": [
+        "projects/rust-helix@:pkg:cargo/ahash@0.8.12?package-id=c62edfa5ba625d12",
+        "projects/rust-helix@:pkg:cargo/cfg-if@1.0.4?package-id=2984cdf67ff3d71d"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-helix_container-fedora_asm-flat.json",
+      "removed": [
+        "fedora@41",
+        "pkg:rpm/fedora/alternatives@1.31-1.fc41?arch=x86_64&distro=fedora-41"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-helix_container-fedora_asm-hier.json",
+      "removed": [
+        "fedora@41",
+        "pkg:rpm/fedora/alternatives@1.31-1.fc41?arch=x86_64&distro=fedora-41"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-helix_container-fedora_asm-assembly.json",
+      "removed": [
+        "fedora@41",
+        "pkg:rpm/fedora/alternatives@1.31-1.fc41?arch=x86_64&distro=fedora-41"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-rockylinux_rust-rustup_cdx-hier.json",
+      "removed": [
+        "docker.io/library/rockylinux:9-minimal@:8f3e176c-ed31-4266-b617-3ffc0a909076",
+        "docker.io/library/rockylinux:9-minimal@:pkg:rpm/rocky/alternatives@1.24-2.el9?arch=x86_64&distro=rocky-9.9"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-rockylinux_rust-rustup_asm-flat.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/rustup@1.30.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-rockylinux_rust-rustup_asm-hier.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/rustup@1.30.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-rockylinux_rust-rustup_asm-assembly.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/rustup@1.30.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-rustup_container-rockylinux_cdx-hier.json",
+      "removed": [
+        "projects/rust-rustup@:cd22775f-b204-4f7e-9935-32cd40cd8347",
+        "projects/rust-rustup@:pkg:cargo/rustup@1.30.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-rustup_container-rockylinux_asm-flat.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/rustup@1.30.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-rustup_container-rockylinux_asm-hier.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/rustup@1.30.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-rustup_container-rockylinux_asm-assembly.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/rustup@1.30.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-almalinux_rust-alacritty_cdx-hier.json",
+      "removed": [
+        "docker.io/library/almalinux:9-minimal@:158edeac-78dd-4046-90c6-d9889ee18325",
+        "docker.io/library/almalinux:9-minimal@:pkg:rpm/alma/alternatives@1.24-2.el9?arch=x86_64&distro=alma-9.9"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-almalinux_rust-alacritty_asm-flat.json",
+      "removed": [
+        "alma@9.9",
+        "pkg:rpm/alma/alternatives@1.24-2.el9?arch=x86_64&distro=alma-9.9"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-almalinux_rust-alacritty_asm-hier.json",
+      "removed": [
+        "alma@9.9",
+        "pkg:rpm/alma/alternatives@1.24-2.el9?arch=x86_64&distro=alma-9.9"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-almalinux_rust-alacritty_asm-assembly.json",
+      "removed": [
+        "alma@9.9",
+        "pkg:rpm/alma/alternatives@1.24-2.el9?arch=x86_64&distro=alma-9.9"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-alacritty_container-almalinux_cdx-hier.json",
+      "removed": [
+        "projects/rust-alacritty@:pkg:cargo/ahash@0.8.12?package-id=fef96be8fed443f7",
+        "projects/rust-alacritty@:pkg:cargo/cfg-if@1.0.3?package-id=2beaa79cc3bec6da"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-alacritty_container-almalinux_asm-flat.json",
+      "removed": [
+        "alma@9.9",
+        "pkg:rpm/alma/alternatives@1.24-2.el9?arch=x86_64&distro=alma-9.9"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-alacritty_container-almalinux_asm-hier.json",
+      "removed": [
+        "alma@9.9",
+        "pkg:rpm/alma/alternatives@1.24-2.el9?arch=x86_64&distro=alma-9.9"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "rust-alacritty_container-almalinux_asm-assembly.json",
+      "removed": [
+        "alma@9.9",
+        "pkg:rpm/alma/alternatives@1.24-2.el9?arch=x86_64&distro=alma-9.9"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-oraclelinux_rust-rustfmt_cdx-hier.json",
+      "removed": [
+        "docker.io/library/oraclelinux:9-slim@:c3bdc50e-63ae-4414-b1be-e01c72d0742a",
+        "docker.io/library/oraclelinux:9-slim@:pkg:rpm/oracle/alternatives@1.24-2.0.1.el9?arch=x86_64&distro=oracle-9.9"
+      ],
+      "verdict": "Inconsistent",
+      "exit": 1
+    },
+    {
+      "file": "container-oraclelinux_rust-rustfmt_asm-flat.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/rustfmt-nightly@1.13.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-oraclelinux_rust-rustfmt_asm-hier.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/rustfmt-nightly@1.13.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "container-oraclelinux_rust-rustfmt_asm-assembly.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/rustfmt-nightly@1.13.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-rustfmt_container-oraclelinux_cdx-hier.json",
+      "removed": [
+        "projects/rust-rustfmt@:7f187527-9de5-488d-8303-6daefeaf2917",
+        "projects/rust-rustfmt@:pkg:cargo/rustfmt-nightly@1.13.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-rustfmt_container-oraclelinux_asm-flat.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/rustfmt-nightly@1.13.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-rustfmt_container-oraclelinux_asm-hier.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/rustfmt-nightly@1.13.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    },
+    {
+      "file": "rust-rustfmt_container-oraclelinux_asm-assembly.json",
+      "removed": [
+        "Cargo.lock",
+        "pkg:cargo/rustfmt-nightly@1.13.0"
+      ],
+      "verdict": "Review",
+      "exit": 1
+    }
+  ]
+}

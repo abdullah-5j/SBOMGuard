@@ -1,0 +1,1238 @@
+{
+  "versions": {
+    "baseline": "sbomguard 0.1.0-rc.1",
+    "candidate": "sbomguard 0.1.0-rc.2"
+  },
+  "executables": {
+    "baseline": "f336e8de489a0d48ebe8e381feac9835a42bf7dc12231893f8d35868e4fff64f",
+    "candidate": "9428a1a5a761d4511b9f772c222d35106dfa686a0711f8362ee137905ec653e0"
+  },
+  "summary": {
+    "baseline": {
+      "exact_by_case": {
+        "lost": 7,
+        "redirect": 7,
+        "dangling": 12
+      },
+      "exact": 26,
+      "any_hard_finding": 26,
+      "clean": {
+        "Pass": 9,
+        "Review": 5
+      }
+    },
+    "candidate": {
+      "exact_by_case": {
+        "lost": 10,
+        "redirect": 10,
+        "dangling": 12
+      },
+      "exact": 32,
+      "any_hard_finding": 33,
+      "clean": {
+        "Pass": 9,
+        "Review": 5
+      }
+    }
+  },
+  "trials": [
+    {
+      "input": "trivy",
+      "case": "clean",
+      "expected": null,
+      "merged_sha256": "97992f44e4c2d489c6f467e39d49f04f481107a323d0c6dbeaf69053c04fcc5c",
+      "baseline": {
+        "verdict": "Pass",
+        "codes": {}
+      },
+      "candidate": {
+        "verdict": "Pass",
+        "codes": {},
+        "coverage": {
+          "status": "complete",
+          "checked": 8790,
+          "total": 8790
+        }
+      }
+    },
+    {
+      "input": "trivy",
+      "case": "lost",
+      "expected": "SG004",
+      "merged_sha256": "377ca9bd509dd5c0110f70109c1e3d5c0aed9a15743f37123779532108ed1863",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG004": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG004": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "complete",
+          "checked": 8789,
+          "total": 8789
+        }
+      }
+    },
+    {
+      "input": "trivy",
+      "case": "redirect",
+      "expected": "SG005",
+      "merged_sha256": "d5f919e2a6992dae4c504459b9deffbf9f17bb7dedcec6a09ffd947052552ca9",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG005": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG005": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "complete",
+          "checked": 8790,
+          "total": 8790
+        }
+      }
+    },
+    {
+      "input": "trivy",
+      "case": "dangling",
+      "expected": "SG002",
+      "merged_sha256": "92b798d0e770661e1aa6b5ea620f1cc4f4e4385e2a21f0dbe0edfeb449987d0c",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 8788,
+          "total": 8790
+        }
+      }
+    },
+    {
+      "input": "gomod",
+      "case": "clean",
+      "expected": null,
+      "merged_sha256": "311180c66c0378581e2314b99a2ae1a7d28816e645b40a6eb753e1eb18aca2a7",
+      "baseline": {
+        "verdict": "Pass",
+        "codes": {}
+      },
+      "candidate": {
+        "verdict": "Pass",
+        "codes": {},
+        "coverage": {
+          "status": "complete",
+          "checked": 192,
+          "total": 192
+        }
+      }
+    },
+    {
+      "input": "gomod",
+      "case": "lost",
+      "expected": "SG004",
+      "merged_sha256": "a52c62fed85904e57fa0a914e9c32ca1da6df108569570828d47fbb0a6481a2e",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG004": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG004": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "complete",
+          "checked": 191,
+          "total": 191
+        }
+      }
+    },
+    {
+      "input": "gomod",
+      "case": "redirect",
+      "expected": "SG005",
+      "merged_sha256": "b1634ef77db477c058ec13de956b0ee7ba016dc38bb83310825e403c9102fc35",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG005": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG005": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "complete",
+          "checked": 192,
+          "total": 192
+        }
+      }
+    },
+    {
+      "input": "gomod",
+      "case": "dangling",
+      "expected": "SG002",
+      "merged_sha256": "9e99b99494fd73c2d32f7a5cdc922233223c8c327e3ced040c818d904f180fea",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 190,
+          "total": 192
+        }
+      }
+    },
+    {
+      "input": "cdxgen11-7",
+      "case": "clean",
+      "expected": null,
+      "merged_sha256": "ac990453ffe51b840192faa1ace939f1cb822abcaaae8366308fc90436ea25fa",
+      "baseline": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 2
+        }
+      },
+      "candidate": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 2
+        },
+        "coverage": {
+          "status": "partial",
+          "checked": 1186,
+          "total": 1188
+        }
+      }
+    },
+    {
+      "input": "cdxgen11-7",
+      "case": "lost",
+      "expected": "SG004",
+      "merged_sha256": "fd716f5de04727685d345b9f5dd1de15caf97ff1453db404546949e090861fce",
+      "baseline": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 2
+        },
+        "exact": false
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG004": 1,
+          "SG007": 2
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 1185,
+          "total": 1187
+        }
+      }
+    },
+    {
+      "input": "cdxgen11-7",
+      "case": "redirect",
+      "expected": "SG005",
+      "merged_sha256": "c37698bd501bb537a84ed895675478d7850783e83f38da56a5605ca5f4e09fe7",
+      "baseline": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 2
+        },
+        "exact": false
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG005": 1,
+          "SG007": 2
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 1186,
+          "total": 1188
+        }
+      }
+    },
+    {
+      "input": "cdxgen11-7",
+      "case": "dangling",
+      "expected": "SG002",
+      "merged_sha256": "4c6f9bb7493e206fbc327211047eca9a8210cbff24db7af2fa024eb607f4cf53",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1,
+          "SG007": 2
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 1184,
+          "total": 1188
+        }
+      }
+    },
+    {
+      "input": "cdxgen11-11",
+      "case": "clean",
+      "expected": null,
+      "merged_sha256": "d10cad80c5508c9d78b1fced658571c0f91ee1816960c29bfe9d053f0518bcdf",
+      "baseline": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 2
+        }
+      },
+      "candidate": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 2
+        },
+        "coverage": {
+          "status": "partial",
+          "checked": 1040,
+          "total": 1042
+        }
+      }
+    },
+    {
+      "input": "cdxgen11-11",
+      "case": "lost",
+      "expected": "SG004",
+      "merged_sha256": "203567952d11107ce34bbd790040f1100f8f79029e81ea32474ec59b9ff306e1",
+      "baseline": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 2
+        },
+        "exact": false
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG004": 1,
+          "SG007": 2
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 1039,
+          "total": 1041
+        }
+      }
+    },
+    {
+      "input": "cdxgen11-11",
+      "case": "redirect",
+      "expected": "SG005",
+      "merged_sha256": "0f3697db3173afca3761e9c2f89b33e6dbc1ddd064929a3d27a90ba7556ae4c5",
+      "baseline": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 2
+        },
+        "exact": false
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG005": 1,
+          "SG007": 2
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 1040,
+          "total": 1042
+        }
+      }
+    },
+    {
+      "input": "cdxgen11-11",
+      "case": "dangling",
+      "expected": "SG002",
+      "merged_sha256": "fd2d48014990940cb4aca6ee5135058aad8fa9d61c5645729f444d2b194d0f48",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1,
+          "SG007": 2
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 1038,
+          "total": 1042
+        }
+      }
+    },
+    {
+      "input": "cdxgen12",
+      "case": "clean",
+      "expected": null,
+      "merged_sha256": "f0d65639945b621708da362fe9432c950dda35c4ccf2194391f11306e1ac1a75",
+      "baseline": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 2
+        }
+      },
+      "candidate": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 2
+        },
+        "coverage": {
+          "status": "partial",
+          "checked": 972,
+          "total": 974
+        }
+      }
+    },
+    {
+      "input": "cdxgen12",
+      "case": "lost",
+      "expected": "SG004",
+      "merged_sha256": "34853caaa5a46bc82b6ea0100cb3f6d5a0c6f189762ecb4557ac5feb8ef471a4",
+      "baseline": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 2
+        },
+        "exact": false
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG004": 1,
+          "SG007": 2
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 971,
+          "total": 973
+        }
+      }
+    },
+    {
+      "input": "cdxgen12",
+      "case": "redirect",
+      "expected": "SG005",
+      "merged_sha256": "3a27fe1ce2b592627059b7cb36c86ce9bfca88d6cc8c5e6cbce3538efe81803c",
+      "baseline": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 2
+        },
+        "exact": false
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG005": 1,
+          "SG007": 2
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 972,
+          "total": 974
+        }
+      }
+    },
+    {
+      "input": "cdxgen12",
+      "case": "dangling",
+      "expected": "SG002",
+      "merged_sha256": "82b86ba207709bfc19fc79179e5177150472d34d680cdb28cd3e210751cdee7e",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1,
+          "SG007": 2
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 970,
+          "total": 974
+        }
+      }
+    },
+    {
+      "input": "npm-dev",
+      "case": "clean",
+      "expected": null,
+      "merged_sha256": "6f61fc158cfbb6f962c31e98fb9cc3203ffd03a419bb32692454cf7835f83d4a",
+      "baseline": {
+        "verdict": "Pass",
+        "codes": {}
+      },
+      "candidate": {
+        "verdict": "Pass",
+        "codes": {},
+        "coverage": {
+          "status": "complete",
+          "checked": 16,
+          "total": 16
+        }
+      }
+    },
+    {
+      "input": "npm-dev",
+      "case": "lost",
+      "expected": "SG004",
+      "merged_sha256": "ad207d78dee0daf93dfa915b997be04f103fe358ac7020d1821cad422581ccfb",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG004": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG004": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "complete",
+          "checked": 15,
+          "total": 15
+        }
+      }
+    },
+    {
+      "input": "npm-dev",
+      "case": "redirect",
+      "expected": "SG005",
+      "merged_sha256": "ee1c3414bc8389caaffa71b9abe373f8ad636f2e84b1e05ee214fcafd10116ab",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG005": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG005": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "complete",
+          "checked": 16,
+          "total": 16
+        }
+      }
+    },
+    {
+      "input": "npm-dev",
+      "case": "dangling",
+      "expected": "SG002",
+      "merged_sha256": "884c75817b034734656de2c5f0589d817c031141896e633f2f66877ed98bef32",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 14,
+          "total": 16
+        }
+      }
+    },
+    {
+      "input": "npm-workspaces",
+      "case": "clean",
+      "expected": null,
+      "merged_sha256": "311a7a927ba8080484be779f1af0387b8363b8efdb1dc83790deb6bf7a9ae386",
+      "baseline": {
+        "verdict": "Pass",
+        "codes": {}
+      },
+      "candidate": {
+        "verdict": "Pass",
+        "codes": {},
+        "coverage": {
+          "status": "complete",
+          "checked": 16,
+          "total": 16
+        }
+      }
+    },
+    {
+      "input": "npm-workspaces",
+      "case": "lost",
+      "expected": "SG004",
+      "merged_sha256": "6fb2f0d99c12773a489df7c07524fc441470f7d73ae04950c5f69834d9fe70ec",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG004": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG004": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "complete",
+          "checked": 15,
+          "total": 15
+        }
+      }
+    },
+    {
+      "input": "npm-workspaces",
+      "case": "redirect",
+      "expected": "SG005",
+      "merged_sha256": "e98ebdd3cdb7027326fb2cc146017a5664ad3e0d62b9e3979fce1a384d559b2a",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG005": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG005": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "complete",
+          "checked": 16,
+          "total": 16
+        }
+      }
+    },
+    {
+      "input": "npm-workspaces",
+      "case": "dangling",
+      "expected": "SG002",
+      "merged_sha256": "b64f5c879f25874f07df6a6deebc17c2047531253c6a17a7179435a0d1422f00",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 14,
+          "total": 16
+        }
+      }
+    },
+    {
+      "input": "npm-integrity",
+      "case": "clean",
+      "expected": null,
+      "merged_sha256": "4e551b73a1819d981f7abce115f52e1f66a018ffffb2d9ae609aaf7ff4a56a2e",
+      "baseline": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 1
+        }
+      },
+      "candidate": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 1
+        },
+        "coverage": {
+          "status": "partial",
+          "checked": 6,
+          "total": 12
+        }
+      }
+    },
+    {
+      "input": "npm-integrity",
+      "case": "lost",
+      "expected": "SG004",
+      "merged_sha256": "ffa6425b16e3271bc0b6977444c59672961fe145987a9a9b2bd0e72e38cbeca8",
+      "baseline": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 1
+        },
+        "exact": false
+      },
+      "candidate": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 1
+        },
+        "exact": false,
+        "coverage": {
+          "status": "partial",
+          "checked": 6,
+          "total": 11
+        }
+      }
+    },
+    {
+      "input": "npm-integrity",
+      "case": "redirect",
+      "expected": "SG005",
+      "merged_sha256": "4bdadbc66161dd8cbb860997b86c73346894fffcae3fcdcc4ed5a06df48acbba",
+      "baseline": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 1
+        },
+        "exact": false
+      },
+      "candidate": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 1
+        },
+        "exact": false,
+        "coverage": {
+          "status": "partial",
+          "checked": 6,
+          "total": 12
+        }
+      }
+    },
+    {
+      "input": "npm-integrity",
+      "case": "dangling",
+      "expected": "SG002",
+      "merged_sha256": "26e296867fdbca2f3a967ec9dd299831988a5f1c10bde07a17c5fcdb17474cd1",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1,
+          "SG007": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 6,
+          "total": 12
+        }
+      }
+    },
+    {
+      "input": "npm-local",
+      "case": "clean",
+      "expected": null,
+      "merged_sha256": "6b8e3634944ab388deacb947128ef3a42dfcb324755d616d5c2dd9559e05cc83",
+      "baseline": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 1
+        }
+      },
+      "candidate": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 1
+        },
+        "coverage": {
+          "status": "partial",
+          "checked": 6,
+          "total": 8
+        }
+      }
+    },
+    {
+      "input": "npm-local",
+      "case": "lost",
+      "expected": "SG004",
+      "merged_sha256": "612bb0fbc0abaefbefae5edb3256e3f04c7015973a827a245933e9e002b70cb6",
+      "baseline": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 1
+        },
+        "exact": false
+      },
+      "candidate": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 1
+        },
+        "exact": false,
+        "coverage": {
+          "status": "partial",
+          "checked": 6,
+          "total": 7
+        }
+      }
+    },
+    {
+      "input": "npm-local",
+      "case": "redirect",
+      "expected": "SG005",
+      "merged_sha256": "7d8b3aa0425df04de858a6bbbc75f7c306f665a27d9eacc63e619af5eb16f166",
+      "baseline": {
+        "verdict": "Review",
+        "codes": {
+          "SG007": 1
+        },
+        "exact": false
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG006": 1,
+          "SG007": 1
+        },
+        "exact": false,
+        "coverage": {
+          "status": "partial",
+          "checked": 7,
+          "total": 8
+        }
+      }
+    },
+    {
+      "input": "npm-local",
+      "case": "dangling",
+      "expected": "SG002",
+      "merged_sha256": "2922e12637a8f98257f38e22adeab33d8087cbc61c395c3303ebec40da5dc074",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1,
+          "SG007": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 6,
+          "total": 8
+        }
+      }
+    },
+    {
+      "input": "python-pdm",
+      "case": "clean",
+      "expected": null,
+      "merged_sha256": "aebe55a79f18b8093fb1b6a0c8a722be1477df62c6a1d46347e9ba0dab748dfc",
+      "baseline": {
+        "verdict": "Pass",
+        "codes": {}
+      },
+      "candidate": {
+        "verdict": "Pass",
+        "codes": {},
+        "coverage": {
+          "status": "complete",
+          "checked": 4,
+          "total": 4
+        }
+      }
+    },
+    {
+      "input": "python-pdm",
+      "case": "lost",
+      "expected": "SG004",
+      "merged_sha256": "949f8a249bf4d7dac42299cf9217dfbcc16b2a8e9e7ba070305863e063253fad",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG004": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG004": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "complete",
+          "checked": 3,
+          "total": 3
+        }
+      }
+    },
+    {
+      "input": "python-pdm",
+      "case": "redirect",
+      "expected": "SG005",
+      "merged_sha256": "99a1a7c503c1fc180b07adadb222897cde5f71d52296452f25a2c05453b7d47b",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG005": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG005": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "complete",
+          "checked": 4,
+          "total": 4
+        }
+      }
+    },
+    {
+      "input": "python-pdm",
+      "case": "dangling",
+      "expected": "SG002",
+      "merged_sha256": "a9362e427c1a998040448ad8fa61517045b562ffc7b7301fac53e744c45946da",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 2,
+          "total": 4
+        }
+      }
+    },
+    {
+      "input": "python-poetry",
+      "case": "clean",
+      "expected": null,
+      "merged_sha256": "cbdbcababf0c3cc7170f4324cf9cce055d86e940533697c6f6c172d4db5ca354",
+      "baseline": {
+        "verdict": "Pass",
+        "codes": {}
+      },
+      "candidate": {
+        "verdict": "Pass",
+        "codes": {},
+        "coverage": {
+          "status": "complete",
+          "checked": 6,
+          "total": 6
+        }
+      }
+    },
+    {
+      "input": "python-poetry",
+      "case": "lost",
+      "expected": "SG004",
+      "merged_sha256": "551e5058349841d5bd275858eb4b97267deb6cdfb855a5d36202df272b560089",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG004": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG004": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "complete",
+          "checked": 5,
+          "total": 5
+        }
+      }
+    },
+    {
+      "input": "python-poetry",
+      "case": "redirect",
+      "expected": "SG005",
+      "merged_sha256": "d92604808298004dfbf1501725e0258133782e2b7ea4a93e34dd4e44a2519a7e",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG005": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG005": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "complete",
+          "checked": 6,
+          "total": 6
+        }
+      }
+    },
+    {
+      "input": "python-poetry",
+      "case": "dangling",
+      "expected": "SG002",
+      "merged_sha256": "a4394eefa7c9cfee75fbd4b4afd7f8b1c852e87c9d0658c0563ac49dc347b86c",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 4,
+          "total": 6
+        }
+      }
+    },
+    {
+      "input": "python-pipenv",
+      "case": "clean",
+      "expected": null,
+      "merged_sha256": "ff291c5a641ce4941c6940b01494e88b540172692a4b5d7cff3981a0016d0899",
+      "baseline": {
+        "verdict": "Pass",
+        "codes": {}
+      },
+      "candidate": {
+        "verdict": "Pass",
+        "codes": {},
+        "coverage": {
+          "status": "complete",
+          "checked": 2,
+          "total": 2
+        }
+      }
+    },
+    {
+      "input": "python-frozen",
+      "case": "clean",
+      "expected": null,
+      "merged_sha256": "4fcd9ab574316d308801a5c8cd1757e2aaa28e44f1ebee20cbb57282de9db4a8",
+      "baseline": {
+        "verdict": "Pass",
+        "codes": {}
+      },
+      "candidate": {
+        "verdict": "Pass",
+        "codes": {},
+        "coverage": {
+          "status": "complete",
+          "checked": 2,
+          "total": 2
+        }
+      }
+    },
+    {
+      "input": "python-group",
+      "case": "clean",
+      "expected": null,
+      "merged_sha256": "790270942cf692bc10a086727bfcd90bb9c5233c523c52e079fd4a2a9690e0a1",
+      "baseline": {
+        "verdict": "Pass",
+        "codes": {}
+      },
+      "candidate": {
+        "verdict": "Pass",
+        "codes": {},
+        "coverage": {
+          "status": "complete",
+          "checked": 4,
+          "total": 4
+        }
+      }
+    },
+    {
+      "input": "python-group",
+      "case": "lost",
+      "expected": "SG004",
+      "merged_sha256": "8cc42d9548188c40bc845f7b5d17294f30314854ab69ef8e38ff423b56f22d2e",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG004": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG004": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "complete",
+          "checked": 3,
+          "total": 3
+        }
+      }
+    },
+    {
+      "input": "python-group",
+      "case": "redirect",
+      "expected": "SG005",
+      "merged_sha256": "b0c07cea2af45a638150ea469859698705529a8cbc25ce035cd688922b7799e8",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG005": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG005": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "complete",
+          "checked": 4,
+          "total": 4
+        }
+      }
+    },
+    {
+      "input": "python-group",
+      "case": "dangling",
+      "expected": "SG002",
+      "merged_sha256": "9b9b39f6b8eca4d64f55c44cb338a1a5d6160ca6c4aa2b0d9de70d2141cf3954",
+      "baseline": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true
+      },
+      "candidate": {
+        "verdict": "Inconsistent",
+        "codes": {
+          "SG002": 1
+        },
+        "exact": true,
+        "coverage": {
+          "status": "partial",
+          "checked": 2,
+          "total": 4
+        }
+      }
+    }
+  ]
+}

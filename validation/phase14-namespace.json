@@ -1,0 +1,714 @@
+{
+  "binary": "79babf79f73738d03f9822b0a1b899f15ee89358523ac9429ad8699c548885f0",
+  "commit": "ec861eedc240d4292e5d7929403499d318be4631",
+  "rows": [
+    {
+      "case": "scoped_first",
+      "order": "ab",
+      "mode": "asm-flat",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "scoped_first",
+      "order": "ab",
+      "mode": "asm-assembly",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "scoped_first",
+      "order": "ab",
+      "mode": "asm-hier",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "scoped_first",
+      "order": "ba",
+      "mode": "asm-flat",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "scoped_first",
+      "order": "ba",
+      "mode": "asm-assembly",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "scoped_first",
+      "order": "ba",
+      "mode": "asm-hier",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "plain_first",
+      "order": "ab",
+      "mode": "asm-flat",
+      "retained": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "plain_first",
+      "order": "ab",
+      "mode": "asm-assembly",
+      "retained": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "plain_first",
+      "order": "ab",
+      "mode": "asm-hier",
+      "retained": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "plain_first",
+      "order": "ba",
+      "mode": "asm-flat",
+      "retained": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "plain_first",
+      "order": "ba",
+      "mode": "asm-assembly",
+      "retained": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "plain_first",
+      "order": "ba",
+      "mode": "asm-hier",
+      "retained": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "separate_sources",
+      "order": "ab",
+      "mode": "asm-flat",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "gained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "self_links": 0
+    },
+    {
+      "case": "separate_sources",
+      "order": "ab",
+      "mode": "asm-assembly",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "gained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "self_links": 0
+    },
+    {
+      "case": "separate_sources",
+      "order": "ab",
+      "mode": "asm-hier",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "duplicate_ids": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "dangling": 0,
+      "lost": null,
+      "gained": null,
+      "self_links": 0
+    },
+    {
+      "case": "separate_sources",
+      "order": "ba",
+      "mode": "asm-flat",
+      "retained": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "gained": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "self_links": 0
+    },
+    {
+      "case": "separate_sources",
+      "order": "ba",
+      "mode": "asm-assembly",
+      "retained": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "gained": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "self_links": 0
+    },
+    {
+      "case": "separate_sources",
+      "order": "ba",
+      "mode": "asm-hier",
+      "retained": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "duplicate_ids": [
+        "pkg:npm/expect@1.0.0"
+      ],
+      "dangling": 0,
+      "lost": null,
+      "gained": null,
+      "self_links": 0
+    },
+    {
+      "case": "different_scopes",
+      "order": "ab",
+      "mode": "asm-flat",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/%40other/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/%40other/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "different_scopes",
+      "order": "ab",
+      "mode": "asm-assembly",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/%40other/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/%40other/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "different_scopes",
+      "order": "ab",
+      "mode": "asm-hier",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/%40other/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/%40other/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "different_scopes",
+      "order": "ba",
+      "mode": "asm-flat",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/%40other/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/%40other/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "different_scopes",
+      "order": "ba",
+      "mode": "asm-assembly",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/%40other/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/%40other/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "different_scopes",
+      "order": "ba",
+      "mode": "asm-hier",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [
+        "pkg:npm/%40other/expect@1.0.0"
+      ],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [
+        "pkg:npm/%40other/expect@1.0.0"
+      ],
+      "gained": [],
+      "self_links": 1
+    },
+    {
+      "case": "different_version",
+      "order": "ab",
+      "mode": "asm-flat",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0",
+        "pkg:npm/expect@2.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [],
+      "gained": [],
+      "self_links": 0
+    },
+    {
+      "case": "different_version",
+      "order": "ab",
+      "mode": "asm-assembly",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0",
+        "pkg:npm/expect@2.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [],
+      "gained": [],
+      "self_links": 0
+    },
+    {
+      "case": "different_version",
+      "order": "ab",
+      "mode": "asm-hier",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0",
+        "pkg:npm/expect@2.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [],
+      "gained": [],
+      "self_links": 0
+    },
+    {
+      "case": "different_version",
+      "order": "ba",
+      "mode": "asm-flat",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0",
+        "pkg:npm/expect@2.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [],
+      "gained": [],
+      "self_links": 0
+    },
+    {
+      "case": "different_version",
+      "order": "ba",
+      "mode": "asm-assembly",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0",
+        "pkg:npm/expect@2.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [],
+      "gained": [],
+      "self_links": 0
+    },
+    {
+      "case": "different_version",
+      "order": "ba",
+      "mode": "asm-hier",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0",
+        "pkg:npm/expect@2.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [],
+      "gained": [],
+      "self_links": 0
+    },
+    {
+      "case": "different_type",
+      "order": "ab",
+      "mode": "asm-flat",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0",
+        "pkg:npm/expect@1.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [],
+      "gained": [],
+      "self_links": 0
+    },
+    {
+      "case": "different_type",
+      "order": "ab",
+      "mode": "asm-assembly",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0",
+        "pkg:npm/expect@1.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [],
+      "gained": [],
+      "self_links": 0
+    },
+    {
+      "case": "different_type",
+      "order": "ab",
+      "mode": "asm-hier",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0",
+        "pkg:npm/expect@1.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [],
+      "gained": [],
+      "self_links": 0
+    },
+    {
+      "case": "different_type",
+      "order": "ba",
+      "mode": "asm-flat",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0",
+        "pkg:npm/expect@1.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [],
+      "gained": [],
+      "self_links": 0
+    },
+    {
+      "case": "different_type",
+      "order": "ba",
+      "mode": "asm-assembly",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0",
+        "pkg:npm/expect@1.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [],
+      "gained": [],
+      "self_links": 0
+    },
+    {
+      "case": "different_type",
+      "order": "ba",
+      "mode": "asm-hier",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0",
+        "pkg:npm/expect@1.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [],
+      "gained": [],
+      "self_links": 0
+    },
+    {
+      "case": "same_coordinate",
+      "order": "ab",
+      "mode": "asm-flat",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [],
+      "gained": [],
+      "self_links": 0
+    },
+    {
+      "case": "same_coordinate",
+      "order": "ab",
+      "mode": "asm-assembly",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [],
+      "gained": [],
+      "self_links": 0
+    },
+    {
+      "case": "same_coordinate",
+      "order": "ab",
+      "mode": "asm-hier",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "dangling": 0,
+      "lost": null,
+      "gained": null,
+      "self_links": 0
+    },
+    {
+      "case": "same_coordinate",
+      "order": "ba",
+      "mode": "asm-flat",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [],
+      "gained": [],
+      "self_links": 0
+    },
+    {
+      "case": "same_coordinate",
+      "order": "ba",
+      "mode": "asm-assembly",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [],
+      "dangling": 0,
+      "lost": [],
+      "gained": [],
+      "self_links": 0
+    },
+    {
+      "case": "same_coordinate",
+      "order": "ba",
+      "mode": "asm-hier",
+      "retained": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "missing": [],
+      "duplicate_ids": [
+        "pkg:npm/%40jest/expect@1.0.0"
+      ],
+      "dangling": 0,
+      "lost": null,
+      "gained": null,
+      "self_links": 0
+    }
+  ]
+}

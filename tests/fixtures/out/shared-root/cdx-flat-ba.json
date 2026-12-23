@@ -1,0 +1,60 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:823b82bd-e85d-4e34-8d08-9b562702c42d",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-21T21:19:22Z",
+    "component": {
+      "type": "application",
+      "name": "app",
+      "version": "1.0.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "module-b-lib",
+      "group": "com.example",
+      "name": "shared-lib",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/shared-lib@1.0.0"
+    },
+    {
+      "type": "application",
+      "bom-ref": "module-b-root",
+      "name": "module-b",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/module-b@1.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "module-a-lib",
+      "group": "com.example",
+      "name": "shared-lib",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/shared-lib@1.0.0"
+    },
+    {
+      "type": "application",
+      "bom-ref": "module-a-root",
+      "name": "module-a",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/module-a@1.0.0"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "module-b-root",
+      "dependsOn": [
+        "module-b-lib"
+      ]
+    },
+    {
+      "ref": "module-a-root",
+      "dependsOn": [
+        "module-a-lib"
+      ]
+    }
+  ]
+}

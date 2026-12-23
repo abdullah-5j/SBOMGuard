@@ -1,0 +1,9 @@
+[
+  {
+    "source": "source_a",
+    "source_pointer": "/components/1",
+    "source_ref": "transport",
+    "merged_pointer": "/components/2",
+    "merged_ref": "tx"
+  }
+]

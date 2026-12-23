@@ -1,0 +1,1756 @@
+{
+  "protocol": "80261d2aec6cfc19e511e830ad6546b6b3863e69c35fc745b494936b2f721ed0",
+  "freeze": "b114a00e28219303e9d820f8eb316840534feb41acb55e08a0e2f79998b1c6d9",
+  "pool": "355f545797b30aacd32575981645bed4e47be0f89dfb6dfd16a6fe9cb6f76981",
+  "trivy": "e9f115fe62504938cabe510c16f2a0b0e960460213c23f06cddbae9ef9afeeaf",
+  "inputs": [
+    {
+      "id": "npm-mocha",
+      "source": "mochajs/mocha@v10.8.2",
+      "ecosystem": "npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/mochajs/mocha/v10.8.2/package-lock.json",
+          "sha256": "036108e3b11a31d9d8b24e9b13d99f1bea263eca8d4f2ee224b62839e1ca2748"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/mochajs/mocha/v10.8.2/package.json",
+          "sha256": "0f83c1966f7d5f6eef35540eec88877c2f8468e969254586466ab694cbacfd95"
+        }
+      ],
+      "fingerprints": [
+        "036108e3b11a31d9d8b24e9b13d99f1bea263eca8d4f2ee224b62839e1ca2748",
+        "0f83c1966f7d5f6eef35540eec88877c2f8468e969254586466ab694cbacfd95"
+      ],
+      "hash": "4a4511b76366aa1108f39d5c0f68c9a12b139c71b917b5f9aeb7fc1350a4949a",
+      "nodes": 74,
+      "edges": 87,
+      "reachable": 72,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-node-glob",
+      "source": "isaacs/node-glob@v11.0.2",
+      "ecosystem": "npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/isaacs/node-glob/v11.0.2/package-lock.json",
+          "sha256": "c7470c55c61e03e566eafdf2ec3fdf623e5e1c5e76e59a07114ce62e62f3cc2e"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/isaacs/node-glob/v11.0.2/package.json",
+          "sha256": "249a8f29f1780aabb6a88a321028ca6f5c2205089c9dde97a73cd16a8c779a9f"
+        }
+      ],
+      "fingerprints": [
+        "c7470c55c61e03e566eafdf2ec3fdf623e5e1c5e76e59a07114ce62e62f3cc2e",
+        "249a8f29f1780aabb6a88a321028ca6f5c2205089c9dde97a73cd16a8c779a9f"
+      ],
+      "hash": "b98eaa04fef492e9e408a44b2a18942570b53a8f02a2aae11859fbe4cce77efb",
+      "nodes": 35,
+      "edges": 39,
+      "reachable": 33,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-json-server",
+      "source": "typicode/json-server@v1.0.0-beta.3",
+      "ecosystem": "npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/typicode/json-server/v1.0.0-beta.3/package-lock.json",
+          "sha256": "ea05a232300d6df8722155cca20dbf4ff02d02247172a1dcc3071dd952efc734"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/typicode/json-server/v1.0.0-beta.3/package.json",
+          "sha256": "77078b0146616cbfec69eafcfcf87b700965ea884105fd2f0fc2565c6aa4984e"
+        }
+      ],
+      "fingerprints": [
+        "ea05a232300d6df8722155cca20dbf4ff02d02247172a1dcc3071dd952efc734",
+        "77078b0146616cbfec69eafcfcf87b700965ea884105fd2f0fc2565c6aa4984e"
+      ],
+      "hash": "05d61359a4a02b34d5ccf9f9552f5970d163e30a3ff6a2f2ab6b230e401eec75",
+      "nodes": 46,
+      "edges": 55,
+      "reachable": 44,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-vscode-json-languageservice",
+      "source": "microsoft/vscode-json-languageservice@main",
+      "ecosystem": "npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/microsoft/vscode-json-languageservice/main/package-lock.json",
+          "sha256": "2b07c9776ec229fdc1859682e1908061cd4a71c103a52e0b6f35e5d6ea18781d"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/microsoft/vscode-json-languageservice/main/package.json",
+          "sha256": "09fbda728b6873bac72cee7efa641daefcaee29e062196276561bb1614c0c825"
+        }
+      ],
+      "fingerprints": [
+        "2b07c9776ec229fdc1859682e1908061cd4a71c103a52e0b6f35e5d6ea18781d",
+        "09fbda728b6873bac72cee7efa641daefcaee29e062196276561bb1614c0c825"
+      ],
+      "hash": "955bf8c6085557ff0a5985077947bb78160aa2717e2578b20c5c9560f2463215",
+      "nodes": 7,
+      "edges": 6,
+      "reachable": 5,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-vscode-css-languageservice",
+      "source": "microsoft/vscode-css-languageservice@main",
+      "ecosystem": "npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/microsoft/vscode-css-languageservice/main/package-lock.json",
+          "sha256": "19ba6d4121efe44d475eabcbb5c41fb963cd5524c46b8189f2cb5ff03e43710f"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/microsoft/vscode-css-languageservice/main/package.json",
+          "sha256": "9a8db2f554543a30bead17f255ee8f77514771668b3774906229bf3465448ba1"
+        }
+      ],
+      "fingerprints": [
+        "19ba6d4121efe44d475eabcbb5c41fb963cd5524c46b8189f2cb5ff03e43710f",
+        "9a8db2f554543a30bead17f255ee8f77514771668b3774906229bf3465448ba1"
+      ],
+      "hash": "ba0b3c71e6683338078e9520b5b419e0bd4cfd8d60f5444408121dffcc4193e2",
+      "nodes": 6,
+      "edges": 5,
+      "reachable": 4,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-vscode-html-languageservice",
+      "source": "microsoft/vscode-html-languageservice@main",
+      "ecosystem": "npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/microsoft/vscode-html-languageservice/main/package-lock.json",
+          "sha256": "d2698afd57fe7a9be0ac2a3ae1aedfd4b22f7c487c1dc458ada0db2e6e43ec46"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/microsoft/vscode-html-languageservice/main/package.json",
+          "sha256": "b45317910a64f10584cec026f31e8a3fae9c1466fc9ba6a9a6412f63e99a501b"
+        }
+      ],
+      "fingerprints": [
+        "d2698afd57fe7a9be0ac2a3ae1aedfd4b22f7c487c1dc458ada0db2e6e43ec46",
+        "b45317910a64f10584cec026f31e8a3fae9c1466fc9ba6a9a6412f63e99a501b"
+      ],
+      "hash": "303a2341c41bf4f72dd9fc463225f6444179ff54ff587fb8f7a60a665dde6cd8",
+      "nodes": 6,
+      "edges": 5,
+      "reachable": 4,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-outline-apps",
+      "source": "Jigsaw-Code/outline-apps@master",
+      "ecosystem": "npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/Jigsaw-Code/outline-apps/master/package-lock.json",
+          "sha256": "e60eafa903c2448b3e9dbed6c3b05e153a3ee7a6012045e2d7e62bd9128e01b2"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/Jigsaw-Code/outline-apps/master/package.json",
+          "sha256": "602a56e810bdc541b22e0455c05f2daa8e72ad9e0b3c59784588c104c8634308"
+        }
+      ],
+      "fingerprints": [
+        "e60eafa903c2448b3e9dbed6c3b05e153a3ee7a6012045e2d7e62bd9128e01b2",
+        "602a56e810bdc541b22e0455c05f2daa8e72ad9e0b3c59784588c104c8634308"
+      ],
+      "hash": "bfec482416a8d8491f6d8a6c457c62f60e6860d28acd7eba81c2285f23c28426",
+      "nodes": 352,
+      "edges": 903,
+      "reachable": 348,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-nock",
+      "source": "nock/nock@v14.0.4",
+      "ecosystem": "npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/nock/nock/v14.0.4/package-lock.json",
+          "sha256": "dd0610b6bd845b45496c4f29dd7b8832c322b862d7af0f22d16f8e2374895576"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/nock/nock/v14.0.4/package.json",
+          "sha256": "dd35e62f6fa9fe57bda94dbb86e87d0cda3ef918a04f4f657c450da317cd4365"
+        }
+      ],
+      "fingerprints": [
+        "dd0610b6bd845b45496c4f29dd7b8832c322b862d7af0f22d16f8e2374895576",
+        "dd35e62f6fa9fe57bda94dbb86e87d0cda3ef918a04f4f657c450da317cd4365"
+      ],
+      "hash": "30793edfa3a720629daea12ed9826dce3250bb48e0c478ed40df60d9bb468a03",
+      "nodes": 50,
+      "edges": 63,
+      "reachable": 48,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-http-server",
+      "source": "http-party/http-server@v14.1.1",
+      "ecosystem": "npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/http-party/http-server/v14.1.1/package-lock.json",
+          "sha256": "4118616460200704a5672af6236ade32e62ec557954990bfeadd799354955807"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/http-party/http-server/v14.1.1/package.json",
+          "sha256": "91f569aeb329ddd369bfa32afbd4991aa412a7c22808282e3207c8312539f1f7"
+        }
+      ],
+      "fingerprints": [
+        "4118616460200704a5672af6236ade32e62ec557954990bfeadd799354955807",
+        "91f569aeb329ddd369bfa32afbd4991aa412a7c22808282e3207c8312539f1f7"
+      ],
+      "hash": "70d93f520a231765b8310641cecdba840ecd65882e6a57687f27a5002ef6d2f2",
+      "nodes": 33,
+      "edges": 33,
+      "reachable": 31,
+      "status": "eligible"
+    },
+    {
+      "id": "npm-cli",
+      "source": "npm/cli@v11.4.1",
+      "ecosystem": "npm",
+      "files": [
+        {
+          "file": "package-lock.json",
+          "url": "https://raw.githubusercontent.com/npm/cli/v11.4.1/package-lock.json",
+          "sha256": "8642eea037edba9b8f4d51982e89215ef2a3ebb846abf0821f0a84064749f52b"
+        },
+        {
+          "file": "package.json",
+          "url": "https://raw.githubusercontent.com/npm/cli/v11.4.1/package.json",
+          "sha256": "4379486a19a0a3d13007b0ffa259ce105c7ab9bea94a90ca67b22f7509951eab"
+        }
+      ],
+      "fingerprints": [
+        "8642eea037edba9b8f4d51982e89215ef2a3ebb846abf0821f0a84064749f52b",
+        "4379486a19a0a3d13007b0ffa259ce105c7ab9bea94a90ca67b22f7509951eab"
+      ],
+      "hash": "a85ae1e350c62fae754dcf4350383f51d3ef1d53aa67ada0fefdac6abb45a3f2",
+      "nodes": 197,
+      "edges": 424,
+      "reachable": 195,
+      "status": "eligible"
+    },
+    {
+      "id": "python-beets",
+      "source": "beetbox/beets@v2.3.1",
+      "ecosystem": "python",
+      "files": [
+        {
+          "file": "poetry.lock",
+          "url": "https://raw.githubusercontent.com/beetbox/beets/v2.3.1/poetry.lock",
+          "sha256": "74511cfe3f8c8b68c74afaa22a0f5cd9927a6ac4106c10bc9d38dd3b8b26c56c"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/beetbox/beets/v2.3.1/pyproject.toml",
+          "sha256": "5080d53378d52d3d0f0b53f4ed1cfdec14f99b3d8896a6643f29ea9319d9d36e"
+        }
+      ],
+      "fingerprints": [
+        "74511cfe3f8c8b68c74afaa22a0f5cd9927a6ac4106c10bc9d38dd3b8b26c56c",
+        "5080d53378d52d3d0f0b53f4ed1cfdec14f99b3d8896a6643f29ea9319d9d36e"
+      ],
+      "hash": "9fdc87d8fd06f221793d0a96a20b6407616b03335c38bb2021a5394aa205ec25",
+      "nodes": 104,
+      "edges": 157,
+      "reachable": 102,
+      "status": "eligible"
+    },
+    {
+      "id": "python-pendulum",
+      "source": "sdispater/pendulum@3.0.0",
+      "ecosystem": "python",
+      "files": [
+        {
+          "file": "poetry.lock",
+          "url": "https://raw.githubusercontent.com/sdispater/pendulum/3.0.0/poetry.lock",
+          "sha256": "92e05ba9bbef45d62b485b821d59772aad073fec2e58d83d6f63f3c2fcd7b41b"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/sdispater/pendulum/3.0.0/pyproject.toml",
+          "sha256": "daedfd6354c07e4501183432068117effb3d1dc3d297d39999591cb9f16bba25"
+        }
+      ],
+      "fingerprints": [
+        "92e05ba9bbef45d62b485b821d59772aad073fec2e58d83d6f63f3c2fcd7b41b",
+        "daedfd6354c07e4501183432068117effb3d1dc3d297d39999591cb9f16bba25"
+      ],
+      "hash": "f1295c424f47ab25fd7b61d3b547d1adceef3e621012629dde348266e73fa61e",
+      "nodes": 8,
+      "edges": 8,
+      "reachable": 6,
+      "status": "eligible"
+    },
+    {
+      "id": "python-pydantic",
+      "source": "pydantic/pydantic@v2.11.4",
+      "ecosystem": "python",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/pydantic/pydantic/v2.11.4/uv.lock",
+          "sha256": "5e23c28dcc5392efafcd28e81db97a67673ed54fe84d731070a3685b19546fd5"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/pydantic/pydantic/v2.11.4/pyproject.toml",
+          "sha256": "3e1ca3f342e91a7d744f15ac2b58199c4c5539a30aff075b48853cfe7a7a10ab"
+        }
+      ],
+      "fingerprints": [
+        "5e23c28dcc5392efafcd28e81db97a67673ed54fe84d731070a3685b19546fd5",
+        "3e1ca3f342e91a7d744f15ac2b58199c4c5539a30aff075b48853cfe7a7a10ab"
+      ],
+      "hash": "9f3087cd7892cb8b69a69ee622bf260ec01fbf3dde5264a90bc90fddd26b7972",
+      "nodes": 11,
+      "edges": 12,
+      "reachable": 8,
+      "status": "eligible"
+    },
+    {
+      "id": "python-flask",
+      "source": "pallets/flask@3.1.1",
+      "ecosystem": "python",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/pallets/flask/3.1.1/uv.lock",
+          "sha256": "84c028a5b28114c7681fde1e9f99bc18aa0be51c9aa56d1f3efc291984b3b22a"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/pallets/flask/3.1.1/pyproject.toml",
+          "sha256": "0c34706feac458ebef42fbe753caf0bb4f9b6c75bf33dc5be030ffd8d319117a"
+        }
+      ],
+      "fingerprints": [
+        "84c028a5b28114c7681fde1e9f99bc18aa0be51c9aa56d1f3efc291984b3b22a",
+        "0c34706feac458ebef42fbe753caf0bb4f9b6c75bf33dc5be030ffd8d319117a"
+      ],
+      "hash": "ad5fd05329037c883c62f687b69f4f97690fe1dcab955945f99f4cebc8b581b0",
+      "nodes": 16,
+      "edges": 17,
+      "reachable": 13,
+      "status": "eligible"
+    },
+    {
+      "id": "python-prefect",
+      "source": "PrefectHQ/prefect@3.4.0",
+      "ecosystem": "python",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/PrefectHQ/prefect/3.4.0/uv.lock",
+          "sha256": "52803fdd1c74611099594aecd5cdaf8e23cb66db7b8908f4db11a9e75c0cfcd7"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/PrefectHQ/prefect/3.4.0/pyproject.toml",
+          "sha256": "2b5f54ce2e514a2a9cd4acda34344aedf2dd86bed207352c72e955d011eed0dd"
+        }
+      ],
+      "fingerprints": [
+        "52803fdd1c74611099594aecd5cdaf8e23cb66db7b8908f4db11a9e75c0cfcd7",
+        "2b5f54ce2e514a2a9cd4acda34344aedf2dd86bed207352c72e955d011eed0dd"
+      ],
+      "hash": "750a4b5d10d61b8cc2a5ba208b7dd7155632b450834d6625ed941d11567234dc",
+      "nodes": 238,
+      "edges": 553,
+      "reachable": 25,
+      "status": "eligible"
+    },
+    {
+      "id": "python-poetry-plugin-export",
+      "source": "python-poetry/poetry-plugin-export@1.9.0",
+      "ecosystem": "python",
+      "files": [
+        {
+          "file": "poetry.lock",
+          "url": "https://raw.githubusercontent.com/python-poetry/poetry-plugin-export/1.9.0/poetry.lock",
+          "sha256": "4a8f5d851c4d319dd5634e8198b9d2b513761c76f4790587c39e6a20ee62dea9"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/python-poetry/poetry-plugin-export/1.9.0/pyproject.toml",
+          "sha256": "7b86b01a2099fafa669d50d13abad71b95cf1845c520be249a34e298c2337710"
+        }
+      ],
+      "fingerprints": [
+        "4a8f5d851c4d319dd5634e8198b9d2b513761c76f4790587c39e6a20ee62dea9",
+        "7b86b01a2099fafa669d50d13abad71b95cf1845c520be249a34e298c2337710"
+      ],
+      "hash": "50eeeb50aab98b8384b1ac0a1bd525072e7586bc8e945d12dc24fb6af07f5a66",
+      "nodes": 46,
+      "edges": 59,
+      "reachable": 44,
+      "status": "eligible"
+    },
+    {
+      "id": "python-pydantic-settings",
+      "source": "pydantic/pydantic-settings@v2.9.1",
+      "ecosystem": "python",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/pydantic/pydantic-settings/v2.9.1/uv.lock",
+          "sha256": "b0cbe837d54f8c44c3237f8dade0a36edbaf920d1dd06e899d827dfb46625cf0"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/pydantic/pydantic-settings/v2.9.1/pyproject.toml",
+          "sha256": "82c842958b438a8607a91a8b5d72d7db147ecc92f7eb722ae5fcf5e62f584e82"
+        }
+      ],
+      "fingerprints": [
+        "b0cbe837d54f8c44c3237f8dade0a36edbaf920d1dd06e899d827dfb46625cf0",
+        "82c842958b438a8607a91a8b5d72d7db147ecc92f7eb722ae5fcf5e62f584e82"
+      ],
+      "hash": "bfd4fac537098b611304a5807a23983e1399dcfc35542e72eb1dc9ea2380ab63",
+      "nodes": 51,
+      "edges": 81,
+      "reachable": 48,
+      "status": "eligible"
+    },
+    {
+      "id": "python-typer",
+      "source": "fastapi/typer@master",
+      "ecosystem": "python",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/fastapi/typer/master/uv.lock",
+          "sha256": "8a49eaa2dc0f7e42ed65340ffd07e71fc05a9f539f450377e3f7e46624d98ef8"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/fastapi/typer/master/pyproject.toml",
+          "sha256": "e6ade94e941a21d979a2712799b566cb62a5c152fad6014971bf9ac756eee7c5"
+        }
+      ],
+      "fingerprints": [
+        "8a49eaa2dc0f7e42ed65340ffd07e71fc05a9f539f450377e3f7e46624d98ef8",
+        "e6ade94e941a21d979a2712799b566cb62a5c152fad6014971bf9ac756eee7c5"
+      ],
+      "hash": "5bea46abe8fb7a78d695a9c148e9f21cdc53920a6fff1e564ae91bce4f457b78",
+      "nodes": 15,
+      "edges": 16,
+      "reachable": 12,
+      "status": "eligible"
+    },
+    {
+      "id": "python-uv",
+      "source": "astral-sh/uv@main",
+      "ecosystem": "python",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/astral-sh/uv/main/uv.lock",
+          "sha256": "77a7b43ace8a9dc4245458a369f90ca75d1c3b14af097a6830a00fd704bfefce"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/astral-sh/uv/main/pyproject.toml",
+          "sha256": "c20c2e6bca11212082615745036775053a5743b90a90042af7d44d46a1ebbfdc"
+        }
+      ],
+      "fingerprints": [
+        "77a7b43ace8a9dc4245458a369f90ca75d1c3b14af097a6830a00fd704bfefce",
+        "c20c2e6bca11212082615745036775053a5743b90a90042af7d44d46a1ebbfdc"
+      ],
+      "hash": "d86b16fe710573f0e0e81ec88411efde7519c224ef6d4e0d272572160b201577",
+      "nodes": 3,
+      "edges": 2,
+      "reachable": 1,
+      "status": "eligible"
+    },
+    {
+      "id": "python-ansible-lint",
+      "source": "ansible/ansible-lint@main",
+      "ecosystem": "python",
+      "files": [
+        {
+          "file": "uv.lock",
+          "url": "https://raw.githubusercontent.com/ansible/ansible-lint/main/uv.lock",
+          "sha256": "1379e72552c1dbb6446abc9139870ff0c2cc08e96479538caf25821052de605d"
+        },
+        {
+          "file": "pyproject.toml",
+          "url": "https://raw.githubusercontent.com/ansible/ansible-lint/main/pyproject.toml",
+          "sha256": "1e1febced7016b8c575e47a41db9c927ea0f08912fb731c755d31c3330a26a31"
+        }
+      ],
+      "fingerprints": [
+        "1379e72552c1dbb6446abc9139870ff0c2cc08e96479538caf25821052de605d",
+        "1e1febced7016b8c575e47a41db9c927ea0f08912fb731c755d31c3330a26a31"
+      ],
+      "hash": "1ec42895ea6e4af1b6a4b6258a2636bde6f6b0e29f62a2587895f5672128f488",
+      "nodes": 45,
+      "edges": 75,
+      "reachable": 36,
+      "status": "eligible"
+    },
+    {
+      "id": "go-bubbletea",
+      "source": "charmbracelet/bubbletea@v1.3.5",
+      "ecosystem": "go",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/charmbracelet/bubbletea/v1.3.5/go.mod",
+          "sha256": "093c53e7fb1468c0b1a34759c47ec394602b1541cfc0bda199368802b8f24734"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/charmbracelet/bubbletea/v1.3.5/go.sum",
+          "sha256": "cdccd20685b65fce56daea55b4bb15de375384b35a51592c1abb04790f8f1fb1"
+        }
+      ],
+      "fingerprints": [
+        "093c53e7fb1468c0b1a34759c47ec394602b1541cfc0bda199368802b8f24734",
+        "cdccd20685b65fce56daea55b4bb15de375384b35a51592c1abb04790f8f1fb1"
+      ],
+      "hash": "fad6129841ccff586bc662a195b67b72c8734955c7664f746779afa14f16214a",
+      "nodes": 22,
+      "edges": 21,
+      "reachable": 19,
+      "status": "eligible"
+    },
+    {
+      "id": "go-glow",
+      "source": "charmbracelet/glow@v2.1.1",
+      "ecosystem": "go",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/charmbracelet/glow/v2.1.1/go.mod",
+          "sha256": "fb1f3331cb2a113a706a6fdb4364b38283366c6f4b03d0da0c53b18888a68f81"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/charmbracelet/glow/v2.1.1/go.sum",
+          "sha256": "08bc0cf35107cde49f84a475b00ac23f6dbf97ecb148d30d3b2a6925bfde0473"
+        }
+      ],
+      "fingerprints": [
+        "fb1f3331cb2a113a706a6fdb4364b38283366c6f4b03d0da0c53b18888a68f81",
+        "08bc0cf35107cde49f84a475b00ac23f6dbf97ecb148d30d3b2a6925bfde0473"
+      ],
+      "hash": "c23eab43595ed62b72ac331924bc402a37ac68b06e112a2b714a7b2d202da7e0",
+      "nodes": 69,
+      "edges": 68,
+      "reachable": 66,
+      "status": "eligible"
+    },
+    {
+      "id": "go-caddy",
+      "source": "caddyserver/caddy@v2.9.1",
+      "ecosystem": "go",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/caddyserver/caddy/v2.9.1/go.mod",
+          "sha256": "49c832976218d0e10ffeb8a5b443fdc5c958bf7d39d7e311fafe825bbc5d2686"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/caddyserver/caddy/v2.9.1/go.sum",
+          "sha256": "93611b5cf5cdca5a68a8336613cb141d7ab4a60176ce18cb415a64df672409be"
+        }
+      ],
+      "fingerprints": [
+        "49c832976218d0e10ffeb8a5b443fdc5c958bf7d39d7e311fafe825bbc5d2686",
+        "93611b5cf5cdca5a68a8336613cb141d7ab4a60176ce18cb415a64df672409be"
+      ],
+      "hash": "77c468073faab90f16e564affeb1bba521b2bdb419448226651aeee82a548b1c",
+      "nodes": 146,
+      "edges": 145,
+      "reachable": 143,
+      "status": "eligible"
+    },
+    {
+      "id": "go-goreleaser",
+      "source": "goreleaser/goreleaser@v2.9.0",
+      "ecosystem": "go",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/goreleaser/goreleaser/v2.9.0/go.mod",
+          "sha256": "6da9ecd5c54ae352760b8f23abb6a18b8dfe6edd2b9a58ee35a4c2fad4be22df"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/goreleaser/goreleaser/v2.9.0/go.sum",
+          "sha256": "28ffc4dedf50ca9a44700e45f7983beebc83bd6495e8dd3b8080082354d09699"
+        }
+      ],
+      "fingerprints": [
+        "6da9ecd5c54ae352760b8f23abb6a18b8dfe6edd2b9a58ee35a4c2fad4be22df",
+        "28ffc4dedf50ca9a44700e45f7983beebc83bd6495e8dd3b8080082354d09699"
+      ],
+      "hash": "1eef9d4ea3ee6856226f83f8096f296fae4182c329bd4adb8b3dae884522aafa",
+      "nodes": 363,
+      "edges": 362,
+      "reachable": 360,
+      "status": "eligible"
+    },
+    {
+      "id": "go-gitea",
+      "source": "go-gitea/gitea@v1.23.7",
+      "ecosystem": "go",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/go-gitea/gitea/v1.23.7/go.mod",
+          "sha256": "de68f3289a0d46a501cfa9334758b8f95ba8fcfb827d9b4cd20f8480689bd0bd"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/go-gitea/gitea/v1.23.7/go.sum",
+          "sha256": "fe5e5fa1d2505a6f1ba159618ad4f9dbd138f33bb60f48f7eb2220957b397987"
+        }
+      ],
+      "fingerprints": [
+        "de68f3289a0d46a501cfa9334758b8f95ba8fcfb827d9b4cd20f8480689bd0bd",
+        "fe5e5fa1d2505a6f1ba159618ad4f9dbd138f33bb60f48f7eb2220957b397987"
+      ],
+      "hash": "c7e9f7556c73b3528aea8258aab7f40ab1862a4a806593004d6dd5be79d8a04e",
+      "nodes": 303,
+      "edges": 302,
+      "reachable": 300,
+      "status": "eligible"
+    },
+    {
+      "id": "go-prometheus",
+      "source": "prometheus/prometheus@v3.3.0",
+      "ecosystem": "go",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/prometheus/prometheus/v3.3.0/go.mod",
+          "sha256": "d10eb1ccf4285c63642ef10f2c811073b8945fdc8bdb0fc7a668de4aaf85ff58"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/prometheus/prometheus/v3.3.0/go.sum",
+          "sha256": "c46231aab45660e111a42ce58c990a63e8601fe1c4783c9ae4809b81c4f9aa23"
+        }
+      ],
+      "fingerprints": [
+        "d10eb1ccf4285c63642ef10f2c811073b8945fdc8bdb0fc7a668de4aaf85ff58",
+        "c46231aab45660e111a42ce58c990a63e8601fe1c4783c9ae4809b81c4f9aa23"
+      ],
+      "hash": "8a370bfbcedce261680dae0c0e9c17b1dd9f788fdd5979dfd82889cfb3949e05",
+      "nodes": 208,
+      "edges": 207,
+      "reachable": 205,
+      "status": "eligible"
+    },
+    {
+      "id": "go-cobra",
+      "source": "spf13/cobra@v1.9.1",
+      "ecosystem": "go",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/spf13/cobra/v1.9.1/go.mod",
+          "sha256": "c6b11572b04c87aee664fdaabd91e94cd3fb8c4b69d811d598b06747bed04663"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/spf13/cobra/v1.9.1/go.sum",
+          "sha256": "593ec876c2e81922320a3425f652bb77a8e943760b2e069fb6ca9a8751840199"
+        }
+      ],
+      "fingerprints": [
+        "c6b11572b04c87aee664fdaabd91e94cd3fb8c4b69d811d598b06747bed04663",
+        "593ec876c2e81922320a3425f652bb77a8e943760b2e069fb6ca9a8751840199"
+      ],
+      "hash": "86ce6af32517a9c7d2df91670000dfc47376873a3e96b14e9e430884bc61b774",
+      "nodes": 9,
+      "edges": 8,
+      "reachable": 6,
+      "status": "eligible"
+    },
+    {
+      "id": "go-hugo",
+      "source": "gohugoio/hugo@v0.147.0",
+      "ecosystem": "go",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/gohugoio/hugo/v0.147.0/go.mod",
+          "sha256": "b6c1a3f1991fd6389594de8d646c3f45e3480cdbd7de2d2a5cd91af50a2556d8"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/gohugoio/hugo/v0.147.0/go.sum",
+          "sha256": "bd1bf715f81fefcb2584f31350b97dad0f495cc65203b957b05debfa438332b9"
+        }
+      ],
+      "fingerprints": [
+        "b6c1a3f1991fd6389594de8d646c3f45e3480cdbd7de2d2a5cd91af50a2556d8",
+        "bd1bf715f81fefcb2584f31350b97dad0f495cc65203b957b05debfa438332b9"
+      ],
+      "hash": "a82d9adfdf977453bc490345edfa4504966a7e6de9d3675cb96730d040424215",
+      "nodes": 168,
+      "edges": 167,
+      "reachable": 165,
+      "status": "eligible"
+    },
+    {
+      "id": "go-rclone",
+      "source": "rclone/rclone@v1.69.2",
+      "ecosystem": "go",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/rclone/rclone/v1.69.2/go.mod",
+          "sha256": "426b9a155c9d6ecdd32f47e531ced506a6c76ffe86ebb26b389582e98a1c4d44"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/rclone/rclone/v1.69.2/go.sum",
+          "sha256": "ee39ba98b6c31ffd7911819898dfbaa6b6b0b2088a70fbd0333371b6aff0b50b"
+        }
+      ],
+      "fingerprints": [
+        "426b9a155c9d6ecdd32f47e531ced506a6c76ffe86ebb26b389582e98a1c4d44",
+        "ee39ba98b6c31ffd7911819898dfbaa6b6b0b2088a70fbd0333371b6aff0b50b"
+      ],
+      "hash": "ead6002f242d5f7bc2de5e5a35dc8b000bc18137b54230d95f34d62b4555cdb9",
+      "nodes": 223,
+      "edges": 222,
+      "reachable": 220,
+      "status": "eligible"
+    },
+    {
+      "id": "go-restic",
+      "source": "restic/restic@v0.18.0",
+      "ecosystem": "go",
+      "files": [
+        {
+          "file": "go.mod",
+          "url": "https://raw.githubusercontent.com/restic/restic/v0.18.0/go.mod",
+          "sha256": "6a31abd1d2207b3e522a9ef9083d60c3f8fc97d8d6246425de19d9f6062fcd92"
+        },
+        {
+          "file": "go.sum",
+          "url": "https://raw.githubusercontent.com/restic/restic/v0.18.0/go.sum",
+          "sha256": "cc4b14c7d5bd4781806a81c15bf1daa3a2dfd820147e92da5be4c53aabdd3a02"
+        }
+      ],
+      "fingerprints": [
+        "6a31abd1d2207b3e522a9ef9083d60c3f8fc97d8d6246425de19d9f6062fcd92",
+        "cc4b14c7d5bd4781806a81c15bf1daa3a2dfd820147e92da5be4c53aabdd3a02"
+      ],
+      "hash": "ac5e15ede9bb99c123112aa74d68d80d052c275f9a8e9010759e3d93125d1eb8",
+      "nodes": 91,
+      "edges": 90,
+      "reachable": 88,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-just",
+      "source": "casey/just@1.40.0",
+      "ecosystem": "rust",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/casey/just/1.40.0/Cargo.lock",
+          "sha256": "091b78a11aaa5bae9f4463a7e950bed597b3b5647f98e9e82b956c2f5dffc3dc"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/casey/just/1.40.0/Cargo.toml",
+          "sha256": "0d307d66d9f8bef4b8ff906d8497506fcdc13ab0ad855ba885f4f738e2560f46"
+        }
+      ],
+      "fingerprints": [
+        "091b78a11aaa5bae9f4463a7e950bed597b3b5647f98e9e82b956c2f5dffc3dc",
+        "0d307d66d9f8bef4b8ff906d8497506fcdc13ab0ad855ba885f4f738e2560f46"
+      ],
+      "hash": "0ae9e14af88c5d254b89d58962b3ba5a37ef5ba04e9329f031cd139f00b9ef08",
+      "nodes": 153,
+      "edges": 256,
+      "reachable": 151,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-starship",
+      "source": "starship/starship@v1.23.0",
+      "ecosystem": "rust",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/starship/starship/v1.23.0/Cargo.lock",
+          "sha256": "a5d0d287cf55544e41ea4fd283a9d83059b405a20ee18b6cfa12eb52791d7cae"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/starship/starship/v1.23.0/Cargo.toml",
+          "sha256": "27eeb927087bcab62407c0d60a1b599abed28aa230ad9053785a692bffd90d14"
+        }
+      ],
+      "fingerprints": [
+        "a5d0d287cf55544e41ea4fd283a9d83059b405a20ee18b6cfa12eb52791d7cae",
+        "27eeb927087bcab62407c0d60a1b599abed28aa230ad9053785a692bffd90d14"
+      ],
+      "hash": "b94f203eead9e75ce131a91093a105907e2d3a8147565eb80f08bb0ece33ca3a",
+      "nodes": 433,
+      "edges": 1220,
+      "reachable": 431,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-eza",
+      "source": "eza-community/eza@v0.21.3",
+      "ecosystem": "rust",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/eza-community/eza/v0.21.3/Cargo.lock",
+          "sha256": "912696152c0ecc3bfe963fd2cd0be4b42b92ca40c38a9de478ec9dc12a68d934"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/eza-community/eza/v0.21.3/Cargo.toml",
+          "sha256": "9ea32576a9fc3fa29ee06561c7efed11d8eab4bfb0bd81457d0c4e591e356769"
+        }
+      ],
+      "fingerprints": [
+        "912696152c0ecc3bfe963fd2cd0be4b42b92ca40c38a9de478ec9dc12a68d934",
+        "9ea32576a9fc3fa29ee06561c7efed11d8eab4bfb0bd81457d0c4e591e356769"
+      ],
+      "hash": "c5df28f502291aa9c4bd54fb4dc4eb6abb9ed26166701d34ed537e1f64448dc9",
+      "nodes": 171,
+      "edges": 314,
+      "reachable": 169,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-zoxide",
+      "source": "ajeetdsouza/zoxide@v0.9.8",
+      "ecosystem": "rust",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/ajeetdsouza/zoxide/v0.9.8/Cargo.lock",
+          "sha256": "f58a0614e10e7e0a17f6d3ad9c4a563849e94d768deb1404ece0ce1836d5b320"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/ajeetdsouza/zoxide/v0.9.8/Cargo.toml",
+          "sha256": "c5e75db246e865a198dbcbe6ebdd493ccc3819ea6990efc819d2ce8264692a4a"
+        }
+      ],
+      "fingerprints": [
+        "f58a0614e10e7e0a17f6d3ad9c4a563849e94d768deb1404ece0ce1836d5b320",
+        "c5e75db246e865a198dbcbe6ebdd493ccc3819ea6990efc819d2ce8264692a4a"
+      ],
+      "hash": "6dd48578014ea867d7960019ffd2a23d15ac260f996438b7501ca90c444c5858",
+      "nodes": 82,
+      "edges": 126,
+      "reachable": 80,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-hyperfine",
+      "source": "sharkdp/hyperfine@v1.19.0",
+      "ecosystem": "rust",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/sharkdp/hyperfine/v1.19.0/Cargo.lock",
+          "sha256": "83511c01d7fc06d3d59d0949d0424de62c75c3387f11fd6ef33086868133bce7"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/sharkdp/hyperfine/v1.19.0/Cargo.toml",
+          "sha256": "953494dbe3d74ec1459b06cc5d144c1ba444fdf4bcd7a0311a4b70febce174c5"
+        }
+      ],
+      "fingerprints": [
+        "83511c01d7fc06d3d59d0949d0424de62c75c3387f11fd6ef33086868133bce7",
+        "953494dbe3d74ec1459b06cc5d144c1ba444fdf4bcd7a0311a4b70febce174c5"
+      ],
+      "hash": "4049c61fb6343b55d0908bc7e9acd4bba52265004049719cecf377d755dec57b",
+      "nodes": 139,
+      "edges": 230,
+      "reachable": 137,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-delta",
+      "source": "dandavison/delta@0.18.2",
+      "ecosystem": "rust",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/dandavison/delta/0.18.2/Cargo.lock",
+          "sha256": "2ab29a4f240bfaf8d0c46981ad5f316f24ceeae1c171fb4133ad3880adb3ab2f"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/dandavison/delta/0.18.2/Cargo.toml",
+          "sha256": "cf1b94be8f2ef840c2b27dded4eb699b97b021f99b6bdcb71362d5f84397c69d"
+        }
+      ],
+      "fingerprints": [
+        "2ab29a4f240bfaf8d0c46981ad5f316f24ceeae1c171fb4133ad3880adb3ab2f",
+        "cf1b94be8f2ef840c2b27dded4eb699b97b021f99b6bdcb71362d5f84397c69d"
+      ],
+      "hash": "87e55c959c27872e0f05bb66bfcc683d4012b475a95e2fa2effa021824e9c860",
+      "nodes": 194,
+      "edges": 346,
+      "reachable": 192,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-nushell",
+      "source": "nushell/nushell@0.104.0",
+      "ecosystem": "rust",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/nushell/nushell/0.104.0/Cargo.lock",
+          "sha256": "deafdd18adc575eebc27646b776c90e7f7019a7dd1b2a74a1ad8b36676ebd7d3"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/nushell/nushell/0.104.0/Cargo.toml",
+          "sha256": "66e36bab8a961735955cca31048f92d8a8c9f3f7a06aecc39c70f541d52516e2"
+        }
+      ],
+      "fingerprints": [
+        "deafdd18adc575eebc27646b776c90e7f7019a7dd1b2a74a1ad8b36676ebd7d3",
+        "66e36bab8a961735955cca31048f92d8a8c9f3f7a06aecc39c70f541d52516e2"
+      ],
+      "hash": "1589aae7c0dcf47af818538e16c78d710a512c9463176badc9d7dde03eeb15ee",
+      "nodes": 602,
+      "edges": 1760,
+      "reachable": 600,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-dust",
+      "source": "bootandy/dust@v1.2.0",
+      "ecosystem": "rust",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/bootandy/dust/v1.2.0/Cargo.lock",
+          "sha256": "2f34dcac465c214af74f2578cbb536c276ad30cff407ed402bc5a01f95750f27"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/bootandy/dust/v1.2.0/Cargo.toml",
+          "sha256": "d9915d86becb83ef6bb00f046ca2e468897ba609984c0871b5d44cfa38465345"
+        }
+      ],
+      "fingerprints": [
+        "2f34dcac465c214af74f2578cbb536c276ad30cff407ed402bc5a01f95750f27",
+        "d9915d86becb83ef6bb00f046ca2e468897ba609984c0871b5d44cfa38465345"
+      ],
+      "hash": "f465b9fe35dc84abd1280c1a091bad9ee4ea3043b2388d65faf9129943afce6b",
+      "nodes": 114,
+      "edges": 176,
+      "reachable": 112,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-tokei",
+      "source": "XAMPPRocky/tokei@v12.1.2",
+      "ecosystem": "rust",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/XAMPPRocky/tokei/v12.1.2/Cargo.lock",
+          "sha256": "b6f27b534552fdbbd4daf9196856f9dbe10381a1bc25a8f62dc5eea0f43e0a59"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/XAMPPRocky/tokei/v12.1.2/Cargo.toml",
+          "sha256": "233e25f59161401ddd68525ce699bd72a4a63318bbbe7f7dc97b047a524bd2f0"
+        }
+      ],
+      "fingerprints": [
+        "b6f27b534552fdbbd4daf9196856f9dbe10381a1bc25a8f62dc5eea0f43e0a59",
+        "233e25f59161401ddd68525ce699bd72a4a63318bbbe7f7dc97b047a524bd2f0"
+      ],
+      "hash": "7835bffa44313d535b5aab2363401da400666b23f5736b00cbaa7857ee93a312",
+      "nodes": 95,
+      "edges": 172,
+      "reachable": 93,
+      "status": "eligible"
+    },
+    {
+      "id": "rust-hexyl",
+      "source": "sharkdp/hexyl@v0.16.0",
+      "ecosystem": "rust",
+      "files": [
+        {
+          "file": "Cargo.lock",
+          "url": "https://raw.githubusercontent.com/sharkdp/hexyl/v0.16.0/Cargo.lock",
+          "sha256": "3343803df2472c7602d40214bfc42dff094a28ff0a25a7f02cb72ffffea18b9e"
+        },
+        {
+          "file": "Cargo.toml",
+          "url": "https://raw.githubusercontent.com/sharkdp/hexyl/v0.16.0/Cargo.toml",
+          "sha256": "030a9c5f6f350ed6634328b7abeefa51649a3691585fbe488f5b57b7d4ee743a"
+        }
+      ],
+      "fingerprints": [
+        "3343803df2472c7602d40214bfc42dff094a28ff0a25a7f02cb72ffffea18b9e",
+        "030a9c5f6f350ed6634328b7abeefa51649a3691585fbe488f5b57b7d4ee743a"
+      ],
+      "hash": "567b5498467859eae62922c6b565bcc1913bfa15801ff5ed1a56b27cc9535175",
+      "nodes": 47,
+      "edges": 65,
+      "reachable": 45,
+      "status": "eligible"
+    },
+    {
+      "id": "container-httpd",
+      "source": "httpd:2.4.63-alpine",
+      "ecosystem": "container",
+      "files": [
+        {
+          "name": "aquasecurity:trivy:ImageID",
+          "value": "sha256:600c17ecc6bc2ba36511abb7924a0430c0263217463e79af3e490faf247a8c8e"
+        },
+        {
+          "name": "aquasecurity:trivy:RepoDigest",
+          "value": "httpd@sha256:cc34b8bdde6ee55ea52db9819baa13ea36e4c7447eb7595db9ea720d1831851e"
+        }
+      ],
+      "fingerprints": [
+        "sha256:600c17ecc6bc2ba36511abb7924a0430c0263217463e79af3e490faf247a8c8e",
+        "httpd@sha256:cc34b8bdde6ee55ea52db9819baa13ea36e4c7447eb7595db9ea720d1831851e"
+      ],
+      "hash": "2340991c0c643b01eaba0431692acd20f876e6a8aab055de7c6fc6eeb1e110f6",
+      "nodes": 43,
+      "edges": 101,
+      "reachable": 41,
+      "status": "eligible"
+    },
+    {
+      "id": "container-memcached",
+      "source": "memcached:1.6.38-alpine",
+      "ecosystem": "container",
+      "files": [
+        {
+          "name": "aquasecurity:trivy:ImageID",
+          "value": "sha256:79b009509117d6b6c06b586446adf8025ff0f9513c60ef80338ac223e2b5b231"
+        },
+        {
+          "name": "aquasecurity:trivy:RepoDigest",
+          "value": "memcached@sha256:e93269864a7d8f94d0ddfba2a2b863ceaeb8b98073db7fa6df74b8f39783b856"
+        }
+      ],
+      "fingerprints": [
+        "sha256:79b009509117d6b6c06b586446adf8025ff0f9513c60ef80338ac223e2b5b231",
+        "memcached@sha256:e93269864a7d8f94d0ddfba2a2b863ceaeb8b98073db7fa6df74b8f39783b856"
+      ],
+      "hash": "72de2e9e93d2c05775da46a477424e4ba2a3f5fdb67320318f8375ac5c341565",
+      "nodes": 22,
+      "edges": 43,
+      "reachable": 20,
+      "status": "eligible"
+    },
+    {
+      "id": "container-haproxy",
+      "source": "haproxy:3.1.6-alpine",
+      "ecosystem": "container",
+      "files": [
+        {
+          "name": "aquasecurity:trivy:ImageID",
+          "value": "sha256:5ec1ec611389e1bffa99c6001ece6f55dc7dfee7b2d89a773f8ea405332135dc"
+        },
+        {
+          "name": "aquasecurity:trivy:RepoDigest",
+          "value": "haproxy@sha256:ad990d28b472c679d0045a2e84a3d98199d43e223fbab650b8cda1cbcc03bd1f"
+        }
+      ],
+      "fingerprints": [
+        "sha256:5ec1ec611389e1bffa99c6001ece6f55dc7dfee7b2d89a773f8ea405332135dc",
+        "haproxy@sha256:ad990d28b472c679d0045a2e84a3d98199d43e223fbab650b8cda1cbcc03bd1f"
+      ],
+      "hash": "a3ab03680da19ada66ede647b89e0afe94b7a23245ff756c1f8b23b76341c172",
+      "nodes": 21,
+      "edges": 38,
+      "reachable": 19,
+      "status": "eligible"
+    },
+    {
+      "id": "container-traefik",
+      "source": "traefik:v3.3.5",
+      "ecosystem": "container",
+      "files": [
+        {
+          "name": "aquasecurity:trivy:ImageID",
+          "value": "sha256:66c037adf0b4eeeb4b1dbcbfc7520eae76ce967e73f02e1d569808930129ab3b"
+        },
+        {
+          "name": "aquasecurity:trivy:RepoDigest",
+          "value": "traefik@sha256:104204dadedf5d1284f8ef8f97f705649ac81aa6f7a6c9abf13e2c59245b8abc"
+        }
+      ],
+      "fingerprints": [
+        "sha256:66c037adf0b4eeeb4b1dbcbfc7520eae76ce967e73f02e1d569808930129ab3b",
+        "traefik@sha256:104204dadedf5d1284f8ef8f97f705649ac81aa6f7a6c9abf13e2c59245b8abc"
+      ],
+      "hash": "f1fa05bcc1621b8a261e44a48d5eaecb7af70f5b0cd6e97cd23f01fb3233afc0",
+      "nodes": 349,
+      "edges": 361,
+      "reachable": 345,
+      "status": "eligible"
+    },
+    {
+      "id": "container-node",
+      "source": "node:22.14.0-alpine3.21",
+      "ecosystem": "container",
+      "files": [
+        {
+          "name": "aquasecurity:trivy:ImageID",
+          "value": "sha256:33544e83793ca080b49f5a30fb7dbe8a678765973de6ea301572a0ef53e76333"
+        },
+        {
+          "name": "aquasecurity:trivy:RepoDigest",
+          "value": "node@sha256:9bef0ef1e268f60627da9ba7d7605e8831d5b56ad07487d24d1aa386336d1944"
+        }
+      ],
+      "fingerprints": [
+        "sha256:33544e83793ca080b49f5a30fb7dbe8a678765973de6ea301572a0ef53e76333",
+        "node@sha256:9bef0ef1e268f60627da9ba7d7605e8831d5b56ad07487d24d1aa386336d1944"
+      ],
+      "hash": "4cf864a855b3a7e829dd407cbd2b9d64816487dd4a23aed2e4536c0430080c5f",
+      "nodes": 239,
+      "edges": 250,
+      "reachable": 217,
+      "status": "eligible"
+    },
+    {
+      "id": "container-ruby",
+      "source": "ruby:3.3.7-alpine3.21",
+      "ecosystem": "container",
+      "files": [
+        {
+          "name": "aquasecurity:trivy:ImageID",
+          "value": "sha256:d620b89a434d485402d607a7ecbb26495f2ddc63aac85e621666cdcf54ac9372"
+        },
+        {
+          "name": "aquasecurity:trivy:RepoDigest",
+          "value": "ruby@sha256:6b6a2db6b52015669dcc4b3613c1cfd02f7a74ebbcad98dbe290a814e8ff84e4"
+        }
+      ],
+      "fingerprints": [
+        "sha256:d620b89a434d485402d607a7ecbb26495f2ddc63aac85e621666cdcf54ac9372",
+        "ruby@sha256:6b6a2db6b52015669dcc4b3613c1cfd02f7a74ebbcad98dbe290a814e8ff84e4"
+      ],
+      "hash": "7685499801c3eba41f2eae9bee6343141873fa407d5df540120126adbca23686",
+      "nodes": 108,
+      "edges": 125,
+      "reachable": 106,
+      "status": "eligible"
+    },
+    {
+      "id": "container-debian",
+      "source": "debian:12.10-slim",
+      "ecosystem": "container",
+      "files": [
+        {
+          "name": "aquasecurity:trivy:ImageID",
+          "value": "sha256:59429810452a41b3c3c45ec3ad270e50f10db1100edc71b175728a04e1bb97ad"
+        },
+        {
+          "name": "aquasecurity:trivy:RepoDigest",
+          "value": "debian@sha256:4b50eb66f977b4062683ff434ef18ac191da862dbe966961bc11990cf5791a8d"
+        }
+      ],
+      "fingerprints": [
+        "sha256:59429810452a41b3c3c45ec3ad270e50f10db1100edc71b175728a04e1bb97ad",
+        "debian@sha256:4b50eb66f977b4062683ff434ef18ac191da862dbe966961bc11990cf5791a8d"
+      ],
+      "hash": "365a0631e67172f89707a7763bf4ec861d15b42f3eb5a73b867044bb93db6596",
+      "nodes": 90,
+      "edges": 177,
+      "reachable": 88,
+      "status": "eligible"
+    },
+    {
+      "id": "container-ubuntu",
+      "source": "ubuntu:24.04",
+      "ecosystem": "container",
+      "files": [
+        {
+          "name": "aquasecurity:trivy:ImageID",
+          "value": "sha256:6226d003cc97b3276d3822186efd8a17356b0c186e7210dd1fd8fc71d2ec1969"
+        },
+        {
+          "name": "aquasecurity:trivy:RepoDigest",
+          "value": "ubuntu@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09"
+        }
+      ],
+      "fingerprints": [
+        "sha256:6226d003cc97b3276d3822186efd8a17356b0c186e7210dd1fd8fc71d2ec1969",
+        "ubuntu@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09"
+      ],
+      "hash": "62f21fcc8e24778a6e6ac14e3c2285b8c152df51546913515f3377e32a81d647",
+      "nodes": 94,
+      "edges": 191,
+      "reachable": 92,
+      "status": "eligible"
+    },
+    {
+      "id": "container-php",
+      "source": "php:8.3.19-cli-alpine3.21",
+      "ecosystem": "container",
+      "files": [
+        {
+          "name": "aquasecurity:trivy:ImageID",
+          "value": "sha256:0be5283e0eb3faa84c67eaf902b365dd192df7f5474f534b4912d4a4a1eb6283"
+        },
+        {
+          "name": "aquasecurity:trivy:RepoDigest",
+          "value": "php@sha256:3b15f7555052356be847718fdf4ca22d8506d08fbfcd81a6070cc6c5b9665280"
+        }
+      ],
+      "fingerprints": [
+        "sha256:0be5283e0eb3faa84c67eaf902b365dd192df7f5474f534b4912d4a4a1eb6283",
+        "php@sha256:3b15f7555052356be847718fdf4ca22d8506d08fbfcd81a6070cc6c5b9665280"
+      ],
+      "hash": "b99448c026b1531beb0d339b114ca6c72c188723da3c920c78759dc68e8e0c9d",
+      "nodes": 42,
+      "edges": 88,
+      "reachable": 40,
+      "status": "eligible"
+    },
+    {
+      "id": "container-postgres",
+      "source": "postgres:17.4-alpine3.21",
+      "ecosystem": "container",
+      "files": [
+        {
+          "name": "aquasecurity:trivy:ImageID",
+          "value": "sha256:0150e3200277b907866758e22a3b9bba7857325b994848fe9f44b3610c3ae17e"
+        },
+        {
+          "name": "aquasecurity:trivy:RepoDigest",
+          "value": "postgres@sha256:7062a2109c4b51f3c792c7ea01e83ed12ef9a980886e3b3d380a7d2e5f6ce3f5"
+        }
+      ],
+      "fingerprints": [
+        "sha256:0150e3200277b907866758e22a3b9bba7857325b994848fe9f44b3610c3ae17e",
+        "postgres@sha256:7062a2109c4b51f3c792c7ea01e83ed12ef9a980886e3b3d380a7d2e5f6ce3f5"
+      ],
+      "hash": "4d7d7d4e59444e2756dd3f01546762efc2f6d291ea8cb9915bf2da6ded834daa",
+      "nodes": 53,
+      "edges": 112,
+      "reachable": 49,
+      "status": "eligible"
+    }
+  ],
+  "pairs": [
+    [
+      "npm-mocha",
+      "npm-node-glob"
+    ],
+    [
+      "npm-json-server",
+      "npm-vscode-json-languageservice"
+    ],
+    [
+      "npm-vscode-css-languageservice",
+      "npm-vscode-html-languageservice"
+    ],
+    [
+      "npm-outline-apps",
+      "npm-nock"
+    ],
+    [
+      "npm-http-server",
+      "npm-cli"
+    ],
+    [
+      "python-beets",
+      "python-pendulum"
+    ],
+    [
+      "python-pydantic",
+      "python-flask"
+    ],
+    [
+      "python-prefect",
+      "python-poetry-plugin-export"
+    ],
+    [
+      "python-pydantic-settings",
+      "python-typer"
+    ],
+    [
+      "python-uv",
+      "python-ansible-lint"
+    ],
+    [
+      "go-bubbletea",
+      "go-glow"
+    ],
+    [
+      "go-caddy",
+      "go-goreleaser"
+    ],
+    [
+      "go-gitea",
+      "go-prometheus"
+    ],
+    [
+      "go-cobra",
+      "go-hugo"
+    ],
+    [
+      "go-rclone",
+      "go-restic"
+    ],
+    [
+      "rust-just",
+      "rust-starship"
+    ],
+    [
+      "rust-eza",
+      "rust-zoxide"
+    ],
+    [
+      "rust-hyperfine",
+      "rust-delta"
+    ],
+    [
+      "rust-nushell",
+      "rust-dust"
+    ],
+    [
+      "rust-tokei",
+      "rust-hexyl"
+    ],
+    [
+      "container-httpd",
+      "container-memcached"
+    ],
+    [
+      "container-haproxy",
+      "container-traefik"
+    ],
+    [
+      "container-node",
+      "container-ruby"
+    ],
+    [
+      "container-debian",
+      "container-ubuntu"
+    ],
+    [
+      "container-php",
+      "container-postgres"
+    ],
+    [
+      "npm-mocha",
+      "python-pendulum"
+    ],
+    [
+      "npm-json-server",
+      "python-flask"
+    ],
+    [
+      "npm-vscode-css-languageservice",
+      "python-poetry-plugin-export"
+    ],
+    [
+      "npm-outline-apps",
+      "python-typer"
+    ],
+    [
+      "npm-http-server",
+      "python-ansible-lint"
+    ],
+    [
+      "python-beets",
+      "go-glow"
+    ],
+    [
+      "python-pydantic",
+      "go-goreleaser"
+    ],
+    [
+      "python-prefect",
+      "go-prometheus"
+    ],
+    [
+      "python-pydantic-settings",
+      "go-hugo"
+    ],
+    [
+      "python-uv",
+      "go-restic"
+    ],
+    [
+      "go-bubbletea",
+      "rust-starship"
+    ],
+    [
+      "go-caddy",
+      "rust-zoxide"
+    ],
+    [
+      "go-gitea",
+      "rust-delta"
+    ],
+    [
+      "go-cobra",
+      "rust-dust"
+    ],
+    [
+      "go-rclone",
+      "rust-hexyl"
+    ],
+    [
+      "rust-just",
+      "container-memcached"
+    ],
+    [
+      "rust-eza",
+      "container-traefik"
+    ],
+    [
+      "rust-hyperfine",
+      "container-ruby"
+    ],
+    [
+      "rust-nushell",
+      "container-ubuntu"
+    ],
+    [
+      "rust-tokei",
+      "container-postgres"
+    ],
+    [
+      "container-httpd",
+      "npm-node-glob"
+    ],
+    [
+      "container-haproxy",
+      "npm-vscode-json-languageservice"
+    ],
+    [
+      "container-node",
+      "npm-vscode-html-languageservice"
+    ],
+    [
+      "container-debian",
+      "npm-nock"
+    ],
+    [
+      "container-php",
+      "npm-cli"
+    ]
+  ],
+  "exclusions": [
+    {
+      "id": "npm-marked",
+      "source": "markedjs/marked@v15.0.12",
+      "ecosystem": "npm",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "npm-typescript",
+      "source": "microsoft/TypeScript@v5.8.3",
+      "ecosystem": "npm",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "npm-node-red",
+      "source": "node-red/node-red@4.0.9",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-homebridge",
+      "source": "Homebridge/homebridge@v1.9.0",
+      "ecosystem": "npm",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "npm-hedgedoc",
+      "source": "HedgeDoc/HedgeDoc@1.10.3",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-sharp",
+      "source": "lovell/sharp@v0.33.5",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-node-sqlite3",
+      "source": "TryGhost/node-sqlite3@v5.1.7",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-node-gyp",
+      "source": "nodejs/node-gyp@v11.2.0",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-eslint-config",
+      "source": "antfu/eslint-config@v4.12.0",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-serverless",
+      "source": "serverless/serverless@v3.40.0",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-vanillawebprojects",
+      "source": "bradtraversy/vanillawebprojects@master",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-fiddle",
+      "source": "electron/fiddle@main",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-uptime-kuma",
+      "source": "louislam/uptime-kuma@1.23.16",
+      "ecosystem": "npm",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "npm-actual",
+      "source": "actualbudget/actual@v24.12.0",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-ws",
+      "source": "websockets/ws@8.18.2",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-node-semver",
+      "source": "npm/node-semver@v7.7.2",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-renovate",
+      "source": "renovatebot/renovate@39.0.0",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-standard",
+      "source": "standard/standard@v17.1.2",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-nodemon",
+      "source": "nodemon/nodemon@v3.1.10",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-serve",
+      "source": "vercel/serve@14.2.4",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-eslint-scope",
+      "source": "eslint/eslint-scope@v8.3.0",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-browserify",
+      "source": "browserify/browserify@master",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-vscode-extension-samples",
+      "source": "microsoft/vscode-extension-samples@main",
+      "ecosystem": "npm",
+      "status": "Size or edge count"
+    },
+    {
+      "id": "npm-realworld",
+      "source": "sveltejs/realworld@master",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-react-three-fiber",
+      "source": "pmndrs/react-three-fiber@master",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-cli",
+      "source": "aurelia/cli@master",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-create-vue",
+      "source": "vuejs/create-vue@main",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "npm-undici",
+      "source": "nodejs/undici@v7.9.0",
+      "ecosystem": "npm",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-fastapi",
+      "source": "fastapi/fastapi@0.115.12",
+      "ecosystem": "python",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-ruff",
+      "source": "astral-sh/ruff@0.11.8",
+      "ecosystem": "python",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-django",
+      "source": "django/django@5.2",
+      "ecosystem": "python",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-pillow",
+      "source": "python-pillow/Pillow@11.2.1",
+      "ecosystem": "python",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-pipx",
+      "source": "pypa/pipx@1.7.1",
+      "ecosystem": "python",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-httpx",
+      "source": "encode/httpx@0.28.1",
+      "ecosystem": "python",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-litestar",
+      "source": "litestar-org/litestar@v2.15.1",
+      "ecosystem": "python",
+      "status": "No unique reachable versioned URL"
+    },
+    {
+      "id": "python-dbt-core",
+      "source": "dbt-labs/dbt-core@v1.9.4",
+      "ecosystem": "python",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-python-telegram-bot",
+      "source": "python-telegram-bot/python-telegram-bot@v22.1",
+      "ecosystem": "python",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-streamlit",
+      "source": "streamlit/streamlit@1.45.0",
+      "ecosystem": "python",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-black",
+      "source": "psf/black@25.1.0",
+      "ecosystem": "python",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-hatch",
+      "source": "pypa/hatch@master",
+      "ecosystem": "python",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "python-smolagents",
+      "source": "huggingface/smolagents@main",
+      "ecosystem": "python",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "rust-alacritty",
+      "source": "alacritty/alacritty@v0.15.1",
+      "ecosystem": "rust",
+      "status": "No unique reachable versioned URL"
+    },
+    {
+      "id": "rust-bottom",
+      "source": "bottom-rs/bottom@0.10.2",
+      "ecosystem": "rust",
+      "status": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "container-busybox",
+      "source": "busybox:1.37.0",
+      "ecosystem": "container",
+      "status": "Size or edge count"
+    }
+  ]
+}

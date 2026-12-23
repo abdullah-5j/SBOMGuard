@@ -1,0 +1,12 @@
+{
+  "clean": {
+    "cases": 50,
+    "strict": 49,
+    "graph": 27
+  },
+  "changed": {
+    "cases": 195,
+    "strict": 195,
+    "graph": 195
+  }
+}

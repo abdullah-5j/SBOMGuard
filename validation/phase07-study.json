@@ -1,0 +1,1111 @@
+{
+  "version": "sbomguard 0.1.0-rc.3",
+  "inputs": {
+    "trivy": {
+      "exit": 0,
+      "nodes": 464,
+      "declarations": 464,
+      "depends_on": 4394,
+      "weak": 0
+    },
+    "gomod": {
+      "exit": 0,
+      "nodes": 488,
+      "declarations": 42,
+      "depends_on": 95,
+      "weak": 0
+    },
+    "cdxgen11-7": {
+      "exit": 0,
+      "nodes": 508,
+      "declarations": 385,
+      "depends_on": 593,
+      "weak": 2
+    },
+    "cdxgen11-11": {
+      "exit": 0,
+      "nodes": 484,
+      "declarations": 363,
+      "depends_on": 520,
+      "weak": 2
+    },
+    "cdxgen12": {
+      "exit": 0,
+      "nodes": 463,
+      "declarations": 340,
+      "depends_on": 486,
+      "weak": 2
+    },
+    "npm-dev": {
+      "exit": 0,
+      "nodes": 6,
+      "declarations": 6,
+      "depends_on": 7,
+      "weak": 0
+    },
+    "npm-workspaces": {
+      "exit": 0,
+      "nodes": 5,
+      "declarations": 5,
+      "depends_on": 7,
+      "weak": 0
+    },
+    "npm-integrity": {
+      "exit": 0,
+      "nodes": 6,
+      "declarations": 6,
+      "depends_on": 5,
+      "weak": 1
+    },
+    "npm-local": {
+      "exit": 0,
+      "nodes": 4,
+      "declarations": 4,
+      "depends_on": 3,
+      "weak": 1
+    },
+    "python-pdm": {
+      "exit": 0,
+      "nodes": 2,
+      "declarations": 2,
+      "depends_on": 1,
+      "weak": 0
+    },
+    "python-poetry": {
+      "exit": 0,
+      "nodes": 3,
+      "declarations": 3,
+      "depends_on": 2,
+      "weak": 0
+    },
+    "python-pipenv": {
+      "exit": 0,
+      "nodes": 2,
+      "declarations": 2,
+      "depends_on": 0,
+      "weak": 0
+    },
+    "python-frozen": {
+      "exit": 0,
+      "nodes": 2,
+      "declarations": 2,
+      "depends_on": 0,
+      "weak": 0
+    },
+    "python-group": {
+      "exit": 0,
+      "nodes": 2,
+      "declarations": 2,
+      "depends_on": 1,
+      "weak": 0
+    },
+    "dt-api": {
+      "exit": 2,
+      "expected_rejection": true
+    },
+    "dt-frontend": {
+      "exit": 2,
+      "expected_rejection": true
+    },
+    "dt-api4": {
+      "exit": 2,
+      "expected_rejection": true
+    },
+    "cdxgen13": {
+      "exit": 2,
+      "expected_rejection": true
+    }
+  },
+  "controls": {
+    "trivy": {
+      "clean": {
+        "verdict": "Pass",
+        "edges_checked": true,
+        "modules_checked": 1,
+        "codes": {}
+      },
+      "lost": {
+        "verdict": "Inconsistent",
+        "edges_checked": true,
+        "modules_checked": 0,
+        "codes": {
+          "SG004": 1
+        }
+      },
+      "redirect": {
+        "verdict": "Inconsistent",
+        "edges_checked": true,
+        "modules_checked": 0,
+        "codes": {
+          "SG005": 1
+        }
+      },
+      "dangling": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG002": 1
+        }
+      }
+    },
+    "gomod": {
+      "clean": {
+        "verdict": "Pass",
+        "edges_checked": true,
+        "modules_checked": 1,
+        "codes": {}
+      },
+      "lost": {
+        "verdict": "Inconsistent",
+        "edges_checked": true,
+        "modules_checked": 0,
+        "codes": {
+          "SG004": 1
+        }
+      },
+      "redirect": {
+        "verdict": "Inconsistent",
+        "edges_checked": true,
+        "modules_checked": 0,
+        "codes": {
+          "SG005": 1
+        }
+      },
+      "dangling": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG002": 1
+        }
+      }
+    },
+    "cdxgen11-7": {
+      "clean": {
+        "verdict": "Review",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG007": 2
+        }
+      },
+      "lost": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG004": 1,
+          "SG007": 2
+        }
+      },
+      "redirect": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG005": 1,
+          "SG007": 2
+        }
+      },
+      "dangling": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG002": 1,
+          "SG007": 2
+        }
+      }
+    },
+    "cdxgen11-11": {
+      "clean": {
+        "verdict": "Review",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG007": 2
+        }
+      },
+      "lost": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG004": 1,
+          "SG007": 2
+        }
+      },
+      "redirect": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG005": 1,
+          "SG007": 2
+        }
+      },
+      "dangling": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG002": 1,
+          "SG007": 2
+        }
+      }
+    },
+    "cdxgen12": {
+      "clean": {
+        "verdict": "Review",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG007": 2
+        }
+      },
+      "lost": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG004": 1,
+          "SG007": 2
+        }
+      },
+      "redirect": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG005": 1,
+          "SG007": 2
+        }
+      },
+      "dangling": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG002": 1,
+          "SG007": 2
+        }
+      }
+    },
+    "npm-dev": {
+      "clean": {
+        "verdict": "Pass",
+        "edges_checked": true,
+        "modules_checked": 1,
+        "codes": {}
+      },
+      "lost": {
+        "verdict": "Inconsistent",
+        "edges_checked": true,
+        "modules_checked": 0,
+        "codes": {
+          "SG004": 1
+        }
+      },
+      "redirect": {
+        "verdict": "Inconsistent",
+        "edges_checked": true,
+        "modules_checked": 0,
+        "codes": {
+          "SG005": 1
+        }
+      },
+      "dangling": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG002": 1
+        }
+      }
+    },
+    "npm-workspaces": {
+      "clean": {
+        "verdict": "Pass",
+        "edges_checked": true,
+        "modules_checked": 1,
+        "codes": {}
+      },
+      "lost": {
+        "verdict": "Inconsistent",
+        "edges_checked": true,
+        "modules_checked": 0,
+        "codes": {
+          "SG004": 1
+        }
+      },
+      "redirect": {
+        "verdict": "Inconsistent",
+        "edges_checked": true,
+        "modules_checked": 0,
+        "codes": {
+          "SG005": 1
+        }
+      },
+      "dangling": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG002": 1
+        }
+      }
+    },
+    "npm-integrity": {
+      "clean": {
+        "verdict": "Pass",
+        "edges_checked": true,
+        "modules_checked": 1,
+        "codes": {}
+      },
+      "lost": {
+        "verdict": "Inconsistent",
+        "edges_checked": true,
+        "modules_checked": 0,
+        "codes": {
+          "SG004": 1
+        }
+      },
+      "redirect": {
+        "verdict": "Inconsistent",
+        "edges_checked": true,
+        "modules_checked": 0,
+        "codes": {
+          "SG005": 1
+        }
+      },
+      "dangling": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG002": 1
+        }
+      }
+    },
+    "npm-local": {
+      "clean": {
+        "verdict": "Review",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG007": 1
+        }
+      },
+      "lost": {
+        "verdict": "Review",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG007": 1
+        }
+      },
+      "redirect": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG006": 1,
+          "SG007": 1
+        }
+      },
+      "dangling": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG002": 1,
+          "SG007": 1
+        }
+      }
+    },
+    "python-pdm": {
+      "clean": {
+        "verdict": "Pass",
+        "edges_checked": true,
+        "modules_checked": 1,
+        "codes": {}
+      },
+      "lost": {
+        "verdict": "Inconsistent",
+        "edges_checked": true,
+        "modules_checked": 0,
+        "codes": {
+          "SG004": 1
+        }
+      },
+      "redirect": {
+        "verdict": "Inconsistent",
+        "edges_checked": true,
+        "modules_checked": 0,
+        "codes": {
+          "SG005": 1
+        }
+      },
+      "dangling": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG002": 1
+        }
+      }
+    },
+    "python-poetry": {
+      "clean": {
+        "verdict": "Pass",
+        "edges_checked": true,
+        "modules_checked": 1,
+        "codes": {}
+      },
+      "lost": {
+        "verdict": "Inconsistent",
+        "edges_checked": true,
+        "modules_checked": 0,
+        "codes": {
+          "SG004": 1
+        }
+      },
+      "redirect": {
+        "verdict": "Inconsistent",
+        "edges_checked": true,
+        "modules_checked": 0,
+        "codes": {
+          "SG005": 1
+        }
+      },
+      "dangling": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG002": 1
+        }
+      }
+    },
+    "python-pipenv": {
+      "clean": {
+        "verdict": "Pass",
+        "edges_checked": true,
+        "modules_checked": 1,
+        "codes": {}
+      }
+    },
+    "python-frozen": {
+      "clean": {
+        "verdict": "Pass",
+        "edges_checked": true,
+        "modules_checked": 0,
+        "codes": {}
+      }
+    },
+    "python-group": {
+      "clean": {
+        "verdict": "Pass",
+        "edges_checked": true,
+        "modules_checked": 1,
+        "codes": {}
+      },
+      "lost": {
+        "verdict": "Inconsistent",
+        "edges_checked": true,
+        "modules_checked": 0,
+        "codes": {
+          "SG004": 1
+        }
+      },
+      "redirect": {
+        "verdict": "Inconsistent",
+        "edges_checked": true,
+        "modules_checked": 0,
+        "codes": {
+          "SG005": 1
+        }
+      },
+      "dangling": {
+        "verdict": "Inconsistent",
+        "edges_checked": false,
+        "modules_checked": 0,
+        "codes": {
+          "SG002": 1
+        }
+      }
+    }
+  },
+  "merges": [
+    {
+      "left": "trivy",
+      "right": "gomod",
+      "mode": "cdx-flat",
+      "file": "trivy_gomod_cdx-flat.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Inconsistent",
+      "edges_checked": false,
+      "modules_checked": 0,
+      "codes": {
+        "SG001": 11
+      }
+    },
+    {
+      "left": "trivy",
+      "right": "gomod",
+      "mode": "cdx-hier",
+      "file": "trivy_gomod_cdx-hier.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "trivy",
+      "right": "gomod",
+      "mode": "asm-flat",
+      "file": "trivy_gomod_asm-flat.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Inconsistent",
+      "edges_checked": true,
+      "modules_checked": 0,
+      "codes": {
+        "SG003": 30,
+        "SG004": 24,
+        "SG005": 1,
+        "SG006": 22
+      }
+    },
+    {
+      "left": "trivy",
+      "right": "gomod",
+      "mode": "asm-hier",
+      "file": "trivy_gomod_asm-hier.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Inconsistent",
+      "edges_checked": false,
+      "modules_checked": 0,
+      "codes": {
+        "SG001": 11,
+        "SG003": 30
+      }
+    },
+    {
+      "left": "trivy",
+      "right": "gomod",
+      "mode": "asm-assembly",
+      "file": "trivy_gomod_asm-assembly.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Inconsistent",
+      "edges_checked": true,
+      "modules_checked": 0,
+      "codes": {
+        "SG003": 30,
+        "SG004": 24,
+        "SG005": 1,
+        "SG006": 22
+      }
+    },
+    {
+      "left": "trivy",
+      "right": "gomod",
+      "mode": "ev-flat",
+      "file": "trivy_gomod_ev-flat.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "trivy",
+      "right": "gomod",
+      "mode": "ev-hier",
+      "file": "trivy_gomod_ev-hier.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "gomod",
+      "right": "trivy",
+      "mode": "cdx-flat",
+      "file": "gomod_trivy_cdx-flat.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Inconsistent",
+      "edges_checked": false,
+      "modules_checked": 0,
+      "codes": {
+        "SG001": 11
+      }
+    },
+    {
+      "left": "gomod",
+      "right": "trivy",
+      "mode": "cdx-hier",
+      "file": "gomod_trivy_cdx-hier.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "gomod",
+      "right": "trivy",
+      "mode": "asm-flat",
+      "file": "gomod_trivy_asm-flat.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Inconsistent",
+      "edges_checked": true,
+      "modules_checked": 0,
+      "codes": {
+        "SG003": 11,
+        "SG004": 73,
+        "SG005": 60,
+        "SG006": 71
+      }
+    },
+    {
+      "left": "gomod",
+      "right": "trivy",
+      "mode": "asm-hier",
+      "file": "gomod_trivy_asm-hier.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Inconsistent",
+      "edges_checked": false,
+      "modules_checked": 0,
+      "codes": {
+        "SG001": 11,
+        "SG003": 11,
+        "SG007": 19
+      }
+    },
+    {
+      "left": "gomod",
+      "right": "trivy",
+      "mode": "asm-assembly",
+      "file": "gomod_trivy_asm-assembly.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Inconsistent",
+      "edges_checked": true,
+      "modules_checked": 0,
+      "codes": {
+        "SG003": 11,
+        "SG004": 73,
+        "SG005": 60,
+        "SG006": 71
+      }
+    },
+    {
+      "left": "gomod",
+      "right": "trivy",
+      "mode": "ev-flat",
+      "file": "gomod_trivy_ev-flat.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "gomod",
+      "right": "trivy",
+      "mode": "ev-hier",
+      "file": "gomod_trivy_ev-hier.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "trivy",
+      "right": "cdxgen12",
+      "mode": "cdx-flat",
+      "file": "trivy_cdxgen12_cdx-flat.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Review",
+      "edges_checked": false,
+      "modules_checked": 1,
+      "codes": {
+        "SG007": 2
+      }
+    },
+    {
+      "left": "trivy",
+      "right": "cdxgen12",
+      "mode": "cdx-hier",
+      "file": "trivy_cdxgen12_cdx-hier.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Review",
+      "edges_checked": false,
+      "modules_checked": 1,
+      "codes": {
+        "SG007": 2
+      }
+    },
+    {
+      "left": "trivy",
+      "right": "cdxgen12",
+      "mode": "asm-flat",
+      "file": "trivy_cdxgen12_asm-flat.json",
+      "merger_exit": 0,
+      "schema_valid": false,
+      "verdict": "Inconsistent",
+      "edges_checked": false,
+      "modules_checked": 1,
+      "codes": {
+        "SG003": 1,
+        "SG007": 11
+      }
+    },
+    {
+      "left": "trivy",
+      "right": "cdxgen12",
+      "mode": "asm-hier",
+      "file": "trivy_cdxgen12_asm-hier.json",
+      "merger_exit": 0,
+      "schema_valid": false,
+      "verdict": "Inconsistent",
+      "edges_checked": false,
+      "modules_checked": 1,
+      "codes": {
+        "SG003": 1,
+        "SG007": 11
+      }
+    },
+    {
+      "left": "trivy",
+      "right": "cdxgen12",
+      "mode": "asm-assembly",
+      "file": "trivy_cdxgen12_asm-assembly.json",
+      "merger_exit": 0,
+      "schema_valid": false,
+      "verdict": "Inconsistent",
+      "edges_checked": false,
+      "modules_checked": 1,
+      "codes": {
+        "SG003": 1,
+        "SG007": 11
+      }
+    },
+    {
+      "left": "trivy",
+      "right": "cdxgen12",
+      "mode": "ev-flat",
+      "file": "trivy_cdxgen12_ev-flat.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Review",
+      "edges_checked": false,
+      "modules_checked": 1,
+      "codes": {
+        "SG007": 2
+      }
+    },
+    {
+      "left": "trivy",
+      "right": "cdxgen12",
+      "mode": "ev-hier",
+      "file": "trivy_cdxgen12_ev-hier.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Review",
+      "edges_checked": false,
+      "modules_checked": 1,
+      "codes": {
+        "SG007": 2
+      }
+    },
+    {
+      "left": "cdxgen12",
+      "right": "trivy",
+      "mode": "cdx-flat",
+      "file": "cdxgen12_trivy_cdx-flat.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Review",
+      "edges_checked": false,
+      "modules_checked": 1,
+      "codes": {
+        "SG007": 2
+      }
+    },
+    {
+      "left": "cdxgen12",
+      "right": "trivy",
+      "mode": "cdx-hier",
+      "file": "cdxgen12_trivy_cdx-hier.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Review",
+      "edges_checked": false,
+      "modules_checked": 1,
+      "codes": {
+        "SG007": 2
+      }
+    },
+    {
+      "left": "cdxgen12",
+      "right": "trivy",
+      "mode": "asm-flat",
+      "file": "cdxgen12_trivy_asm-flat.json",
+      "merger_exit": 0,
+      "schema_valid": false,
+      "verdict": "Inconsistent",
+      "edges_checked": false,
+      "modules_checked": 1,
+      "codes": {
+        "SG003": 1,
+        "SG007": 11
+      }
+    },
+    {
+      "left": "cdxgen12",
+      "right": "trivy",
+      "mode": "asm-hier",
+      "file": "cdxgen12_trivy_asm-hier.json",
+      "merger_exit": 0,
+      "schema_valid": false,
+      "verdict": "Inconsistent",
+      "edges_checked": false,
+      "modules_checked": 1,
+      "codes": {
+        "SG003": 1,
+        "SG007": 11
+      }
+    },
+    {
+      "left": "cdxgen12",
+      "right": "trivy",
+      "mode": "asm-assembly",
+      "file": "cdxgen12_trivy_asm-assembly.json",
+      "merger_exit": 0,
+      "schema_valid": false,
+      "verdict": "Inconsistent",
+      "edges_checked": false,
+      "modules_checked": 1,
+      "codes": {
+        "SG003": 1,
+        "SG007": 11
+      }
+    },
+    {
+      "left": "cdxgen12",
+      "right": "trivy",
+      "mode": "ev-flat",
+      "file": "cdxgen12_trivy_ev-flat.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Review",
+      "edges_checked": false,
+      "modules_checked": 1,
+      "codes": {
+        "SG007": 2
+      }
+    },
+    {
+      "left": "cdxgen12",
+      "right": "trivy",
+      "mode": "ev-hier",
+      "file": "cdxgen12_trivy_ev-hier.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Review",
+      "edges_checked": false,
+      "modules_checked": 1,
+      "codes": {
+        "SG007": 2
+      }
+    },
+    {
+      "left": "npm-dev",
+      "right": "python-poetry",
+      "mode": "cdx-flat",
+      "file": "npm-dev_python-poetry_cdx-flat.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "npm-dev",
+      "right": "python-poetry",
+      "mode": "cdx-hier",
+      "file": "npm-dev_python-poetry_cdx-hier.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "npm-dev",
+      "right": "python-poetry",
+      "mode": "asm-flat",
+      "file": "npm-dev_python-poetry_asm-flat.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "npm-dev",
+      "right": "python-poetry",
+      "mode": "asm-hier",
+      "file": "npm-dev_python-poetry_asm-hier.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "npm-dev",
+      "right": "python-poetry",
+      "mode": "asm-assembly",
+      "file": "npm-dev_python-poetry_asm-assembly.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "npm-dev",
+      "right": "python-poetry",
+      "mode": "ev-flat",
+      "file": "npm-dev_python-poetry_ev-flat.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "npm-dev",
+      "right": "python-poetry",
+      "mode": "ev-hier",
+      "file": "npm-dev_python-poetry_ev-hier.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "python-poetry",
+      "right": "npm-dev",
+      "mode": "cdx-flat",
+      "file": "python-poetry_npm-dev_cdx-flat.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "python-poetry",
+      "right": "npm-dev",
+      "mode": "cdx-hier",
+      "file": "python-poetry_npm-dev_cdx-hier.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "python-poetry",
+      "right": "npm-dev",
+      "mode": "asm-flat",
+      "file": "python-poetry_npm-dev_asm-flat.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "python-poetry",
+      "right": "npm-dev",
+      "mode": "asm-hier",
+      "file": "python-poetry_npm-dev_asm-hier.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "python-poetry",
+      "right": "npm-dev",
+      "mode": "asm-assembly",
+      "file": "python-poetry_npm-dev_asm-assembly.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "python-poetry",
+      "right": "npm-dev",
+      "mode": "ev-flat",
+      "file": "python-poetry_npm-dev_ev-flat.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    },
+    {
+      "left": "python-poetry",
+      "right": "npm-dev",
+      "mode": "ev-hier",
+      "file": "python-poetry_npm-dev_ev-hier.json",
+      "merger_exit": 0,
+      "schema_valid": true,
+      "verdict": "Pass",
+      "edges_checked": true,
+      "modules_checked": 2,
+      "codes": {}
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:7000f737-952c-4c51-ad7e-11c55e5fb146",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-21T21:19:12Z",
+    "component": {
+      "type": "application",
+      "name": "app",
+      "version": "1.0.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "module-b-feature",
+      "group": "com.example",
+      "name": "feature-b",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/feature-b@1.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "module-b-dep",
+      "group": "com.example",
+      "name": "util-b",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/util-b@1.0.0"
+    },
+    {
+      "type": "application",
+      "bom-ref": "module-b-root",
+      "name": "module-b",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/module-b@1.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "module-a-feature",
+      "group": "com.example",
+      "name": "feature-a",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/feature-a@1.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "module-a-dep",
+      "group": "com.example",
+      "name": "util-a",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/util-a@1.0.0"
+    },
+    {
+      "type": "application",
+      "bom-ref": "module-a-root",
+      "name": "module-a",
+      "version": "1.0.0",
+      "purl": "pkg:maven/com.example/module-a@1.0.0"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "module-b-feature",
+      "dependsOn": [
+        "module-b-dep"
+      ]
+    },
+    {
+      "ref": "module-b-root",
+      "dependsOn": [
+        "module-b-feature"
+      ]
+    },
+    {
+      "ref": "module-a-feature",
+      "dependsOn": [
+        "module-a-dep"
+      ]
+    },
+    {
+      "ref": "module-a-root",
+      "dependsOn": [
+        "module-a-feature"
+      ]
+    }
+  ]
+}

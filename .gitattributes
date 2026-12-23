@@ -1,0 +1,19 @@
+* text=auto eol=lf
+tests/fixtures/**/*.json -text
+
+# Preserve the exact Phase 11 protocol and label generator covered by the freeze.
+validation/phase11-plan.md -text
+validation/phase11-pool.json -text
+validation/phase11_labels.py -text
+
+# Preserve original bytes in the prospective Phase 13 lock.
+validation/phase13-plan.md -text
+validation/phase13-pool.json -text
+
+# Preserve the HTML template bytes in the RC7 candidate manifest.
+crates/sbomguard-cli/src/report-head.html -text
+
+# The frozen Phase 15 protocol includes the original bytes of these files.
+validation/phase15-plan.md -text
+validation/phase09_run.py -text
+paper/*.pdf binary

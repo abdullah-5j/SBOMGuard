@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>SBOMGuard · Merge verification</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f8;color:#1a2c40;font:16px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+main{width:min(980px,94%);margin:32px auto}
+header,article,section{border-radius:12px;padding:22px 28px}
+header{background:#112b3d;color:white}
+small,h4{font:700 12px/1.6 ui-monospace,Consolas,monospace;letter-spacing:1px;text-transform:uppercase}
+header small{color:#7dded1}
+h1{font-size:clamp(26px,5vw,40px);line-height:1.2;letter-spacing:-1px;margin:6px 0 18px}
+.stats,.route,.module{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.stats{font-size:14px;color:#d5e4ec;gap:18px}
+strong{font-size:14px}
+.stats strong{padding:4px 12px;border-radius:5px;color:#112b3d;background:#7dded1}
+strong.Review{background:#ffcf75}strong.Inconsistent{background:#ffada2}
+article,section{background:white;border:1px solid #dae3e9;margin-top:12px}
+.files{padding-block:14px}
+.files div,.location,.proof{display:grid;grid-template-columns:100px 1fr;gap:6px;font-size:14px;padding:4px 0}
+code{font:13px/1.6 ui-monospace,Consolas,monospace;color:#365363}
+h2{font-size:19px;letter-spacing:-.3px;margin:26px 0 6px}
+h3{font-size:21px;line-height:1.35;margin:6px 0}
+h4{margin:20px 0 4px;color:#125962}
+p,footer{color:#506273;font-size:14px;margin:4px 0 10px}
+article{border-left:4px solid #df940a}
+article>small{color:#905100}
+article.error{border-left-color:#d3503f}
+.error>small{color:#a13224}
+.route{margin:16px 0}
+.route small{color:#15665e}
+.route span{border:1px solid #bedcd9;background:#f1faf8;padding:6px 16px;border-radius:6px;font-weight:600;min-width:0;max-width:100%}
+.route code{display:block}
+i{font-style:normal;color:#176a66;font-weight:700}
+details, .module+.module,.proof,.location{border-top:1px solid #e0e9eb;padding:10px 0}
+summary{cursor:pointer;font-size:14px;font-weight:600;color:#125962}
+details:first-child{border:0}
+.module{justify-content:space-between;font-size:14px;padding:6px 0}
+.location{grid-template-columns:70px 1fr 2fr 1fr}
+footer{padding:20px 0;text-align:center}
+@media(max-width:620px){main{margin:10px auto}header,article,section{padding:15px}.location,.proof,.files div{grid-template-columns:1fr}.stats{gap:10px}.route small{width:100%}.route{gap:6px}.route span{padding:6px 10px}}
+@media print{body{background:white}main{margin:0;width:100%}header,article{break-inside:avoid}header{background:white;color:#112b3d}header small,.stats{color:#112b3d}}
+</style>
+</head>
+<body><main>

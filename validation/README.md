@@ -1,0 +1,80 @@
+# Public SBOM replay
+
+[Phase 15 holdout](../docs/phase-15.md) · [Audit and replay](phase15-replay.md) · [Paper](../paper/README.md)
+
+[Phase 14 results](../docs/phase-14.md) · [RC6 and RC7 replay](phase14-replay.md) · [Namespace investigation](../docs/sbomasm-namespace.md)
+
+[Phase 13 results](../docs/phase-13.md) · [RC5 and RC6 replay](phase13-replay.md)
+
+[Phase 12 results](../docs/phase-12.md) · [RC4 and RC5 replay](phase12-replay.md)
+
+[Phase 11 holdout results](../docs/phase-11.md) · [Phase 11 audit and replay](phase11-replay.md)
+
+Run from the workspace root. The standard Rust tests need no third-party SBOM downloads. This separate experiment uses [pinned URLs and SHA-256 values](sources.json). Original snapshots and generated output documents stay in the local cache. Public availability alone does not establish permission to redistribute those files.
+
+```powershell
+. ./scripts/Use-Rust.ps1
+cargo build --workspace --release --locked
+$target = (cargo metadata --no-deps --format-version 1 | ConvertFrom-Json).target_directory
+$exe = "$target/release/sbomguard.exe"
+python -m venv .venv
+$py = ".venv/Scripts/python.exe"
+& $py -m pip install -r validation/requirements.txt
+& $py validation/study.py $exe validation/cache --download --check --output local-study.json
+```
+
+Python 3.11+ is recommended. The first run fetches the 18 inputs and three schema files. Remove `--download` to replay offline from cache. A digest mismatch stops the run. The Draft 7 check uses jsonschema-rs 0.65.0 with local schema references and default format handling. The control cases are designed for graph testing. Raw merged output is checked separately against the schema.
+
+## Phase 10 paired replay
+
+Read [the results](../docs/phase-10.md). Use the Python environment from [Phase 09](phase09-replay.md) with `requirements-phase09.txt`. Set `$rc3` to the original RC3 executable and `$rc4` to the new executable. Set `$d` to the extracted Phase 09 evidence directory containing `cache` and `runs`. The Phase 08 cache is separate. Add `--download` to the phase08.py command if that cache is empty.
+
+```powershell
+& $py -B validation/phase10.py $rc3 $rc4 $d local-mergers.json
+& $py -B validation/phase08.py $rc3 $rc4 validation/cache08 local-controls.json
+& $py -B validation/phase08_audit.py $rc4 validation/cache08 local-controls.json local-audit.json --mergers local-mergers.json
+& $py -B validation/render10.py local-study.html
+```
+
+The first three commands generate new measurements. The renderer reads the frozen Phase 10 ledgers included in the repository. The baseline uses SHA-256 to bind it to the earlier experiments. Rebuilt candidate binaries can have different hashes. Compare individual cases as well as totals.
+
+## Phase 09 external mergers
+
+See [the replay guide](phase09-replay.md) for the five-ecosystem collection and [the study](../docs/phase-09.md) for the independently scored results.
+
+## Phase 08 held-out evaluation
+
+The [study guide](../docs/phase-08.md) includes a standalone reproduction procedure. It uses a separate digest-addressed cache. The [frozen manifest](phase08-sources.json) contains 100 new published CycloneDX files. [The ledger](phase08-results.json) covers both versions, and [the audit](phase08-audit.json) includes the 50 additional real-input pairs.
+
+## Phase 07 paired run and identity audit
+
+Set `$phase06Exe` to the previous RC2 executable. Use the RC3 executable built above as `$exe`.
+
+```powershell
+& $py -B validation/compare.py $phase06Exe $exe validation/cache local-comparison.json --check
+& $py -B validation/identity.py $exe local-comparison.json validation/cache local-identity.json
+& $py -B validation/render.py local-phase07.html --phase07
+```
+
+The comparison replays 36 changes and 14 controls without mappings. The audit checks the original placements, 17 constructed identity cases and a separate run using the known npm-local target. Add `--runs validation/runs` to the audit to cross-check the archived output records after generating them below. The renderer reads the checked-in comparison and audit. See [Phase 07](../docs/phase-07.md) for limits on interpreting these results.
+
+## Historical Phase 06 comparison
+
+After populating the verified cache, set `$phase05Exe` and `$phase06Exe` to the extracted executable paths. Both candidates read each generated merge before the script prepares another case.
+
+```powershell
+& $py -B validation/compare.py $phase05Exe $phase06Exe validation/cache local-comparison.json --check
+```
+
+Read the [scoring criteria and report changes](../docs/phase-06.md) alongside the [case-by-case results](phase06-comparison.json).
+
+## Rerun the external tools
+
+Install the versions listed in [the study](../docs/phase-05.md) from their upstream projects. Set `CDX`, `ASM_BIN` and `CDX_EV` to their full executable paths. The script checks versions, requires a fresh output directory and runs only on the three pinned pairs.
+
+```powershell
+& $py validation/mergers.py validation/cache validation/runs
+& $py validation/study.py $exe validation/cache --runs validation/runs --check --output local-mergers.json
+```
+
+Without `--runs`, the check compares input projections and control verdicts only. With it, the check also compares the normalized matrix against [Phase 07](phase07-study.json), [Phase 06](phase06-study.json) or the original [Phase 05](results.json) record, selected by CLI version. The recorded runs used Windows x64. Review any differences before changing expectations. Do not commit third-party downloads or local run directories.
