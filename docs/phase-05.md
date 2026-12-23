@@ -65,4 +65,4 @@ An [earlier trial](../benchmarks/pre-index-trial.json) took 21,421.6 ms at 5,000
 
 ## Release decision
 
-Use this candidate for evaluation with human review. For blocking automation, use `--strict --json`, check `edges_checked`, and inspect both module skip reasons if module coverage is required. The highest-priority follow-up is to isolate ambiguous regions so unrelated declared links can still be checked. See [replay instructions](../validation/README.md) and [release procedure](release.md).
+Use this candidate for evaluation with human review. For blocking automation, use `--strict --json`, check `edges_checked`, and inspect both module skip reasons if module coverage is required. The highest-priority follow-up is to isolate ambiguous regions so unrelated declared links can still be checked. See [replay instructions](../validation/README.md) and [packaging instructions](../CONTRIBUTING.md#building-the-windows-archives).

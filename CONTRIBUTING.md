@@ -1,6 +1,8 @@
 # Contributing to SBOMGuard
 
-Keep each proposed change small enough to explain with an example. Begin with the [walkthrough](docs/phase-02.md).
+Start with a [working example](examples/README.md). The [Rust library](crates/sbomguard-core/src/lib.rs) compares the documents. The [CLI](crates/sbomguard-cli/src/main.rs) handles file input, formatting and exit codes.
+
+## Testing a change
 
 1. Describe the source graph, observed output, expected verdict and why it should change.
 2. Use synthetic data. Exclude customer inventories and private release metadata.
@@ -13,6 +15,14 @@ cargo clippy --workspace --all-targets --locked -- -D warnings
 cargo test --workspace --locked
 ```
 
-For research changes, run `python validation/audit15.py` to check the published holdout counts. Preserve the original release and locked study scripts when developing a new candidate.
+On Windows, `./scripts/check.ps1` runs the same checks with stable Rust, rustfmt and Clippy on your PATH.
+
+## Building the Windows archives
+
+To build the unsigned Windows x64 archives, use the MSVC toolchain and Python 3.11 or newer. Run `python scripts/package.py dist/candidate` with a new output directory. The script verifies the archived demo and writes SHA256SUMS.txt. Update the source allowlist when adding files.
+
+## Research changes
+
+Run `python validation/audit15.py` to check the published holdout counts. Preserve the original release and locked study scripts when developing a new candidate.
 
 Use [the replay instructions](validation/README.md) for changes to the external study. Keep the associated SHA-256 values and provenance for each input. Include performance measurements when changing graph traversal or matching. For sensitive issues see [SECURITY.md](SECURITY.md). Original code is licensed under [MIT](LICENSE).

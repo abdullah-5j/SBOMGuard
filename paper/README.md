@@ -2,7 +2,7 @@
 
 [Download the preprint](SBOMGuard-RC7.pdf) · [Protocol](../validation/phase15-plan.md) · [Results](../docs/phase-15.md) · [Reproduction](../validation/phase15-replay.md)
 
-Muhammad Abdullah, Verox. Independent technical report on SBOMGuard 0.1.0-rc.7. This local preprint has not been peer reviewed or assigned a DOI.
+Muhammad Abdullah, Verox. Independent technical report on SBOMGuard 0.1.0-rc.7. This preprint has not been peer reviewed or assigned a DOI.
 
 The renderer reads the public ledger and checks the counts before laying out the four-page report. Run from the repository root in a Python virtual environment.
 

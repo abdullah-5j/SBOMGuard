@@ -2,6 +2,8 @@
 
 Two npm packages can share a short name and version while belonging to different namespaces. In this test, sbomasm keeps the first package, drops the second and redirects its references. The example uses synthetic version numbers and contains no downloaded packages.
 
+[Upstream issue #393](https://github.com/interlynk-io/sbomasm/issues/393) includes the two input files and the dependency entry produced by the merger.
+
 ## Reproduce from the repository root
 
 Use an empty output location and the pinned sbomasm 2.1.3 executable. Run the following in PowerShell.
@@ -25,7 +27,7 @@ The flat output loses `pkg:npm/expect@1.0.0`. SBOMGuard RC7 exits 1 with SG003 f
 
 In [the pinned Go source, lines 49–76](https://github.com/interlynk-io/sbomasm/blob/ec861eedc240d4292e5d7929403499d318be4631/pkg/assemble/cdx/uniq_comp_service.go#L49-L76), the lookup key combines lowercased component type, short name and version. It omits group and PURL. On a hit, the code maps the later reference to the earlier component before reserving a fresh ID. In this fixture both keys are `library-expect-1.0.0`.
 
-We checked the version output against commit `ec861eedc240d4292e5d7929403499d318be4631`. The [source module](https://proxy.golang.org/github.com/interlynk-io/sbomasm/v2/@v/v2.1.3.zip) had SHA-256 `1c1b2ffb20c21d66269d913f2d0ab688af4d8979e34d5a08daa8cfb2bae063ed`. This finding applies to that revision. Later revisions have not been tested here.
+We checked the version output against commit `ec861eedc240d4292e5d7929403499d318be4631`. The [source module](https://proxy.golang.org/github.com/interlynk-io/sbomasm/v2/@v/v2.1.3.zip) had SHA-256 `1c1b2ffb20c21d66269d913f2d0ab688af4d8979e34d5a08daa8cfb2bae063ed`. The counts below refer to that release. We also reproduced the self-reference on [commit `3d67952`](https://github.com/interlynk-io/sbomasm/commit/3d67952603b4448f45a85177b49f8678ce9f43f8).
 
 ## Controlled checks
 

@@ -9,7 +9,6 @@ Open [A](../examples/phase03/a.json), [B](../examples/phase03/b.json) and [the m
 From the workspace root in PowerShell, run the following commands.
 
 ```powershell
-. ./scripts/Use-Rust.ps1
 cargo run --locked -q -p sbomguard-cli -- inspect examples/phase03/a.json
 cargo run --locked -q -p sbomguard-cli -- inspect examples/phase03/merged.json --json
 ```

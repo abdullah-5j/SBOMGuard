@@ -9,7 +9,6 @@ A merger can preserve every direct package relationship while moving a dependenc
 Run these commands from the workspace root in PowerShell. The build and verification run locally.
 
 ```powershell
-. ./scripts/Use-Rust.ps1
 $files = @("examples/phase04/a.json", "examples/phase04/b.json", "examples/phase04/merged.json")
 cargo run -q --locked -p sbomguard-cli -- verify @files
 cargo run -q --locked -p sbomguard-cli -- verify @files --html | Set-Content report.html -Encoding utf8

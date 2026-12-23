@@ -1,5 +1,7 @@
 $ErrorActionPreference = 'Stop'
-. (Join-Path $PSScriptRoot 'Use-Rust.ps1')
+if (-not (Get-Command cargo -ErrorAction SilentlyContinue)) {
+    throw 'Install stable Rust with Cargo, rustfmt and Clippy, then reopen PowerShell.'
+}
 Push-Location (Join-Path $PSScriptRoot '..')
 try {
     cargo fmt --all -- --check

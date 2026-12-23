@@ -12,7 +12,7 @@ SOURCES = ("Cargo.toml", "Cargo.lock", "LICENSE", "README.md", "CHANGELOG.md",
            "CONTRIBUTING.md", "SECURITY.md", ".gitignore", ".gitattributes",
            ".github/workflows/*.yml", ".github/ISSUE_TEMPLATE/*.md", ".github/pull_request_template.md",
            "CITATION.cff", "paper/*.md", "paper/*.pdf", "paper/*.py", "paper/requirements.txt", "crates/*/Cargo.toml", "crates/*/src/*.rs",
-           "crates/*/src/*.html", "crates/*/tests/*.rs", "docs/*.md", "examples/*/*.json",
+           "crates/*/src/*.html", "crates/*/tests/*.rs", "docs/*.md", "examples/README.md", "examples/*/*.json",
            "scripts/*.py", "scripts/*.ps1", "benchmarks/*.py", "benchmarks/*.md",
            "benchmarks/*.json", "benchmarks/requirements.txt", "validation/*.py",
            "validation/*.md", "validation/sources.json", "validation/results.json",
@@ -88,7 +88,7 @@ def main():
     src = {"SBOMGuard/" + p.relative_to(ROOT).as_posix(): p.read_bytes()
            for pattern in SOURCES for p in ROOT.glob(pattern) if p.is_file() and not p.is_symlink()}
     binary = {name: src["SBOMGuard/" + name] for name in
-              ("LICENSE", "README.md", "CHANGELOG.md", "SECURITY.md", "docs/phase-04.md", "docs/phase-06.md", "docs/phase-07.md", "docs/phase-08.md", "docs/phase-09.md", "docs/phase-10.md", "docs/phase-11.md", "docs/phase-12.md", "docs/phase-13.md", "docs/phase-14.md", "docs/sbomasm-namespace.md", "docs/phase-15.md")}
+              ("LICENSE", "README.md", "CHANGELOG.md", "SECURITY.md", "examples/README.md", "docs/README.md", "docs/phase-04.md", "docs/phase-06.md", "docs/phase-07.md", "docs/phase-08.md", "docs/phase-09.md", "docs/phase-10.md", "docs/phase-11.md", "docs/phase-12.md", "docs/phase-13.md", "docs/phase-14.md", "docs/sbomasm-namespace.md", "docs/phase-15.md")}
     binary.update({name.removeprefix("SBOMGuard/"): data for name, data in src.items()
                    if name.startswith("SBOMGuard/examples/")})
     binary["sbomguard.exe"] = exe.read_bytes()

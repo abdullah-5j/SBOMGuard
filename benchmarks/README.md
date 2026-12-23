@@ -3,7 +3,6 @@
 Build with stable Rust and use Python 3.11+ with the pinned psutil dependency. Run from the repository root on an otherwise idle machine. The script writes a new result file at the supplied path. Avoid overwriting the reference results.
 
 ```powershell
-. ./scripts/Use-Rust.ps1
 python -m venv .venv
 .venv/Scripts/python.exe -m pip install -r benchmarks/requirements.txt
 cargo build --workspace --release --locked

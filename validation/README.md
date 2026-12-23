@@ -1,19 +1,24 @@
-# Public SBOM replay
+# Reproducing the research
 
-[Phase 15 holdout](../docs/phase-15.md) · [Audit and replay](phase15-replay.md) · [Paper](../paper/README.md)
+For the [RC7 paper](../paper/README.md), run `python -B validation/audit15.py` from the repository root with Python 3.11 or newer. This checks the published totals offline. See the [full replay instructions](phase15-replay.md) to regenerate the inputs and rerun the verifier.
 
-[Phase 14 results](../docs/phase-14.md) · [RC6 and RC7 replay](phase14-replay.md) · [Namespace investigation](../docs/sbomasm-namespace.md)
+## Choose a study
 
-[Phase 13 results](../docs/phase-13.md) · [RC5 and RC6 replay](phase13-replay.md)
+| Study | Results | Reproduction |
+| --- | --- | --- |
+| Controlled mutations on 150 held-out projects | [RC7](../docs/phase-15.md) | [Audit and replay](phase15-replay.md) |
+| Isolated roots, RPM epochs and the [npm collision](../docs/sbomasm-namespace.md) | [RC6 and RC7](../docs/phase-14.md) | [Paired replay](phase14-replay.md) |
+| Cross-ecosystem detection and strict mode | [RC5 and RC6](../docs/phase-13.md) | [Holdout replay](phase13-replay.md) |
+| Root identity and missing dependencies | [RC4 and RC5](../docs/phase-12.md) | [Paired replay](phase12-replay.md) |
+| First frozen cross-ecosystem holdout | [RC4](../docs/phase-11.md) | [Audit and replay](phase11-replay.md) |
 
-[Phase 12 results](../docs/phase-12.md) · [RC4 and RC5 replay](phase12-replay.md)
+The phase numbers identify the study that produced each dataset. For a guide to earlier work, see the [research index](../docs/README.md). Keep the original manifests and locked files unchanged when running a new experiment.
 
-[Phase 11 holdout results](../docs/phase-11.md) · [Phase 11 audit and replay](phase11-replay.md)
+## Original 18-input study
 
 Run from the workspace root. The standard Rust tests need no third-party SBOM downloads. This separate experiment uses [pinned URLs and SHA-256 values](sources.json). Original snapshots and generated output documents stay in the local cache. Public availability alone does not establish permission to redistribute those files.
 
 ```powershell
-. ./scripts/Use-Rust.ps1
 cargo build --workspace --release --locked
 $target = (cargo metadata --no-deps --format-version 1 | ConvertFrom-Json).target_directory
 $exe = "$target/release/sbomguard.exe"

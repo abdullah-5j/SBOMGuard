@@ -34,7 +34,6 @@ See [scope.rs](../crates/sbomguard-core/src/scope.rs), [reconcile.rs](../crates/
 ## Try the partial example
 
 ```powershell
-. ./scripts/Use-Rust.ps1
 $files = @("examples/phase06/a.json", "examples/phase06/b.json", "examples/phase06/merged.json")
 cargo run --locked -q -p sbomguard-cli -- verify @files
 cargo run --locked -q -p sbomguard-cli -- verify @files --json
