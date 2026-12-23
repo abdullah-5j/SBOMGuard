@@ -1,4 +1,4 @@
-# SBOMGuard
+# <img src=".github/npm-logo.png" width="56" align="middle" alt=""> SBOMGuard
 
 **Did your SBOM merge change which application depends on a package?**
 
