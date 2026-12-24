@@ -4,31 +4,33 @@
 
 <p align="center">
   <a href="#try-it">Try it</a> ·
-  <a href="#the-package-that-depended-on-itself">The sbomasm bug</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#research">Research</a> ·
   <a href="#check-your-own-merge">CLI guide</a> ·
   <a href="examples/README.md">Examples</a> ·
-  <a href="docs/README.md">Research</a> ·
   <a href="paper/SBOMGuard-RC7.pdf">Paper (PDF)</a>
 </p>
 
-SBOMGuard compares two software bills of materials (SBOMs) with their merged output. It follows dependencies from each application and points to the JSON entries where packages disappeared or paths changed. The Rust CLI runs locally on CycloneDX 1.6 JSON.
+SBOMGuard checks whether a merge preserved the dependencies declared in two software bills of materials (SBOMs). Give it the two source files and the merged file. It follows each application’s paths through the merged graph and shows you the JSON entries behind each change.
 
-## Which team gets the security alert?
+The [Rust CLI](crates/sbomguard-cli/src/main.rs) and [library](crates/sbomguard-core/src/lib.rs) run locally and read **CycloneDX 1.6 JSON**.
 
-Suppose an advisory comes in for `receipt`. Looking at the merged SBOM, you'd send it to the catalog team.
+## Same packages, different application
+
+Two applications use a library called `transport`. Only `checkout` reaches `receipt`. After the merge, every package is still there and the number of links is unchanged. Which team should investigate an advisory for `receipt`?
 
 ```text
-Before the merge                      After the merge
+Source SBOMs                          Merged SBOM
 
 checkout → transport → receipt        checkout → transport
 catalog  → transport                  catalog  → transport → receipt
 ```
 
-Every package survived. But the link to `receipt` moved to the wrong copy of `transport`. That's how the checkout team could miss the alert.
+The merged file points to the catalog team. The source files point to checkout. The difference comes down to which copy of `transport` owns one link.
 
 ## Try it
 
-Run that example with [stable Rust and Cargo](https://rustup.rs/).
+Run the example with [stable Rust and Cargo](https://rustup.rs/).
 
 ```sh
 git clone https://github.com/abdullah-5j/SBOMGuard.git
@@ -36,7 +38,7 @@ cd SBOMGuard
 cargo run --locked -q -p sbomguard-cli -- verify examples/phase04/a.json examples/phase04/b.json examples/phase04/merged.json
 ```
 
-An excerpt from the report shows why counting links misses the change.
+Selected lines from the report show what changed for each application.
 
 ```text
 Review | 2 finding(s)
@@ -45,30 +47,39 @@ SG009  checkout@1 no longer reaches receipt@1
 Declared links | 3 preserved, 0 lost, 0 added, 0 exempt
 ```
 
-Compare [checkout's dependency list](examples/phase04/a.json) with `/dependencies/3/dependsOn/0` in the [merged file](examples/phase04/merged.json). The reference to `receipt` now belongs to `tx-2`, the copy used by `catalog`.
+Open [checkout](examples/phase04/a.json) and [catalog](examples/phase04/b.json). Both call their own copy of `transport` by the local ID `tx`. In the [merged file](examples/phase04/merged.json), those copies become `tx-1` and `tx-2`. Follow `/dependencies/3/dependsOn/0` to see the link to `receipt` on `tx-2`, the copy used by `catalog`.
 
-## The package that depended on itself
+## How it works
 
-While testing sbomasm 2.1.3, I found this loop. You can [reproduce it](docs/sbomasm-namespace.md) with two npm packages at the same version.
+1. **Resolve references within each file.** A CycloneDX `bom-ref` belongs to one document. The [reader](crates/sbomguard-core/src/document.rs) records where each component and dependency appears.
+2. **Match components across files.** The [identity resolver](crates/sbomguard-core/src/context.rs) uses package URLs, declared hashes and where components sit in the document. It keeps [ambiguous matches](examples/phase03/) unresolved. Using the very dependency under test to choose a build could hide a redirect.
+3. **Compare application paths.** The [graph comparison](crates/sbomguard-core/src/reconcile.rs) checks direct links and the packages each application reaches through them. The report distinguishes observed changes from inferred ones and records which links it skipped.
 
-```text
-Source          a → @jest/expect → expect
-Merged          a → @jest/expect → @jest/expect
-With the patch  a → @jest/expect → expect
+## Research
+
+### What survives a real merge?
+
+We paired **100 SBOMs** from npm, Python, Go, Rust and Linux containers. The [input manifest](validation/phase13-sources.json) includes `actions/setup-java`, Starlette, Lip Gloss, xsv and the Caddy Alpine image. We used CycloneDX npm, Syft and Trivy to generate the inventories.
+
+We ran 50 pairs in both input orders across seven modes in CycloneDX CLI 0.33.1, sbomasm 2.1.3 and cdx-ev 1.2.8. That produced **700 merged files**. For each application, we independently traced which versioned packages it could reach. We could compare 699 graphs with the RC5 and RC6 reports. One graph had ambiguous references, so we excluded it from path scoring.
+
+[Study design and results](docs/phase-13.md) · [Replay instructions](validation/phase13-replay.md)
+
+### How do we measure missed paths and false alarms?
+
+We froze RC7 before selecting [150 new projects](validation/phase15-sources.json), including Gitleaks, Ratatui and yt-dlp. We then removed links, removed components and added links between applications. We recorded the expected paths before running SBOMGuard.
+
+- Across **2,000 controlled mutations**, RC7 reported all 11,883 labeled path changes.
+- Across **600 controls**, it raised no false path alerts.
+- **Review volume remains the main limitation.** With `--strict=graph`, uncertainty about component identity blocked 82 of 200 clean merges even though their paths were preserved.
+
+These numbers describe the controlled study. To recount the published results with Python 3.11 or newer, run the following from the repository root.
+
+```sh
+python -B validation/audit15.py
 ```
 
-I swapped the two components in the input and left the dependency untouched. This time `expect` survived and `@jest/expect` disappeared.
-
-I traced it to the [component lookup](https://github.com/interlynk-io/sbomasm/blob/ec861eedc240d4292e5d7929403499d318be4631/pkg/assemble/cdx/uniq_comp_service.go#L49-L76). Both packages had the same type, name and version. Whichever came first got both references.
-
-I reported [issue #393](https://github.com/interlynk-io/sbomasm/issues/393) and added CycloneDX `group` to the key [as Vivek suggested](https://github.com/interlynk-io/sbomasm/issues/393#issuecomment-7998735483). When `group` is missing, the patch reads the scope from the npm package URL. A regression test caught a second place where the `--primary` filter dropped a distinct group. I submitted both fixes in [PR #394](https://github.com/interlynk-io/sbomasm/pull/394).
-
-On that flat merge, SBOMGuard went from `Inconsistent | 3 finding(s)` to `Pass | 0 finding(s)`. The full Go suite passed with race detection. I also reran **342 merges**.
-
-- **42 controlled merges** across flat, assembly and hierarchical modes. All 24 cases that [previously lost a package](validation/phase14-namespace.json) kept both. The 18 controls were unchanged.
-- **300 real-world merges** across 100 SBOMs. All 102 affected outputs across 17 npm projects recovered the original dependency. The other 198 kept the same component and dependency lists.
-
-The [separate duplicate-reference issue](https://github.com/interlynk-io/sbomasm/issues/389) still reproduced in hierarchical mode.
+[Read the paper](paper/SBOMGuard-RC7.pdf) · [Inspect the case ledger](validation/phase15-cases.json) · [Rebuild the study](validation/phase15-replay.md) · [Browse all research](docs/README.md)
 
 ## Check your own merge
 
@@ -87,14 +98,8 @@ For CI, start with the [exit codes and review policies](examples/README.md#using
 
 SBOMGuard checks declared relationships. It cannot tell you what ran in production or whether the source inventories were complete. Check `coverage` and `skipped_links` in the JSON report before relying on a pass.
 
-## Why a clean merge can still need review
-
-In a separate study on 150 held-out projects, RC7 detected all 11,883 labeled path changes across 2,000 controlled mutations. It raised no false path alerts in 600 controls.
-
-Yet `--strict=graph` blocked **82 of 200 clean merges**. Even when paths agree, SBOMGuard can be unsure which copy came from which input. That uncertainty can trigger a review. [Read the study](docs/phase-15.md) or [recount the results](validation/phase15-replay.md).
-
 ## Project
 
-[CLI](crates/sbomguard-cli/src/main.rs) · [Rust library](crates/sbomguard-core/src/lib.rs) · [Contributing](CONTRIBUTING.md) · [Report a problem](SECURITY.md) · [Citation](CITATION.cff)
+[Contributing](CONTRIBUTING.md) · [Report a problem](SECURITY.md) · [Citation](CITATION.cff)
 
 `0.1.0-rc.7` is an unsigned evaluation candidate. [Release notes](CHANGELOG.md) · [MIT license](LICENSE)
