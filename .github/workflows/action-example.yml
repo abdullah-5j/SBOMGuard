@@ -1,0 +1,34 @@
+name: Verify the example SBOM merge
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/action-example.yml'
+      - 'examples/phase04/*.json'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Compare checkout and catalog with their merged SBOM
+        id: sbom
+        uses: abdullah-5j/sbomguard-action@5c238a320d8a5067509eb9a23af0b9bf68595e3e # v1.0.0
+        with:
+          source-a: examples/phase04/a.json
+          source-b: examples/phase04/b.json
+          merged: examples/phase04/merged.json
+      - name: Confirm this example still detects both reachability changes
+        env:
+          VERDICT: ${{ steps.sbom.outputs.verdict }}
+          REPORT: ${{ steps.sbom.outputs.report }}
+        run: |
+          test "$VERDICT" = Review
+          jq -e '([.findings[].code] | sort) == ["SG008", "SG009"]' "$REPORT"

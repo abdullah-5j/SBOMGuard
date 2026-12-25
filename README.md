@@ -55,6 +55,8 @@ Each source needs a nonempty inventory and resolvable references. If both declar
 
 ## Use in CI
 
+On GitHub, use [SBOMGuard for GitHub Actions](https://github.com/abdullah-5j/sbomguard-action) after your merge step. The [example workflow](.github/workflows/action-example.yml) checks the two dependency changes above and reads the JSON report.
+
 - **0** — Pass or a Review allowed by your policy.
 - **1** — Inconsistent or a Review blocked by your policy.
 - **2** — Invalid input or command.
