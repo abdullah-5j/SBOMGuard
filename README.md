@@ -11,6 +11,10 @@
 
 ## Try it
 
+**Linux and macOS** — Choose your CPU, then follow the [verification and demo instructions](https://github.com/abdullah-5j/SBOMGuard/releases/tag/v1.0.0) with [SHA256SUMS-unix.txt](https://github.com/abdullah-5j/SBOMGuard/releases/download/v1.0.0/SHA256SUMS-unix.txt). Linux requires glibc 2.34 or newer. The macOS builds are ad hoc signed and unnotarized.
+
+[Linux x86_64](https://github.com/abdullah-5j/SBOMGuard/releases/download/v1.0.0/sbomguard-1.0.0-x86_64-unknown-linux-gnu.tar.gz) · [Linux ARM64](https://github.com/abdullah-5j/SBOMGuard/releases/download/v1.0.0/sbomguard-1.0.0-aarch64-unknown-linux-gnu.tar.gz) · [macOS Intel](https://github.com/abdullah-5j/SBOMGuard/releases/download/v1.0.0/sbomguard-1.0.0-x86_64-apple-darwin.tar.gz) · [macOS Apple Silicon](https://github.com/abdullah-5j/SBOMGuard/releases/download/v1.0.0/sbomguard-1.0.0-aarch64-apple-darwin.tar.gz)
+
 **Windows x64** — [Download the CLI and examples](https://github.com/abdullah-5j/SBOMGuard/releases/download/v1.0.0/sbomguard-1.0.0-x86_64-pc-windows-msvc.zip), extract the ZIP and open PowerShell in that folder. The executable is unsigned. [Check the SHA-256 sums](https://github.com/abdullah-5j/SBOMGuard/releases/download/v1.0.0/SHA256SUMS.txt).
 
 ```powershell
@@ -38,7 +42,7 @@ SG009  checkout@1 no longer reaches receipt@1
 
 ## Check your own merge
 
-Put the merged file **last**. If you downloaded the Windows ZIP, use `.\sbomguard.exe` in place of `sbomguard`.
+Put the merged file **last**. From an extracted archive, use `./sbomguard` on Linux or macOS and `.\sbomguard.exe` on Windows in place of `sbomguard`.
 
 ```sh
 sbomguard inspect a.json
