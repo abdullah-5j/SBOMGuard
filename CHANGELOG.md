@@ -1,5 +1,30 @@
 # Release notes
 
+## 1.0.0
+
+Compare two CycloneDX 1.6 JSON inventories with a merged inventory using the Rust CLI or library. The verifier links each finding to the relevant declarations. Use `--json` for CI or `--html` for review.
+
+- **Migration from RC7.** JSON v5 moves `provides_changed` to SG013. SG010–SG012 describe repeated rows, conflicting rows and repeated targets. Check report version and finding kind before filtering by code.
+- Graph and assembly can verify some repeated npm and Python declarations while leaving build identity unresolved. Assembly accepts specific changes to wrapper metadata and empty leaf declarations.
+- A default Review returns zero. Start by inspecting reports. Graph and assembly each caught all 1,200 controlled mutations but blocked 718 and 322 of 720 actual merger outputs respectively.
+- [Final holdout](docs/phase-25.md) and [paper](paper/SBOMGuard-1.0.0.pdf). The verifier is unchanged from RC10. Reports and policy decisions matched in all 2,280 cases.
+
+## 0.1.0-rc.10 (unreleased)
+
+[Phase 24](docs/phase-24.md) lets a repeated, versioned PyPI library support an isolated file root when every copy has identical incoming and outgoing declarations and the original inventory and links survive. This also lets the graph policies verify interchangeable Python copies without choosing a build.
+
+Assembly mode now accepts a distinct unreferenced metadata application above a flat union when all source rows survive. An empty leaf list may lose its field. A missing row or an added root dependency still blocks this exception. Plain strict mode and the v5 report format are unchanged.
+
+## 0.1.0-rc.9 (unreleased)
+
+The [graph and assembly policies](docs/phase-22.md) can compare repeated npm libraries using distinct installation paths within one source. They also permit an identical single contextual candidate after independently checking the declarations. Identity uncertainty remains visible in the report. Default behavior, plain `--strict`, report v5 and the matching rules are unchanged.
+
+## 0.1.0-rc.8 (unreleased)
+
+The [declaration checks](docs/phase-21.md) group identical dependency rows (SG010), flag differing explicit target sets for review (SG011), and locate repeated targets in one list (SG012). Repeated targets now survive parsing so the graph can still be compared. Verification rejects sources with declaration findings. Inspect each source to see all affected paths.
+
+**JSON report v5 migration.** The existing `provides_changed` finding moves from SG011 to SG013. Update code filters before adopting RC8. Consumers reading both versions should match the finding kind or the pair of report version and code. The Rust `Finding` enum has three additional variants.
+
 ## Phase 15 evaluation of frozen RC7
 
 Added the [150-project holdout](docs/phase-15.md), public audit, [preprint](paper/SBOMGuard-RC7.pdf), GitHub templates and software citation. The evaluated executable and Rust implementation are unchanged. The scoring compatibility correction is documented in the [replay guide](validation/phase15-replay.md).

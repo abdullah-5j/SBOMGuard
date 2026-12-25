@@ -1,0 +1,29 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "components": [
+    {
+      "type": "library",
+      "name": "b",
+      "version": "1",
+      "bom-ref": "b",
+      "purl": "pkg:generic/b@1"
+    },
+    {
+      "type": "library",
+      "name": "y",
+      "version": "1",
+      "bom-ref": "y",
+      "purl": "pkg:generic/y@1"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "b",
+      "dependsOn": [
+        "y"
+      ]
+    }
+  ]
+}

@@ -50,7 +50,7 @@ dependencies = [
 
 [[package]]
 name = "sbomguard-cli"
-version = "0.1.0-rc.7"
+version = "1.0.0"
 dependencies = [
  "sbomguard-core",
  "serde",
@@ -59,7 +59,7 @@ dependencies = [
 
 [[package]]
 name = "sbomguard-core"
-version = "0.1.0-rc.7"
+version = "1.0.0"
 dependencies = [
  "packageurl",
  "serde",

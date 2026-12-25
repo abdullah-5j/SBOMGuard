@@ -29,6 +29,7 @@ Expect exit 1. **SG005** identifies the changed destination of `feature-a`. Comp
 
 | Question | Inputs | What to look for |
 | --- | --- | --- |
+| Can a graph preserve all links and still have broken rows? | [Repeated rows and targets](phase21/) | Inspect `merged.json` for SG010, SG011 and SG012. The [report guide](../docs/phase-21.md) explains the JSON pointers and policies. |
 | Can two builds share a package URL? | [Ambiguous runtime](phase03/) | SG007 lists two candidates. Compare the hashes with `sbomguard inspect examples/phase03/merged.json --json`. |
 | Can one link change while another is uncertain? | [Partial comparison](phase06/) | SG005 reports a redirect. Six of eight link occurrences were checked. |
 | Can I supply an identity match? | [Explicit mapping](phase07/) | Compare the result with and without `--mapping examples/phase07/mapping.json`. |
@@ -44,7 +45,11 @@ Expect exit 1. **SG005** identifies the changed destination of `feature-a`. Comp
 | Default | Always |
 | `--strict` | Never |
 | `--strict=graph` | Only identity uncertainty remains and the declared graph is verified unchanged. |
-| `--strict=assembly` | Also accepts omitted empty leaf lists under a verified two-root wrapper. |
+| `--strict=assembly` | Also accepts omitted empty leaf lists under a verified two-root wrapper. For [unreferenced flat metadata](../docs/phase-24.md), every original row must remain. |
+
+Two copies of a versioned npm library within one source can have distinct installation paths. [Compare an unchanged merge with a redirect](../docs/phase-22.md) to see how the graph policies use those declarations. Both copies stay under identity review.
+
+Repeated PyPI libraries can also pass the graph check when each copy has the same incoming and outgoing references in its own document, the counts agree, and the declared graph is preserved. The report leaves the copies unassigned.
 
 Try the same wrapper under both policies.
 

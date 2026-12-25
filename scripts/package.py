@@ -10,11 +10,11 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ("Cargo.toml", "Cargo.lock", "LICENSE", "README.md", "CHANGELOG.md",
            "CONTRIBUTING.md", "SECURITY.md", ".gitignore", ".gitattributes",
-           ".github/workflows/*.yml", ".github/ISSUE_TEMPLATE/*.md", ".github/pull_request_template.md",
+           ".github/sbomguard.png", ".github/workflows/*.yml", ".github/ISSUE_TEMPLATE/*.md", ".github/pull_request_template.md",
            "CITATION.cff", "paper/*.md", "paper/*.pdf", "paper/*.py", "paper/requirements.txt", "crates/*/Cargo.toml", "crates/*/src/*.rs",
            "crates/*/src/*.html", "crates/*/tests/*.rs", "docs/*.md", "examples/README.md", "examples/*/*.json",
            "scripts/*.py", "scripts/*.ps1", "benchmarks/*.py", "benchmarks/*.md",
-           "benchmarks/*.json", "benchmarks/requirements.txt", "validation/*.py",
+           "benchmarks/*.json", "benchmarks/requirements.txt", "validation/*.py", "validation/phase21_batch.rs",
            "validation/*.md", "validation/sources.json", "validation/results.json",
            "validation/phase06-study.json", "validation/phase06-comparison.json",
            "validation/phase07-study.json", "validation/phase07-comparison.json",
@@ -39,6 +39,10 @@ SOURCES = ("Cargo.toml", "Cargo.lock", "LICENSE", "README.md", "CHANGELOG.md",
            "validation/phase15-plan.md", "validation/phase15-lock.json", "validation/phase15-labels.json",
            "validation/phase15-pool.json", "validation/phase15-freeze.json", "validation/phase15-sources.json",
            "validation/phase15-cases.json", "validation/phase15-results.json", "validation/phase15-performance.json",
+           "validation/phase23-*.json", "validation/phase23-cases.csv", "validation/phase24_compare.rs",
+           "validation/phase24-*.json", "validation/phase24-cases.csv",
+           "validation/phase25-*.json", "validation/phase25-cases.csv",
+           "validation/phase25/*.py", "validation/phase25/*.rs",
             "validation/requirements-phase09.txt", "validation/requirements.txt", "tests/fixtures/README.md", "tests/fixtures/**/*.json")
 
 
@@ -88,7 +92,8 @@ def main():
     src = {"SBOMGuard/" + p.relative_to(ROOT).as_posix(): p.read_bytes()
            for pattern in SOURCES for p in ROOT.glob(pattern) if p.is_file() and not p.is_symlink()}
     binary = {name: src["SBOMGuard/" + name] for name in
-              ("LICENSE", "README.md", "CHANGELOG.md", "SECURITY.md", "examples/README.md", "docs/README.md", "docs/phase-04.md", "docs/phase-06.md", "docs/phase-07.md", "docs/phase-08.md", "docs/phase-09.md", "docs/phase-10.md", "docs/phase-11.md", "docs/phase-12.md", "docs/phase-13.md", "docs/phase-14.md", "docs/sbomasm-namespace.md", "docs/phase-15.md")}
+              ("LICENSE", "README.md", "CHANGELOG.md", "SECURITY.md", "examples/README.md", "docs/README.md", "docs/phase-04.md", "docs/phase-06.md", "docs/phase-07.md", "docs/phase-08.md", "docs/phase-09.md", "docs/phase-10.md", "docs/phase-11.md", "docs/phase-12.md", "docs/phase-13.md", "docs/phase-14.md", "docs/sbomasm-namespace.md", "docs/phase-15.md", "docs/phase-21.md", "docs/phase-22.md", "docs/phase-23.md", "docs/phase-24.md", "docs/phase-25.md",
+               ".github/sbomguard.png", "paper/SBOMGuard-1.0.0.pdf")}
     binary.update({name.removeprefix("SBOMGuard/"): data for name, data in src.items()
                    if name.startswith("SBOMGuard/examples/")})
     binary["sbomguard.exe"] = exe.read_bytes()
@@ -122,6 +127,13 @@ def main():
             "--json"], cwd=tmp)
         if sorted(d["code"] for d in json.loads(demo)["findings"]) != ["SG008", "SG009"]:
             raise RuntimeError("Packaged demonstration failed")
+        for name, expected in (("merged", 0), ("redirected", 1)):
+            check = subprocess.run([Path(tmp) / "sbomguard.exe", "verify",
+                "examples/phase22/a.json", "examples/phase22/b.json",
+                f"examples/phase22/{name}.json", "--strict=graph", "--json"],
+                cwd=tmp, stdout=subprocess.PIPE)
+            if check.returncode != expected:
+                raise RuntimeError(f"Unexpected graph decision for {name}.json")
     sums = "".join(f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}\n" for p in (source_zip, win_zip))
     (args.output / "SHA256SUMS.txt").write_text(sums, encoding="ascii", newline="\n")
     print(sums)

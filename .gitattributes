@@ -17,3 +17,8 @@ crates/sbomguard-cli/src/report-head.html -text
 validation/phase15-plan.md -text
 validation/phase09_run.py -text
 paper/*.pdf binary
+
+# Preserve the exact Phase 25 scripts covered by the study lock.
+validation/phase25/* -text
+validation/phase25-*.json -text
+validation/phase25-plan.md -text

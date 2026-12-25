@@ -1,5 +1,7 @@
 //! Read CycloneDX 1.6 JSON and verify the declared graph of a two-input merge.
 mod context;
+mod copies;
+mod declarations;
 mod document;
 pub use context::MappingHint;
 mod graph;
@@ -31,6 +33,21 @@ pub enum Finding {
     Dangling {
         id: String,
         path: String,
+    },
+    DuplicateDeclaration {
+        id: String,
+        paths: Vec<String>,
+    },
+    ConflictingDeclaration {
+        id: String,
+        relation: report::Relation,
+        paths: Vec<String>,
+    },
+    RepeatedTarget {
+        id: String,
+        relation: report::Relation,
+        target: String,
+        paths: Vec<String>,
     },
     Missing(Package),
     Lost {
@@ -68,7 +85,10 @@ impl Finding {
     pub fn is_review(&self) -> bool {
         matches!(
             self,
-            Self::NewReach { .. } | Self::LostReach { .. } | Self::Ambiguous { .. }
+            Self::NewReach { .. }
+                | Self::LostReach { .. }
+                | Self::Ambiguous { .. }
+                | Self::ConflictingDeclaration { .. }
         )
     }
     pub fn code(&self) -> &'static str {
@@ -80,7 +100,10 @@ impl Finding {
             Self::Redirected { .. } => "SG005",
             Self::Added { .. } => "SG006",
             Self::Ambiguous { .. } => "SG007",
-            Self::ProvidesChanged { .. } => "SG011",
+            Self::DuplicateDeclaration { .. } => "SG010",
+            Self::ConflictingDeclaration { .. } => "SG011",
+            Self::RepeatedTarget { .. } => "SG012",
+            Self::ProvidesChanged { .. } => "SG013",
             Self::NewReach { .. } => "SG008",
             Self::LostReach { .. } => "SG009",
         }

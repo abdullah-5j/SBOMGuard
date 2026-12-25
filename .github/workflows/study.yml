@@ -14,3 +14,6 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -B validation/audit15.py
+      - run: python -B validation/audit23.py
+      - run: python -B validation/audit24.py
+      - run: python -B validation/audit25.py

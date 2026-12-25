@@ -1,11 +1,15 @@
 # Reproducing the research
 
+For the [final holdout](../docs/phase-25.md), run `python -B validation/audit25.py` with Python 3.11 or newer. [Audit and replay notes](phase25-replay.md) describe how to read the case ledger and the limits of reproduction.
+
 For the [RC7 paper](../paper/README.md), run `python -B validation/audit15.py` from the repository root with Python 3.11 or newer. This checks the published totals offline. See the [full replay instructions](phase15-replay.md) to regenerate the inputs and rerun the verifier.
 
 ## Choose a study
 
 | Study | Results | Reproduction |
 | --- | --- | --- |
+| 20,066 paired cases and npm qualifier investigation | [RC10](../docs/phase-24.md) | [Recount](audit24.py) · [Ledger](phase24-cases.csv) |
+| 250 new projects, 3,000 mutations and 1,800 merger outputs | [RC9](../docs/phase-23.md) | [Recount and methods](phase23-replay.md) |
 | Controlled mutations on 150 held-out projects | [RC7](../docs/phase-15.md) | [Audit and replay](phase15-replay.md) |
 | Isolated roots, RPM epochs and the [npm collision](../docs/sbomasm-namespace.md) | [RC6 and RC7](../docs/phase-14.md) | [Paired replay](phase14-replay.md) |
 | Cross-ecosystem detection and strict mode | [RC5 and RC6](../docs/phase-13.md) | [Holdout replay](phase13-replay.md) |

@@ -1,0 +1,3442 @@
+{
+  "controls": {
+    "n": 1560,
+    "scored": 1560,
+    "valid": 1560,
+    "verdicts": {
+      "Review": 891,
+      "Inconsistent": 669
+    },
+    "scopes": {
+      "scored": 1560
+    },
+    "events": {
+      "tp": 7254,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "outputs": {
+      "tp": 1200,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 360,
+      "fpr": 0.0
+    },
+    "default": {
+      "all": 669,
+      "changed": 669,
+      "negative": 0,
+      "unscored": 0
+    },
+    "strict": {
+      "all": 1560,
+      "changed": 1200,
+      "negative": 360,
+      "unscored": 0
+    },
+    "assignments": 477893,
+    "occurrences": 491127,
+    "wrong": 0,
+    "invalid": 0,
+    "unscored_flags": 0,
+    "findings": {
+      "SG007": 8548,
+      "SG009": 3066,
+      "SG003": 240,
+      "SG008": 4188,
+      "SG006": 96,
+      "SG004": 1151
+    },
+    "gain_expected": 4188,
+    "gain_hits": 4188,
+    "peers": 4188,
+    "unsupported": 0,
+    "missing": 240,
+    "missing_hits": 240,
+    "missing_extra": 0,
+    "missed_absent": 0,
+    "duplicates": 0,
+    "duplicate_hits": 0,
+    "duplicate_extra": 0,
+    "dangling": 0,
+    "dangling_hits": 0,
+    "dangling_extra": 0,
+    "attempts": 1560,
+    "scope_counts": {
+      "scored": 1560
+    },
+    "fully_detected": 1200,
+    "any_hit": 1200,
+    "missed_on_error": 0,
+    "changed": 1200,
+    "path_negative": 360,
+    "unique_pairs": 120,
+    "pairs_with_misses": 0,
+    "schema_valid_scored": 1560,
+    "graph": {
+      "all": 1320,
+      "changed": 1200,
+      "negative": 120,
+      "unscored": 0
+    },
+    "assembly": {
+      "all": 1320,
+      "changed": 1200,
+      "negative": 120,
+      "unscored": 0
+    },
+    "cli": 156,
+    "context_selections": 48,
+    "root_checks": 6097,
+    "wrong_roots": 0,
+    "disputed_commits": 0,
+    "disputed_wrong": 0,
+    "struct_tp": 0,
+    "struct_fp": 0,
+    "struct_fn": 0,
+    "real_committed": 0,
+    "real_checkable": 0,
+    "real_conflicts": 0
+  },
+  "mutations": {
+    "n": 1200,
+    "scored": 1200,
+    "valid": 1200,
+    "verdicts": {
+      "Review": 531,
+      "Inconsistent": 669
+    },
+    "scopes": {
+      "scored": 1200
+    },
+    "events": {
+      "tp": 7254,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "outputs": {
+      "tp": 1200,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 0,
+      "fpr": null
+    },
+    "default": {
+      "all": 669,
+      "changed": 669,
+      "negative": 0,
+      "unscored": 0
+    },
+    "strict": {
+      "all": 1200,
+      "changed": 1200,
+      "negative": 0,
+      "unscored": 0
+    },
+    "assignments": 367650,
+    "occurrences": 377790,
+    "wrong": 0,
+    "invalid": 0,
+    "unscored_flags": 0,
+    "findings": {
+      "SG007": 6480,
+      "SG009": 3066,
+      "SG003": 240,
+      "SG008": 4188,
+      "SG006": 96,
+      "SG004": 1151
+    },
+    "gain_expected": 4188,
+    "gain_hits": 4188,
+    "peers": 4188,
+    "unsupported": 0,
+    "missing": 240,
+    "missing_hits": 240,
+    "missing_extra": 0,
+    "missed_absent": 0,
+    "duplicates": 0,
+    "duplicate_hits": 0,
+    "duplicate_extra": 0,
+    "dangling": 0,
+    "dangling_hits": 0,
+    "dangling_extra": 0,
+    "attempts": 1200,
+    "scope_counts": {
+      "scored": 1200
+    },
+    "fully_detected": 1200,
+    "any_hit": 1200,
+    "missed_on_error": 0,
+    "changed": 1200,
+    "path_negative": 0,
+    "unique_pairs": 120,
+    "pairs_with_misses": 0,
+    "schema_valid_scored": 1200,
+    "graph": {
+      "all": 1200,
+      "changed": 1200,
+      "negative": 0,
+      "unscored": 0
+    },
+    "assembly": {
+      "all": 1200,
+      "changed": 1200,
+      "negative": 0,
+      "unscored": 0
+    },
+    "cli": 120,
+    "context_selections": 40,
+    "root_checks": 4767,
+    "wrong_roots": 0,
+    "disputed_commits": 0,
+    "disputed_wrong": 0,
+    "struct_tp": 0,
+    "struct_fp": 0,
+    "struct_fn": 0,
+    "real_committed": 0,
+    "real_checkable": 0,
+    "real_conflicts": 0
+  },
+  "real": {
+    "n": 720,
+    "scored": 720,
+    "valid": 720,
+    "verdicts": {
+      "Review": 700,
+      "Inconsistent": 20
+    },
+    "scopes": {
+      "scored": 720
+    },
+    "events": {
+      "tp": 26,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "outputs": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 700,
+      "fpr": 0.0
+    },
+    "default": {
+      "all": 20,
+      "changed": 20,
+      "negative": 0,
+      "unscored": 0
+    },
+    "strict": {
+      "all": 720,
+      "changed": 20,
+      "negative": 700,
+      "unscored": 0
+    },
+    "assignments": 0,
+    "occurrences": 0,
+    "wrong": 0,
+    "invalid": 0,
+    "unscored_flags": 0,
+    "findings": {
+      "SG007": 3904,
+      "SG003": 26,
+      "SG005": 38,
+      "SG009": 26,
+      "SG004": 64,
+      "SG006": 64
+    },
+    "gain_expected": 0,
+    "gain_hits": 0,
+    "peers": 0,
+    "unsupported": 0,
+    "missing": 26,
+    "missing_hits": 26,
+    "missing_extra": 0,
+    "missed_absent": 0,
+    "duplicates": 0,
+    "duplicate_hits": 0,
+    "duplicate_extra": 0,
+    "dangling": 0,
+    "dangling_hits": 0,
+    "dangling_extra": 0,
+    "attempts": 720,
+    "scope_counts": {
+      "scored": 720
+    },
+    "fully_detected": 20,
+    "any_hit": 20,
+    "missed_on_error": 0,
+    "changed": 20,
+    "path_negative": 700,
+    "unique_pairs": 120,
+    "pairs_with_misses": 0,
+    "schema_valid_scored": 720,
+    "graph": {
+      "all": 718,
+      "changed": 20,
+      "negative": 698,
+      "unscored": 0
+    },
+    "assembly": {
+      "all": 322,
+      "changed": 20,
+      "negative": 302,
+      "unscored": 0
+    },
+    "cli": 72,
+    "context_selections": 8,
+    "root_checks": 2628,
+    "wrong_roots": 0,
+    "disputed_commits": 0,
+    "disputed_wrong": 0,
+    "struct_tp": 0,
+    "struct_fp": 0,
+    "struct_fn": 0,
+    "real_committed": 220692,
+    "real_checkable": 220692,
+    "real_conflicts": 0
+  },
+  "modes": {
+    "asm-flat": {
+      "n": 120,
+      "scored": 120,
+      "valid": 120,
+      "verdicts": {
+        "Review": 110,
+        "Inconsistent": 10
+      },
+      "scopes": {
+        "scored": 120
+      },
+      "events": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 110,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 10,
+        "changed": 10,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 120,
+        "changed": 10,
+        "negative": 110,
+        "unscored": 0
+      },
+      "assignments": 0,
+      "occurrences": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 652,
+        "SG003": 13,
+        "SG005": 19,
+        "SG009": 13,
+        "SG004": 32,
+        "SG006": 32
+      },
+      "gain_expected": 0,
+      "gain_hits": 0,
+      "peers": 0,
+      "unsupported": 0,
+      "missing": 13,
+      "missing_hits": 13,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 120,
+      "scope_counts": {
+        "scored": 120
+      },
+      "fully_detected": 10,
+      "any_hit": 10,
+      "missed_on_error": 0,
+      "changed": 10,
+      "path_negative": 110,
+      "unique_pairs": 120,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 120,
+      "graph": {
+        "all": 120,
+        "changed": 10,
+        "negative": 110,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 41,
+        "changed": 10,
+        "negative": 31,
+        "unscored": 0
+      },
+      "cli": 12,
+      "context_selections": 0,
+      "root_checks": 441,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 36772,
+      "real_checkable": 36772,
+      "real_conflicts": 0
+    },
+    "asm-hier": {
+      "n": 120,
+      "scored": 120,
+      "valid": 120,
+      "verdicts": {
+        "Review": 110,
+        "Inconsistent": 10
+      },
+      "scopes": {
+        "scored": 120
+      },
+      "events": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 110,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 10,
+        "changed": 10,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 120,
+        "changed": 10,
+        "negative": 110,
+        "unscored": 0
+      },
+      "assignments": 0,
+      "occurrences": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 652,
+        "SG003": 13,
+        "SG005": 19,
+        "SG009": 13,
+        "SG004": 32,
+        "SG006": 32
+      },
+      "gain_expected": 0,
+      "gain_hits": 0,
+      "peers": 0,
+      "unsupported": 0,
+      "missing": 13,
+      "missing_hits": 13,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 120,
+      "scope_counts": {
+        "scored": 120
+      },
+      "fully_detected": 10,
+      "any_hit": 10,
+      "missed_on_error": 0,
+      "changed": 10,
+      "path_negative": 110,
+      "unique_pairs": 120,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 120,
+      "graph": {
+        "all": 120,
+        "changed": 10,
+        "negative": 110,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 41,
+        "changed": 10,
+        "negative": 31,
+        "unscored": 0
+      },
+      "cli": 12,
+      "context_selections": 0,
+      "root_checks": 441,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 36772,
+      "real_checkable": 36772,
+      "real_conflicts": 0
+    },
+    "cdx-flat": {
+      "n": 120,
+      "scored": 120,
+      "valid": 120,
+      "verdicts": {
+        "Review": 120
+      },
+      "scopes": {
+        "scored": 120
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null
+      },
+      "outputs": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "tn": 120,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 0,
+        "changed": 0,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 120,
+        "changed": 0,
+        "negative": 120,
+        "unscored": 0
+      },
+      "assignments": 0,
+      "occurrences": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 652
+      },
+      "gain_expected": 0,
+      "gain_hits": 0,
+      "peers": 0,
+      "unsupported": 0,
+      "missing": 0,
+      "missing_hits": 0,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 120,
+      "scope_counts": {
+        "scored": 120
+      },
+      "fully_detected": 0,
+      "any_hit": 0,
+      "missed_on_error": 0,
+      "changed": 0,
+      "path_negative": 120,
+      "unique_pairs": 120,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 120,
+      "graph": {
+        "all": 120,
+        "changed": 0,
+        "negative": 120,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 0,
+        "changed": 0,
+        "negative": 0,
+        "unscored": 0
+      },
+      "cli": 12,
+      "context_selections": 0,
+      "root_checks": 441,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 36785,
+      "real_checkable": 36785,
+      "real_conflicts": 0
+    },
+    "cdx-hier": {
+      "n": 120,
+      "scored": 120,
+      "valid": 120,
+      "verdicts": {
+        "Review": 120
+      },
+      "scopes": {
+        "scored": 120
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null
+      },
+      "outputs": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "tn": 120,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 0,
+        "changed": 0,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 120,
+        "changed": 0,
+        "negative": 120,
+        "unscored": 0
+      },
+      "assignments": 0,
+      "occurrences": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 652
+      },
+      "gain_expected": 0,
+      "gain_hits": 0,
+      "peers": 0,
+      "unsupported": 0,
+      "missing": 0,
+      "missing_hits": 0,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 120,
+      "scope_counts": {
+        "scored": 120
+      },
+      "fully_detected": 0,
+      "any_hit": 0,
+      "missed_on_error": 0,
+      "changed": 0,
+      "path_negative": 120,
+      "unique_pairs": 120,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 120,
+      "graph": {
+        "all": 118,
+        "changed": 0,
+        "negative": 118,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 0,
+        "changed": 0,
+        "negative": 0,
+        "unscored": 0
+      },
+      "cli": 12,
+      "context_selections": 0,
+      "root_checks": 441,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 36785,
+      "real_checkable": 36785,
+      "real_conflicts": 0
+    },
+    "clean": {
+      "n": 120,
+      "scored": 120,
+      "valid": 120,
+      "verdicts": {
+        "Review": 120
+      },
+      "scopes": {
+        "scored": 120
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null
+      },
+      "outputs": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "tn": 120,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 0,
+        "changed": 0,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 120,
+        "changed": 0,
+        "negative": 120,
+        "unscored": 0
+      },
+      "assignments": 36789,
+      "occurrences": 37779,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 648
+      },
+      "gain_expected": 0,
+      "gain_hits": 0,
+      "peers": 0,
+      "unsupported": 0,
+      "missing": 0,
+      "missing_hits": 0,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 120,
+      "scope_counts": {
+        "scored": 120
+      },
+      "fully_detected": 0,
+      "any_hit": 0,
+      "missed_on_error": 0,
+      "changed": 0,
+      "path_negative": 120,
+      "unique_pairs": 120,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 120,
+      "graph": {
+        "all": 0,
+        "changed": 0,
+        "negative": 0,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 0,
+        "changed": 0,
+        "negative": 0,
+        "unscored": 0
+      },
+      "cli": 12,
+      "context_selections": 4,
+      "root_checks": 437,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 0,
+      "real_checkable": 0,
+      "real_conflicts": 0
+    },
+    "combined": {
+      "n": 360,
+      "scored": 360,
+      "valid": 360,
+      "verdicts": {
+        "Review": 121,
+        "Inconsistent": 239
+      },
+      "scopes": {
+        "scored": 360
+      },
+      "events": {
+        "tp": 3095,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 360,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 0,
+        "fpr": null
+      },
+      "default": {
+        "all": 239,
+        "changed": 239,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 360,
+        "changed": 360,
+        "negative": 0,
+        "unscored": 0
+      },
+      "assignments": 110367,
+      "occurrences": 113337,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 1944,
+        "SG009": 1006,
+        "SG008": 2089,
+        "SG006": 48,
+        "SG004": 368
+      },
+      "gain_expected": 2089,
+      "gain_hits": 2089,
+      "peers": 2089,
+      "unsupported": 0,
+      "missing": 0,
+      "missing_hits": 0,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 360,
+      "scope_counts": {
+        "scored": 360
+      },
+      "fully_detected": 360,
+      "any_hit": 360,
+      "missed_on_error": 0,
+      "changed": 360,
+      "path_negative": 0,
+      "unique_pairs": 120,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 360,
+      "graph": {
+        "all": 360,
+        "changed": 360,
+        "negative": 0,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 360,
+        "changed": 360,
+        "negative": 0,
+        "unscored": 0
+      },
+      "cli": 36,
+      "context_selections": 12,
+      "root_checks": 1504,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 0,
+      "real_checkable": 0,
+      "real_conflicts": 0
+    },
+    "duplicate": {
+      "n": 120,
+      "scored": 120,
+      "valid": 120,
+      "verdicts": {
+        "Review": 120
+      },
+      "scopes": {
+        "scored": 120
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null
+      },
+      "outputs": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "tn": 120,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 0,
+        "changed": 0,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 120,
+        "changed": 0,
+        "negative": 120,
+        "unscored": 0
+      },
+      "assignments": 36669,
+      "occurrences": 37779,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 768
+      },
+      "gain_expected": 0,
+      "gain_hits": 0,
+      "peers": 0,
+      "unsupported": 0,
+      "missing": 0,
+      "missing_hits": 0,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 120,
+      "scope_counts": {
+        "scored": 120
+      },
+      "fully_detected": 0,
+      "any_hit": 0,
+      "missed_on_error": 0,
+      "changed": 0,
+      "path_negative": 120,
+      "unique_pairs": 120,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 120,
+      "graph": {
+        "all": 120,
+        "changed": 0,
+        "negative": 120,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 120,
+        "changed": 0,
+        "negative": 120,
+        "unscored": 0
+      },
+      "cli": 12,
+      "context_selections": 4,
+      "root_checks": 452,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 0,
+      "real_checkable": 0,
+      "real_conflicts": 0
+    },
+    "ev-flat": {
+      "n": 120,
+      "scored": 120,
+      "valid": 120,
+      "verdicts": {
+        "Review": 120
+      },
+      "scopes": {
+        "scored": 120
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null
+      },
+      "outputs": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "tn": 120,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 0,
+        "changed": 0,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 120,
+        "changed": 0,
+        "negative": 120,
+        "unscored": 0
+      },
+      "assignments": 0,
+      "occurrences": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 648
+      },
+      "gain_expected": 0,
+      "gain_hits": 0,
+      "peers": 0,
+      "unsupported": 0,
+      "missing": 0,
+      "missing_hits": 0,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 120,
+      "scope_counts": {
+        "scored": 120
+      },
+      "fully_detected": 0,
+      "any_hit": 0,
+      "missed_on_error": 0,
+      "changed": 0,
+      "path_negative": 120,
+      "unique_pairs": 120,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 120,
+      "graph": {
+        "all": 120,
+        "changed": 0,
+        "negative": 120,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 120,
+        "changed": 0,
+        "negative": 120,
+        "unscored": 0
+      },
+      "cli": 12,
+      "context_selections": 4,
+      "root_checks": 432,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 36789,
+      "real_checkable": 36789,
+      "real_conflicts": 0
+    },
+    "ev-hier": {
+      "n": 120,
+      "scored": 120,
+      "valid": 120,
+      "verdicts": {
+        "Review": 120
+      },
+      "scopes": {
+        "scored": 120
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null
+      },
+      "outputs": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "tn": 120,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 0,
+        "changed": 0,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 120,
+        "changed": 0,
+        "negative": 120,
+        "unscored": 0
+      },
+      "assignments": 0,
+      "occurrences": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 648
+      },
+      "gain_expected": 0,
+      "gain_hits": 0,
+      "peers": 0,
+      "unsupported": 0,
+      "missing": 0,
+      "missing_hits": 0,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 120,
+      "scope_counts": {
+        "scored": 120
+      },
+      "fully_detected": 0,
+      "any_hit": 0,
+      "missed_on_error": 0,
+      "changed": 0,
+      "path_negative": 120,
+      "unique_pairs": 120,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 120,
+      "graph": {
+        "all": 120,
+        "changed": 0,
+        "negative": 120,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 120,
+        "changed": 0,
+        "negative": 120,
+        "unscored": 0
+      },
+      "cli": 12,
+      "context_selections": 4,
+      "root_checks": 432,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 36789,
+      "real_checkable": 36789,
+      "real_conflicts": 0
+    },
+    "gain": {
+      "n": 360,
+      "scored": 360,
+      "valid": 360,
+      "verdicts": {
+        "Review": 312,
+        "Inconsistent": 48
+      },
+      "scopes": {
+        "scored": 360
+      },
+      "events": {
+        "tp": 2099,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 360,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 0,
+        "fpr": null
+      },
+      "default": {
+        "all": 48,
+        "changed": 48,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 360,
+        "changed": 360,
+        "negative": 0,
+        "unscored": 0
+      },
+      "assignments": 110367,
+      "occurrences": 113337,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 1944,
+        "SG008": 2099,
+        "SG006": 48
+      },
+      "gain_expected": 2099,
+      "gain_hits": 2099,
+      "peers": 2099,
+      "unsupported": 0,
+      "missing": 0,
+      "missing_hits": 0,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 360,
+      "scope_counts": {
+        "scored": 360
+      },
+      "fully_detected": 360,
+      "any_hit": 360,
+      "missed_on_error": 0,
+      "changed": 360,
+      "path_negative": 0,
+      "unique_pairs": 120,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 360,
+      "graph": {
+        "all": 360,
+        "changed": 360,
+        "negative": 0,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 360,
+        "changed": 360,
+        "negative": 0,
+        "unscored": 0
+      },
+      "cli": 36,
+      "context_selections": 12,
+      "root_checks": 1455,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 0,
+      "real_checkable": 0,
+      "real_conflicts": 0
+    },
+    "loss": {
+      "n": 240,
+      "scored": 240,
+      "valid": 240,
+      "verdicts": {
+        "Review": 98,
+        "Inconsistent": 142
+      },
+      "scopes": {
+        "scored": 240
+      },
+      "events": {
+        "tp": 1030,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 240,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 0,
+        "fpr": null
+      },
+      "default": {
+        "all": 142,
+        "changed": 142,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 240,
+        "changed": 240,
+        "negative": 0,
+        "unscored": 0
+      },
+      "assignments": 73578,
+      "occurrences": 75558,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 1296,
+        "SG009": 1030,
+        "SG004": 269
+      },
+      "gain_expected": 0,
+      "gain_hits": 0,
+      "peers": 0,
+      "unsupported": 0,
+      "missing": 0,
+      "missing_hits": 0,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 240,
+      "scope_counts": {
+        "scored": 240
+      },
+      "fully_detected": 240,
+      "any_hit": 240,
+      "missed_on_error": 0,
+      "changed": 240,
+      "path_negative": 0,
+      "unique_pairs": 120,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 240,
+      "graph": {
+        "all": 240,
+        "changed": 240,
+        "negative": 0,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 240,
+        "changed": 240,
+        "negative": 0,
+        "unscored": 0
+      },
+      "cli": 24,
+      "context_selections": 8,
+      "root_checks": 904,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 0,
+      "real_checkable": 0,
+      "real_conflicts": 0
+    },
+    "removal": {
+      "n": 240,
+      "scored": 240,
+      "valid": 240,
+      "verdicts": {
+        "Inconsistent": 240
+      },
+      "scopes": {
+        "scored": 240
+      },
+      "events": {
+        "tp": 1030,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 240,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 0,
+        "fpr": null
+      },
+      "default": {
+        "all": 240,
+        "changed": 240,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 240,
+        "changed": 240,
+        "negative": 0,
+        "unscored": 0
+      },
+      "assignments": 73338,
+      "occurrences": 75558,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 1296,
+        "SG003": 240,
+        "SG009": 1030,
+        "SG004": 514
+      },
+      "gain_expected": 0,
+      "gain_hits": 0,
+      "peers": 0,
+      "unsupported": 0,
+      "missing": 240,
+      "missing_hits": 240,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 240,
+      "scope_counts": {
+        "scored": 240
+      },
+      "fully_detected": 240,
+      "any_hit": 240,
+      "missed_on_error": 0,
+      "changed": 240,
+      "path_negative": 0,
+      "unique_pairs": 120,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 240,
+      "graph": {
+        "all": 240,
+        "changed": 240,
+        "negative": 0,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 240,
+        "changed": 240,
+        "negative": 0,
+        "unscored": 0
+      },
+      "cli": 24,
+      "context_selections": 8,
+      "root_checks": 904,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 0,
+      "real_checkable": 0,
+      "real_conflicts": 0
+    },
+    "wrapper": {
+      "n": 120,
+      "scored": 120,
+      "valid": 120,
+      "verdicts": {
+        "Review": 120
+      },
+      "scopes": {
+        "scored": 120
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null
+      },
+      "outputs": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "tn": 120,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 0,
+        "changed": 0,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 120,
+        "changed": 0,
+        "negative": 120,
+        "unscored": 0
+      },
+      "assignments": 36785,
+      "occurrences": 37779,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 652
+      },
+      "gain_expected": 0,
+      "gain_hits": 0,
+      "peers": 0,
+      "unsupported": 0,
+      "missing": 0,
+      "missing_hits": 0,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 120,
+      "scope_counts": {
+        "scored": 120
+      },
+      "fully_detected": 0,
+      "any_hit": 0,
+      "missed_on_error": 0,
+      "changed": 0,
+      "path_negative": 120,
+      "unique_pairs": 120,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 120,
+      "graph": {
+        "all": 0,
+        "changed": 0,
+        "negative": 0,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 0,
+        "changed": 0,
+        "negative": 0,
+        "unscored": 0
+      },
+      "cli": 12,
+      "context_selections": 0,
+      "root_checks": 441,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 0,
+      "real_checkable": 0,
+      "real_conflicts": 0
+    }
+  },
+  "generators": {
+    "cyclonedx-npm + syft": {
+      "n": 26,
+      "scored": 26,
+      "valid": 26,
+      "verdicts": {
+        "Review": 12,
+        "Inconsistent": 14
+      },
+      "scopes": {
+        "scored": 26
+      },
+      "events": {
+        "tp": 39,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 6,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 14,
+        "changed": 14,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 26,
+        "changed": 20,
+        "negative": 6,
+        "unscored": 0
+      },
+      "assignments": 9653,
+      "occurrences": 9685,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 28,
+        "SG004": 17,
+        "SG009": 15,
+        "SG003": 4,
+        "SG008": 24
+      },
+      "gain_expected": 24,
+      "gain_hits": 24,
+      "peers": 24,
+      "unsupported": 0,
+      "missing": 4,
+      "missing_hits": 4,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 26,
+      "scope_counts": {
+        "scored": 26
+      },
+      "fully_detected": 20,
+      "any_hit": 20,
+      "missed_on_error": 0,
+      "changed": 20,
+      "path_negative": 6,
+      "unique_pairs": 2,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 26,
+      "graph": {
+        "all": 22,
+        "changed": 20,
+        "negative": 2,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 22,
+        "changed": 20,
+        "negative": 2,
+        "unscored": 0
+      },
+      "cli": 0,
+      "context_selections": 0,
+      "root_checks": 82,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 0,
+      "real_checkable": 0,
+      "real_conflicts": 0
+    },
+    "cyclonedx-npm + trivy": {
+      "n": 507,
+      "scored": 507,
+      "valid": 507,
+      "verdicts": {
+        "Review": 210,
+        "Inconsistent": 297
+      },
+      "scopes": {
+        "scored": 507
+      },
+      "events": {
+        "tp": 2467,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 390,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 117,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 297,
+        "changed": 297,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 507,
+        "changed": 390,
+        "negative": 117,
+        "unscored": 0
+      },
+      "assignments": 186611,
+      "occurrences": 195026,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 3891,
+        "SG009": 1032,
+        "SG003": 78,
+        "SG006": 96,
+        "SG008": 1435,
+        "SG004": 421
+      },
+      "gain_expected": 1435,
+      "gain_hits": 1435,
+      "peers": 1435,
+      "unsupported": 0,
+      "missing": 78,
+      "missing_hits": 78,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 507,
+      "scope_counts": {
+        "scored": 507
+      },
+      "fully_detected": 390,
+      "any_hit": 390,
+      "missed_on_error": 0,
+      "changed": 390,
+      "path_negative": 117,
+      "unique_pairs": 39,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 507,
+      "graph": {
+        "all": 429,
+        "changed": 390,
+        "negative": 39,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 429,
+        "changed": 390,
+        "negative": 39,
+        "unscored": 0
+      },
+      "cli": 104,
+      "context_selections": 48,
+      "root_checks": 2285,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 0,
+      "real_checkable": 0,
+      "real_conflicts": 0
+    },
+    "syft + trivy": {
+      "n": 351,
+      "scored": 351,
+      "valid": 351,
+      "verdicts": {
+        "Review": 252,
+        "Inconsistent": 99
+      },
+      "scopes": {
+        "scored": 351
+      },
+      "events": {
+        "tp": 1048,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 270,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 81,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 99,
+        "changed": 99,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 351,
+        "changed": 270,
+        "negative": 81,
+        "unscored": 0
+      },
+      "assignments": 105622,
+      "occurrences": 107003,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 1327,
+        "SG009": 496,
+        "SG003": 54,
+        "SG008": 552,
+        "SG004": 141
+      },
+      "gain_expected": 552,
+      "gain_hits": 552,
+      "peers": 552,
+      "unsupported": 0,
+      "missing": 54,
+      "missing_hits": 54,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 351,
+      "scope_counts": {
+        "scored": 351
+      },
+      "fully_detected": 270,
+      "any_hit": 270,
+      "missed_on_error": 0,
+      "changed": 270,
+      "path_negative": 81,
+      "unique_pairs": 27,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 351,
+      "graph": {
+        "all": 297,
+        "changed": 270,
+        "negative": 27,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 297,
+        "changed": 270,
+        "negative": 27,
+        "unscored": 0
+      },
+      "cli": 52,
+      "context_selections": 0,
+      "root_checks": 1026,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 0,
+      "real_checkable": 0,
+      "real_conflicts": 0
+    },
+    "trivy + trivy": {
+      "n": 676,
+      "scored": 676,
+      "valid": 676,
+      "verdicts": {
+        "Review": 417,
+        "Inconsistent": 259
+      },
+      "scopes": {
+        "scored": 676
+      },
+      "events": {
+        "tp": 3700,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 520,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 156,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 259,
+        "changed": 259,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 676,
+        "changed": 520,
+        "negative": 156,
+        "unscored": 0
+      },
+      "assignments": 176007,
+      "occurrences": 179413,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 3302,
+        "SG009": 1523,
+        "SG003": 104,
+        "SG008": 2177,
+        "SG004": 572
+      },
+      "gain_expected": 2177,
+      "gain_hits": 2177,
+      "peers": 2177,
+      "unsupported": 0,
+      "missing": 104,
+      "missing_hits": 104,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 676,
+      "scope_counts": {
+        "scored": 676
+      },
+      "fully_detected": 520,
+      "any_hit": 520,
+      "missed_on_error": 0,
+      "changed": 520,
+      "path_negative": 156,
+      "unique_pairs": 52,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 676,
+      "graph": {
+        "all": 572,
+        "changed": 520,
+        "negative": 52,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 572,
+        "changed": 520,
+        "negative": 52,
+        "unscored": 0
+      },
+      "cli": 0,
+      "context_selections": 0,
+      "root_checks": 2704,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 0,
+      "real_checkable": 0,
+      "real_conflicts": 0
+    }
+  },
+  "ecosystems": {
+    "go + npm": {
+      "n": 234,
+      "scored": 234,
+      "valid": 234,
+      "verdicts": {
+        "Review": 108,
+        "Inconsistent": 126
+      },
+      "scopes": {
+        "scored": 234
+      },
+      "events": {
+        "tp": 1293,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 180,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 54,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 126,
+        "changed": 126,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 234,
+        "changed": 180,
+        "negative": 54,
+        "unscored": 0
+      },
+      "assignments": 56884,
+      "occurrences": 59969,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 1632,
+        "SG009": 637,
+        "SG003": 36,
+        "SG006": 48,
+        "SG008": 656,
+        "SG004": 103
+      },
+      "gain_expected": 656,
+      "gain_hits": 656,
+      "peers": 656,
+      "unsupported": 0,
+      "missing": 36,
+      "missing_hits": 36,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 234,
+      "scope_counts": {
+        "scored": 234
+      },
+      "fully_detected": 180,
+      "any_hit": 180,
+      "missed_on_error": 0,
+      "changed": 180,
+      "path_negative": 54,
+      "unique_pairs": 18,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 234,
+      "graph": {
+        "all": 198,
+        "changed": 180,
+        "negative": 18,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 198,
+        "changed": 180,
+        "negative": 18,
+        "unscored": 0
+      },
+      "cli": 0,
+      "context_selections": 24,
+      "root_checks": 1024,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 0,
+      "real_checkable": 0,
+      "real_conflicts": 0
+    },
+    "go + python": {
+      "n": 286,
+      "scored": 286,
+      "valid": 286,
+      "verdicts": {
+        "Review": 200,
+        "Inconsistent": 86
+      },
+      "scopes": {
+        "scored": 286
+      },
+      "events": {
+        "tp": 425,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 220,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 66,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 86,
+        "changed": 86,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 286,
+        "changed": 220,
+        "negative": 66,
+        "unscored": 0
+      },
+      "assignments": 43146,
+      "occurrences": 44564,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 1374,
+        "SG009": 175,
+        "SG003": 44,
+        "SG008": 250,
+        "SG004": 153
+      },
+      "gain_expected": 250,
+      "gain_hits": 250,
+      "peers": 250,
+      "unsupported": 0,
+      "missing": 44,
+      "missing_hits": 44,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 286,
+      "scope_counts": {
+        "scored": 286
+      },
+      "fully_detected": 220,
+      "any_hit": 220,
+      "missed_on_error": 0,
+      "changed": 220,
+      "path_negative": 66,
+      "unique_pairs": 22,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 286,
+      "graph": {
+        "all": 242,
+        "changed": 220,
+        "negative": 22,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 242,
+        "changed": 220,
+        "negative": 22,
+        "unscored": 0
+      },
+      "cli": 52,
+      "context_selections": 0,
+      "root_checks": 1032,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 0,
+      "real_checkable": 0,
+      "real_conflicts": 0
+    },
+    "go + rust": {
+      "n": 455,
+      "scored": 455,
+      "valid": 455,
+      "verdicts": {
+        "Review": 332,
+        "Inconsistent": 123
+      },
+      "scopes": {
+        "scored": 455
+      },
+      "events": {
+        "tp": 1023,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 350,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 105,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 123,
+        "changed": 123,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 455,
+        "changed": 350,
+        "negative": 105,
+        "unscored": 0
+      },
+      "assignments": 149122,
+      "occurrences": 151359,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 2167,
+        "SG009": 422,
+        "SG003": 70,
+        "SG008": 601,
+        "SG004": 132
+      },
+      "gain_expected": 601,
+      "gain_hits": 601,
+      "peers": 601,
+      "unsupported": 0,
+      "missing": 70,
+      "missing_hits": 70,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 455,
+      "scope_counts": {
+        "scored": 455
+      },
+      "fully_detected": 350,
+      "any_hit": 350,
+      "missed_on_error": 0,
+      "changed": 350,
+      "path_negative": 105,
+      "unique_pairs": 35,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 455,
+      "graph": {
+        "all": 385,
+        "changed": 350,
+        "negative": 35,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 385,
+        "changed": 350,
+        "negative": 35,
+        "unscored": 0
+      },
+      "cli": 0,
+      "context_selections": 0,
+      "root_checks": 1666,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 0,
+      "real_checkable": 0,
+      "real_conflicts": 0
+    },
+    "npm + python": {
+      "n": 143,
+      "scored": 143,
+      "valid": 143,
+      "verdicts": {
+        "Review": 54,
+        "Inconsistent": 89
+      },
+      "scopes": {
+        "scored": 143
+      },
+      "events": {
+        "tp": 351,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 110,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 33,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 89,
+        "changed": 89,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 143,
+        "changed": 110,
+        "negative": 33,
+        "unscored": 0
+      },
+      "assignments": 62874,
+      "occurrences": 66378,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 1376,
+        "SG004": 124,
+        "SG009": 181,
+        "SG003": 22,
+        "SG006": 24,
+        "SG008": 170
+      },
+      "gain_expected": 170,
+      "gain_hits": 170,
+      "peers": 170,
+      "unsupported": 0,
+      "missing": 22,
+      "missing_hits": 22,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 143,
+      "scope_counts": {
+        "scored": 143
+      },
+      "fully_detected": 110,
+      "any_hit": 110,
+      "missed_on_error": 0,
+      "changed": 110,
+      "path_negative": 33,
+      "unique_pairs": 11,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 143,
+      "graph": {
+        "all": 121,
+        "changed": 110,
+        "negative": 11,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 121,
+        "changed": 110,
+        "negative": 11,
+        "unscored": 0
+      },
+      "cli": 0,
+      "context_selections": 0,
+      "root_checks": 647,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 0,
+      "real_checkable": 0,
+      "real_conflicts": 0
+    },
+    "npm + rust": {
+      "n": 156,
+      "scored": 156,
+      "valid": 156,
+      "verdicts": {
+        "Review": 60,
+        "Inconsistent": 96
+      },
+      "scopes": {
+        "scored": 156
+      },
+      "events": {
+        "tp": 862,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 120,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 36,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 96,
+        "changed": 96,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 156,
+        "changed": 120,
+        "negative": 36,
+        "unscored": 0
+      },
+      "assignments": 76506,
+      "occurrences": 78364,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 911,
+        "SG004": 211,
+        "SG009": 229,
+        "SG003": 24,
+        "SG008": 633,
+        "SG006": 24
+      },
+      "gain_expected": 633,
+      "gain_hits": 633,
+      "peers": 633,
+      "unsupported": 0,
+      "missing": 24,
+      "missing_hits": 24,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 156,
+      "scope_counts": {
+        "scored": 156
+      },
+      "fully_detected": 120,
+      "any_hit": 120,
+      "missed_on_error": 0,
+      "changed": 120,
+      "path_negative": 36,
+      "unique_pairs": 12,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 156,
+      "graph": {
+        "all": 132,
+        "changed": 120,
+        "negative": 12,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 132,
+        "changed": 120,
+        "negative": 12,
+        "unscored": 0
+      },
+      "cli": 104,
+      "context_selections": 24,
+      "root_checks": 696,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 0,
+      "real_checkable": 0,
+      "real_conflicts": 0
+    },
+    "python + rust": {
+      "n": 286,
+      "scored": 286,
+      "valid": 286,
+      "verdicts": {
+        "Review": 137,
+        "Inconsistent": 149
+      },
+      "scopes": {
+        "scored": 286
+      },
+      "events": {
+        "tp": 3300,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 220,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 66,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 149,
+        "changed": 149,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 286,
+        "changed": 220,
+        "negative": 66,
+        "unscored": 0
+      },
+      "assignments": 89361,
+      "occurrences": 90493,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 1088,
+        "SG004": 428,
+        "SG009": 1422,
+        "SG003": 44,
+        "SG008": 1878
+      },
+      "gain_expected": 1878,
+      "gain_hits": 1878,
+      "peers": 1878,
+      "unsupported": 0,
+      "missing": 44,
+      "missing_hits": 44,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 286,
+      "scope_counts": {
+        "scored": 286
+      },
+      "fully_detected": 220,
+      "any_hit": 220,
+      "missed_on_error": 0,
+      "changed": 220,
+      "path_negative": 66,
+      "unique_pairs": 22,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 286,
+      "graph": {
+        "all": 242,
+        "changed": 220,
+        "negative": 22,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 242,
+        "changed": 220,
+        "negative": 22,
+        "unscored": 0
+      },
+      "cli": 0,
+      "context_selections": 0,
+      "root_checks": 1032,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 0,
+      "real_checkable": 0,
+      "real_conflicts": 0
+    }
+  },
+  "real_eco": {
+    "go + npm": {
+      "n": 108,
+      "scored": 108,
+      "valid": 108,
+      "verdicts": {
+        "Review": 104,
+        "Inconsistent": 4
+      },
+      "scopes": {
+        "scored": 108
+      },
+      "events": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 104,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 4,
+        "changed": 4,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 108,
+        "changed": 4,
+        "negative": 104,
+        "unscored": 0
+      },
+      "assignments": 0,
+      "occurrences": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 752,
+        "SG003": 6,
+        "SG005": 10,
+        "SG009": 6
+      },
+      "gain_expected": 0,
+      "gain_hits": 0,
+      "peers": 0,
+      "unsupported": 0,
+      "missing": 6,
+      "missing_hits": 6,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 108,
+      "scope_counts": {
+        "scored": 108
+      },
+      "fully_detected": 4,
+      "any_hit": 4,
+      "missed_on_error": 0,
+      "changed": 4,
+      "path_negative": 104,
+      "unique_pairs": 18,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 108,
+      "graph": {
+        "all": 108,
+        "changed": 4,
+        "negative": 104,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 72,
+        "changed": 4,
+        "negative": 68,
+        "unscored": 0
+      },
+      "cli": 0,
+      "context_selections": 4,
+      "root_checks": 464,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 26266,
+      "real_checkable": 26266,
+      "real_conflicts": 0
+    },
+    "go + python": {
+      "n": 132,
+      "scored": 132,
+      "valid": 132,
+      "verdicts": {
+        "Review": 132
+      },
+      "scopes": {
+        "scored": 132
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null
+      },
+      "outputs": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "tn": 132,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 0,
+        "changed": 0,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 132,
+        "changed": 0,
+        "negative": 132,
+        "unscored": 0
+      },
+      "assignments": 0,
+      "occurrences": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 624
+      },
+      "gain_expected": 0,
+      "gain_hits": 0,
+      "peers": 0,
+      "unsupported": 0,
+      "missing": 0,
+      "missing_hits": 0,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 132,
+      "scope_counts": {
+        "scored": 132
+      },
+      "fully_detected": 0,
+      "any_hit": 0,
+      "missed_on_error": 0,
+      "changed": 0,
+      "path_negative": 132,
+      "unique_pairs": 22,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 132,
+      "graph": {
+        "all": 132,
+        "changed": 0,
+        "negative": 132,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 44,
+        "changed": 0,
+        "negative": 44,
+        "unscored": 0
+      },
+      "cli": 24,
+      "context_selections": 0,
+      "root_checks": 432,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 19944,
+      "real_checkable": 19944,
+      "real_conflicts": 0
+    },
+    "go + rust": {
+      "n": 210,
+      "scored": 210,
+      "valid": 210,
+      "verdicts": {
+        "Review": 210
+      },
+      "scopes": {
+        "scored": 210
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null
+      },
+      "outputs": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "tn": 210,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 0,
+        "changed": 0,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 210,
+        "changed": 0,
+        "negative": 210,
+        "unscored": 0
+      },
+      "assignments": 0,
+      "occurrences": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 984
+      },
+      "gain_expected": 0,
+      "gain_hits": 0,
+      "peers": 0,
+      "unsupported": 0,
+      "missing": 0,
+      "missing_hits": 0,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 210,
+      "scope_counts": {
+        "scored": 210
+      },
+      "fully_detected": 0,
+      "any_hit": 0,
+      "missed_on_error": 0,
+      "changed": 0,
+      "path_negative": 210,
+      "unique_pairs": 35,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 210,
+      "graph": {
+        "all": 210,
+        "changed": 0,
+        "negative": 210,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 70,
+        "changed": 0,
+        "negative": 70,
+        "unscored": 0
+      },
+      "cli": 0,
+      "context_selections": 0,
+      "root_checks": 708,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 68874,
+      "real_checkable": 68874,
+      "real_conflicts": 0
+    },
+    "npm + python": {
+      "n": 66,
+      "scored": 66,
+      "valid": 66,
+      "verdicts": {
+        "Review": 54,
+        "Inconsistent": 12
+      },
+      "scopes": {
+        "scored": 66
+      },
+      "events": {
+        "tp": 14,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 54,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 12,
+        "changed": 12,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 66,
+        "changed": 12,
+        "negative": 54,
+        "unscored": 0
+      },
+      "assignments": 0,
+      "occurrences": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 630,
+        "SG003": 14,
+        "SG005": 20,
+        "SG009": 14,
+        "SG004": 46,
+        "SG006": 46
+      },
+      "gain_expected": 0,
+      "gain_hits": 0,
+      "peers": 0,
+      "unsupported": 0,
+      "missing": 14,
+      "missing_hits": 14,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 66,
+      "scope_counts": {
+        "scored": 66
+      },
+      "fully_detected": 12,
+      "any_hit": 12,
+      "missed_on_error": 0,
+      "changed": 12,
+      "path_negative": 54,
+      "unique_pairs": 11,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 66,
+      "graph": {
+        "all": 65,
+        "changed": 12,
+        "negative": 53,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 44,
+        "changed": 12,
+        "negative": 32,
+        "unscored": 0
+      },
+      "cli": 0,
+      "context_selections": 0,
+      "root_checks": 284,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 29020,
+      "real_checkable": 29020,
+      "real_conflicts": 0
+    },
+    "npm + rust": {
+      "n": 72,
+      "scored": 72,
+      "valid": 72,
+      "verdicts": {
+        "Review": 68,
+        "Inconsistent": 4
+      },
+      "scopes": {
+        "scored": 72
+      },
+      "events": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "outputs": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "tn": 68,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 4,
+        "changed": 4,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 72,
+        "changed": 4,
+        "negative": 68,
+        "unscored": 0
+      },
+      "assignments": 0,
+      "occurrences": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 422,
+        "SG003": 6,
+        "SG004": 18,
+        "SG006": 18,
+        "SG005": 8,
+        "SG009": 6
+      },
+      "gain_expected": 0,
+      "gain_hits": 0,
+      "peers": 0,
+      "unsupported": 0,
+      "missing": 6,
+      "missing_hits": 6,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 72,
+      "scope_counts": {
+        "scored": 72
+      },
+      "fully_detected": 4,
+      "any_hit": 4,
+      "missed_on_error": 0,
+      "changed": 4,
+      "path_negative": 68,
+      "unique_pairs": 12,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 72,
+      "graph": {
+        "all": 71,
+        "changed": 4,
+        "negative": 67,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 48,
+        "changed": 4,
+        "negative": 44,
+        "unscored": 0
+      },
+      "cli": 48,
+      "context_selections": 4,
+      "root_checks": 308,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 35314,
+      "real_checkable": 35314,
+      "real_conflicts": 0
+    },
+    "python + rust": {
+      "n": 132,
+      "scored": 132,
+      "valid": 132,
+      "verdicts": {
+        "Review": 132
+      },
+      "scopes": {
+        "scored": 132
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null
+      },
+      "outputs": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "tn": 132,
+        "fpr": 0.0
+      },
+      "default": {
+        "all": 0,
+        "changed": 0,
+        "negative": 0,
+        "unscored": 0
+      },
+      "strict": {
+        "all": 132,
+        "changed": 0,
+        "negative": 132,
+        "unscored": 0
+      },
+      "assignments": 0,
+      "occurrences": 0,
+      "wrong": 0,
+      "invalid": 0,
+      "unscored_flags": 0,
+      "findings": {
+        "SG007": 492
+      },
+      "gain_expected": 0,
+      "gain_hits": 0,
+      "peers": 0,
+      "unsupported": 0,
+      "missing": 0,
+      "missing_hits": 0,
+      "missing_extra": 0,
+      "missed_absent": 0,
+      "duplicates": 0,
+      "duplicate_hits": 0,
+      "duplicate_extra": 0,
+      "dangling": 0,
+      "dangling_hits": 0,
+      "dangling_extra": 0,
+      "attempts": 132,
+      "scope_counts": {
+        "scored": 132
+      },
+      "fully_detected": 0,
+      "any_hit": 0,
+      "missed_on_error": 0,
+      "changed": 0,
+      "path_negative": 132,
+      "unique_pairs": 22,
+      "pairs_with_misses": 0,
+      "schema_valid_scored": 132,
+      "graph": {
+        "all": 132,
+        "changed": 0,
+        "negative": 132,
+        "unscored": 0
+      },
+      "assembly": {
+        "all": 44,
+        "changed": 0,
+        "negative": 44,
+        "unscored": 0
+      },
+      "cli": 0,
+      "context_selections": 0,
+      "root_checks": 432,
+      "wrong_roots": 0,
+      "disputed_commits": 0,
+      "disputed_wrong": 0,
+      "struct_tp": 0,
+      "struct_fp": 0,
+      "struct_fn": 0,
+      "real_committed": 41274,
+      "real_checkable": 41274,
+      "real_conflicts": 0
+    }
+  },
+  "valid_real": {
+    "n": 720,
+    "scored": 720,
+    "valid": 720,
+    "verdicts": {
+      "Review": 700,
+      "Inconsistent": 20
+    },
+    "scopes": {
+      "scored": 720
+    },
+    "events": {
+      "tp": 26,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "outputs": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 700,
+      "fpr": 0.0
+    },
+    "default": {
+      "all": 20,
+      "changed": 20,
+      "negative": 0,
+      "unscored": 0
+    },
+    "strict": {
+      "all": 720,
+      "changed": 20,
+      "negative": 700,
+      "unscored": 0
+    },
+    "assignments": 0,
+    "occurrences": 0,
+    "wrong": 0,
+    "invalid": 0,
+    "unscored_flags": 0,
+    "findings": {
+      "SG007": 3904,
+      "SG003": 26,
+      "SG005": 38,
+      "SG009": 26,
+      "SG004": 64,
+      "SG006": 64
+    },
+    "gain_expected": 0,
+    "gain_hits": 0,
+    "peers": 0,
+    "unsupported": 0,
+    "missing": 26,
+    "missing_hits": 26,
+    "missing_extra": 0,
+    "missed_absent": 0,
+    "duplicates": 0,
+    "duplicate_hits": 0,
+    "duplicate_extra": 0,
+    "dangling": 0,
+    "dangling_hits": 0,
+    "dangling_extra": 0,
+    "attempts": 720,
+    "scope_counts": {
+      "scored": 720
+    },
+    "fully_detected": 20,
+    "any_hit": 20,
+    "missed_on_error": 0,
+    "changed": 20,
+    "path_negative": 700,
+    "unique_pairs": 120,
+    "pairs_with_misses": 0,
+    "schema_valid_scored": 720,
+    "graph": {
+      "all": 718,
+      "changed": 20,
+      "negative": 698,
+      "unscored": 0
+    },
+    "assembly": {
+      "all": 322,
+      "changed": 20,
+      "negative": 302,
+      "unscored": 0
+    },
+    "cli": 72,
+    "context_selections": 8,
+    "root_checks": 2628,
+    "wrong_roots": 0,
+    "disputed_commits": 0,
+    "disputed_wrong": 0,
+    "struct_tp": 0,
+    "struct_fp": 0,
+    "struct_fn": 0,
+    "real_committed": 220692,
+    "real_checkable": 220692,
+    "real_conflicts": 0
+  },
+  "invalid_real": {
+    "n": 0,
+    "scored": 0,
+    "valid": 0,
+    "verdicts": {},
+    "scopes": {},
+    "events": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null
+    },
+    "outputs": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": null,
+      "recall": null,
+      "tn": 0,
+      "fpr": null
+    },
+    "default": {
+      "all": 0,
+      "changed": 0,
+      "negative": 0,
+      "unscored": 0
+    },
+    "strict": {
+      "all": 0,
+      "changed": 0,
+      "negative": 0,
+      "unscored": 0
+    },
+    "assignments": 0,
+    "occurrences": 0,
+    "wrong": 0,
+    "invalid": 0,
+    "unscored_flags": 0,
+    "findings": {},
+    "gain_expected": 0,
+    "gain_hits": 0,
+    "peers": 0,
+    "unsupported": 0,
+    "missing": 0,
+    "missing_hits": 0,
+    "missing_extra": 0,
+    "missed_absent": 0,
+    "duplicates": 0,
+    "duplicate_hits": 0,
+    "duplicate_extra": 0,
+    "dangling": 0,
+    "dangling_hits": 0,
+    "dangling_extra": 0,
+    "attempts": 0,
+    "scope_counts": {},
+    "fully_detected": 0,
+    "any_hit": 0,
+    "missed_on_error": 0,
+    "changed": 0,
+    "path_negative": 0,
+    "unique_pairs": 0,
+    "pairs_with_misses": 0,
+    "schema_valid_scored": 0,
+    "graph": {
+      "all": 0,
+      "changed": 0,
+      "negative": 0,
+      "unscored": 0
+    },
+    "assembly": {
+      "all": 0,
+      "changed": 0,
+      "negative": 0,
+      "unscored": 0
+    },
+    "cli": 0,
+    "context_selections": 0,
+    "root_checks": 0,
+    "wrong_roots": 0,
+    "disputed_commits": 0,
+    "disputed_wrong": 0,
+    "struct_tp": 0,
+    "struct_fp": 0,
+    "struct_fn": 0,
+    "real_committed": 0,
+    "real_checkable": 0,
+    "real_conflicts": 0
+  },
+  "parity": {
+    "compared": 2280,
+    "identical": 2280,
+    "adapter_sha256": "912b804ab98392320c03d213ae9d7e16515baa08cb8704fcf3cf4dd382782ed0",
+    "rc10_adapter": "4c9bd6733280329ab64f68c2eb3c99b43b002f1ba07c43677fa55b643d06c36e"
+  },
+  "sha256": {
+    "sources": "976e862e0b0e013b950b52e21313bd46daaf43e976fa2fb5f6cd7607aa0bafde",
+    "labels": "45a08fca2b2b0c250a373373b546fb9714fbfe308ce1d8caddc41fee5b7907f5",
+    "lock": "189ac3e05dcb5e98a0870d6e880bdf7b919ae6a7edd6986d7121f17888082cc3",
+    "freeze": "f90eceb31bbb28a9cc9f6dc4b1670d330a7cd877535d800e04f2f18a7912839e",
+    "plan": "7b2ed303f6545fdf575f7aecf88c66c16a8a750fe7582ae5d9aa248265bc7331",
+    "reports": "092f0584bcf2e350bb0313090856e9c43fff07d0497468501e7944303e8dd17c",
+    "ledger": "4a68f36c3bd94cd9760d45d1a936dca56607e069efade1c45d7b4401478a0b88"
+  },
+  "screen": {
+    "examined": 338,
+    "http404": 202,
+    "paths": 26,
+    "size": 10,
+    "included": 100
+  }
+}

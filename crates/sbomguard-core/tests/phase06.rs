@@ -127,7 +127,7 @@ fn bad_target_does_not_suppress_preserved_sibling_or_provides_loss() {
     let mut m = clean();
     m["dependencies"][0]["dependsOn"][1] = json!("absent");
     let r = reconcile(&a.to_string(), B, &m.to_string()).unwrap();
-    let d = r.findings.iter().find(|f| f.code == "SG011").unwrap();
+    let d = r.findings.iter().find(|f| f.code == "SG013").unwrap();
     assert_eq!(d.before[0].relation, Relation::Provides);
     assert!(
         r.relationships

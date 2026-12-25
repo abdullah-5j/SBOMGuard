@@ -1,0 +1,9 @@
+# Phase 25 prospective holdout
+
+Verify the archived RC10 source and executable with the Phase 24 SHA-256 manifest before sampling. No implementation, policy, tool, or threshold tuning in response to holdout findings. This is a local, author-run prospective study, not an independent laboratory replication.
+
+Select 100 previously unused public non-fork GitHub repository families across Go, Rust, Python and npm, targeting 35, 30, 20 and 15. Prefer repositories with 30 to 149 stars to sample a different population. Use new pools if necessary. Exclude names from recorded prior pools, ledgers and Phase 23 repository IDs, available file fingerprints and previous document hashes. Verify uniqueness again at cohort lock. Shared dependencies are allowed.
+
+Use Phase 23 screening and generator versions with Syft on the first six accepted Python and Rust inputs, CycloneDX npm on npm and Trivy otherwise. Process manifests and lockfiles without executing project code. Form 120 distinct cross-ecosystem pairs using deterministic allocation to minimize reuse, each input at least twice. Apply the ten mutations and three controls per pair from Phase 15. Also run CycloneDX CLI, sbomasm and cdx-ev in flat and hierarchical modes. Keep all attempts and record failures. Use source, direction and full versioned PURL as the path unit. Label with two independent traversals. Lock inputs, outputs, labels and evaluation code before RC10 verification. Compare full report and decisions to the frozen Windows CLI on three prespecified pairs 0, 60 and 119.
+
+Report recall, precision, false assignments, abstention, broken references, policy blocks and errors separately. Do not treat policy failures as path detections. Report any discrepancies and the limits of the real-output signature check. If the implementation is suitable for release, stage 1.0.0 locally with unchanged verifier code and verify parity on the locked data. Preserve all older study files.

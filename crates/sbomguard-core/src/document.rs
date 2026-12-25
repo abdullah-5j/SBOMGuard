@@ -43,6 +43,8 @@ pub struct Document {
     dependencies: Option<Vec<Declaration>>,
     #[serde(skip)]
     definitions: BTreeMap<String, Vec<usize>>,
+    #[serde(skip)]
+    pub(crate) npm_installations: BTreeMap<String, String>,
 }
 
 const KINDS: &[&str] = &[
@@ -87,15 +89,9 @@ fn reference(id: String, pointer: String) -> Result<Reference, String> {
 }
 fn targets(ids: Option<Vec<String>>, path: &str) -> Result<Option<Vec<Reference>>, String> {
     ids.map(|list| {
-        let mut seen = BTreeSet::new();
         list.into_iter()
             .enumerate()
-            .map(|(i, id)| {
-                if !seen.insert(id.clone()) {
-                    return Err(format!("{path}/{i}: repeated target"));
-                }
-                reference(id, format!("{path}/{i}"))
-            })
+            .map(|(i, id)| reference(id, format!("{path}/{i}")))
             .collect()
     })
     .transpose()
@@ -112,6 +108,7 @@ impl Document {
             nodes: Vec::new(),
             dependencies: None,
             definitions: BTreeMap::new(),
+            npm_installations: BTreeMap::new(),
         };
         if let Some(root) = raw.metadata.component {
             doc.component(root, "/metadata/component".into(), None)?;
@@ -168,8 +165,14 @@ impl Document {
             }
         }
     }
-    /// Report duplicate and unresolved inventory IDs without merging documents.
+    /// Report local reference and dependency declaration issues.
     pub fn reference_findings(&self) -> Vec<Finding> {
+        let mut issues = self.inventory_findings();
+        issues.extend(self.declaration_findings());
+        issues
+    }
+
+    pub(crate) fn inventory_findings(&self) -> Vec<Finding> {
         let mut issues = Vec::new();
         for (id, indices) in &self.definitions {
             if indices.len() > 1 {
@@ -246,6 +249,9 @@ impl Document {
         path: String,
         parent: Option<&str>,
     ) -> Result<(), String> {
+        if let Some(location) = c.npm_installation {
+            self.npm_installations.insert(path.clone(), location);
+        }
         if !KINDS.contains(&c.kind.as_str()) {
             return Err(format!("{path}/type: unknown CycloneDX 1.6 component type"));
         }

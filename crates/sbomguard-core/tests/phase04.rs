@@ -277,7 +277,7 @@ fn exempt_root_links_and_provides_do_not_extend_reachability() {
         .unwrap()
         .remove("provides");
     let r = reconcile(A, &b.to_string(), &m.to_string()).unwrap();
-    assert_eq!(r.findings[0].code, "SG011");
+    assert_eq!(r.findings[0].code, "SG013");
     assert_eq!(
         r.findings[0].before[0].to.reference,
         "/dependencies/0/provides/0"

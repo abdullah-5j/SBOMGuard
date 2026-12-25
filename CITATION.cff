@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use SBOMGuard in your research, please cite this software and identify the study protocol."
 type: software
 title: "SBOMGuard"
-version: "0.1.0-rc.7"
+version: "1.0.0"
 authors:
   - given-names: Muhammad
     family-names: Abdullah

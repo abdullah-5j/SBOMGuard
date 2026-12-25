@@ -57,12 +57,15 @@ pub fn reconcile_documents_with_hints(
     let docs = [a, b, merged];
     let a = Graph::build(a, Role::SourceA);
     let b = Graph::build(b, Role::SourceB);
-    for (g, label) in [(&a, "A"), (&b, "B")] {
+    for (g, doc, label) in [(&a, docs[0], "A"), (&b, docs[1], "B")] {
         if g.locations.is_empty() {
             return Err(format!("source {label}: no inventory to compare"));
         }
         if let Some(problem) = g.problems.first() {
             return Err(format!("source {label}: {problem:?}"));
+        }
+        if let Some(problem) = doc.declaration_findings().first() {
+            return Err(format!("source {label}: {} {problem:?}", problem.code()));
         }
     }
     let out = Graph::build(merged, Role::Merged);
@@ -77,6 +80,12 @@ pub fn reconcile_documents_with_hints(
     }
 
     let mut findings: Vec<_> = out.problems.iter().cloned().map(Diagnostic::new).collect();
+    findings.extend(
+        merged
+            .declaration_findings()
+            .into_iter()
+            .map(Diagnostic::new),
+    );
     let mut mappings = match_inventory(&a, &b, &out);
     let aliases = crate::context::resolve(&mut mappings, docs, [&a, &b, &out], hints)?;
     for (i, m) in mappings.iter().enumerate() {
@@ -150,7 +159,7 @@ pub fn reconcile_documents_with_hints(
     };
     crate::provenance::trace_origins(sources, &mut findings);
     Ok(Reconciliation {
-        report_version: 4,
+        report_version: 5,
         coordinate_changes,
         verdict: Verdict::from_findings(findings.iter().map(|d| &d.finding)),
         edges_checked: coverage.status == CoverageStatus::Complete,

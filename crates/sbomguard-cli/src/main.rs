@@ -2,11 +2,11 @@ mod html;
 use sbomguard_core::{
     Document, Finding, MappingHint, Policy, Reconciliation, Verdict,
     reconcile_documents_with_hints,
-    report::{Change, Link, Relation, Role},
+    report::{Change, Link, Role},
 };
 use std::{env, fs, path::Path, process::ExitCode};
 
-const USAGE: &str = "Usage: sbomguard --version\n       sbomguard verify <source-a.json> <source-b.json> <merged.json> [--json | --html] [--strict | --strict=graph | --strict=assembly] [--mapping assignments.json]\n       sbomguard inspect <file.json> [--json]\nScope: CycloneDX 1.6 JSON. Read-only. Exit 0 pass/review, 1 inconsistent, 2 input error. --strict also exits 1 for review. --strict=graph allows identity-only review on a proven unchanged declaration graph. --strict=assembly additionally accepts verified two-root wrappers and omitted empty leaf dependencies.";
+const USAGE: &str = "Usage: sbomguard --version\n       sbomguard verify <source-a.json> <source-b.json> <merged.json> [--json | --html] [--strict | --strict=graph | --strict=assembly] [--mapping assignments.json]\n       sbomguard inspect <file.json> [--json]\nScope: CycloneDX 1.6 JSON. Read-only. Exit 0 pass/review, 1 inconsistent, 2 input error. --strict also exits 1 for review. --strict=graph allows identity-only review on a proven unchanged declaration graph. --strict=assembly allows verified wrappers and empty leaf omissions. Unreferenced flat assembly metadata requires every source row.";
 
 fn read(path: &Path) -> Result<String, String> {
     fs::read_to_string(path).map_err(|e| format!("{}: {e}", path.display()))
@@ -14,6 +14,29 @@ fn read(path: &Path) -> Result<String, String> {
 
 fn describe(f: &Finding) -> String {
     match f {
+        Finding::DuplicateDeclaration { id, paths } => format!(
+            "duplicate dependency row for {id:?} at {}",
+            paths.join(", ")
+        ),
+        Finding::ConflictingDeclaration {
+            id,
+            relation,
+            paths,
+        } => format!(
+            "different {} lists for {id:?} at {}",
+            relation.field(),
+            paths.join(", ")
+        ),
+        Finding::RepeatedTarget {
+            id,
+            relation,
+            target,
+            paths,
+        } => format!(
+            "repeated {} target {target:?} for {id:?} at {}",
+            relation.field(),
+            paths.join(", ")
+        ),
         Finding::Duplicate { id, paths } => format!("repeated ID {id:?} at {}", paths.join(", ")),
         Finding::Dangling { id, path } => format!("unresolved ID {id:?} at {path}"),
         Finding::Missing(p) => format!("missing component {p}"),
@@ -70,6 +93,7 @@ fn run() -> Result<u8, String> {
                 }
             }
             projection["specVersion"] = serde_json::json!("1.6");
+            projection["report_version"] = serde_json::json!(5);
             projection["reference_findings"] = serde_json::json!(
                 issues
                     .iter()
@@ -77,6 +101,14 @@ fn run() -> Result<u8, String> {
                         let mut message =
                             serde_json::json!({"code": f.code(), "description": describe(f)});
                         match f {
+                            Finding::DuplicateDeclaration { .. }
+                            | Finding::ConflictingDeclaration { .. }
+                            | Finding::RepeatedTarget { .. } => {
+                                let data = serde_json::json!(f);
+                                for (key, value) in data["details"].as_object().unwrap() {
+                                    message[key] = value.clone();
+                                }
+                            }
                             Finding::Duplicate { id, paths } => {
                                 message["id"] = serde_json::json!(id);
                                 message["paths"] = serde_json::json!(paths);
@@ -223,10 +255,7 @@ fn role_name(role: Role) -> &'static str {
 }
 
 fn print_link(side: &str, link: &Link) {
-    let relation = match link.relation {
-        Relation::DependsOn => "dependsOn",
-        Relation::Provides => "provides",
-    };
+    let relation = link.relation.field();
     println!(
         "  {side} [{}] {} ({}) {relation} {} ({})  {} -> {}",
         role_name(link.document),

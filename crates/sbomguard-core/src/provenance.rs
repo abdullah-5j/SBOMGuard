@@ -140,7 +140,6 @@ fn isolated_support(
             .hops
             .iter()
             .any(|h| h.from.pointer == root.pointer || h.to.pointer == root.pointer)
-        || source.locations.values().any(|nodes| nodes.len() != 1)
     {
         return None;
     }
@@ -150,13 +149,21 @@ fn isolated_support(
         .filter_map(|p| p.purl.as_deref())
         .collect();
     let mut owned = BTreeSet::new();
-    for &p in source.locations.keys() {
+    for (&p, nodes) in &source.locations {
         if *p == root.package {
             continue;
         }
         let url = coordinate(p)?;
-        if peer_urls.contains(url) || !owned.insert(url) || out.nodes(p).len() != 1 {
+        let after = out.nodes(p);
+        if peer_urls.contains(url) || !owned.insert(url) || after.len() != nodes.len() {
             return None;
+        }
+        if nodes.len() > 1 {
+            let a = crate::copies::interchangeable(source.document, nodes)?;
+            let b = crate::copies::interchangeable(out.document, after)?;
+            if a != b || nodes[0].parent.is_some() || after[0].parent.is_some() {
+                return None;
+            }
         }
     }
     if !source

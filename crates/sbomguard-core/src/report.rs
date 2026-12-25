@@ -160,6 +160,18 @@ impl Diagnostic {
     pub(crate) fn new(finding: Finding) -> Self {
         use Confidence::*;
         let (confidence, reason) = match &finding {
+            Finding::DuplicateDeclaration { .. } => (
+                Observed,
+                "The same dependency declaration occurs more than once.",
+            ),
+            Finding::ConflictingDeclaration { .. } => (
+                Observed,
+                "Rows for this reference declare different target sets. Comparison considers all declared links.",
+            ),
+            Finding::RepeatedTarget { .. } => (
+                Observed,
+                "A target appears more than once in the same relationship list.",
+            ),
             Finding::Duplicate { .. } => (Observed, "The merged ID has multiple definitions."),
             Finding::Dangling { .. } => (
                 Observed,

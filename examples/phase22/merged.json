@@ -1,0 +1,80 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "catalog",
+      "bom-ref": "a"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "scheduler",
+      "bom-ref": "y",
+      "version": "1.0.0",
+      "purl": "pkg:generic/scheduler@1.0.0"
+    },
+    {
+      "type": "application",
+      "name": "worker",
+      "bom-ref": "b"
+    },
+    {
+      "type": "library",
+      "name": "format",
+      "version": "1",
+      "purl": "pkg:npm/format@1",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/format"
+        }
+      ],
+      "bom-ref": "x"
+    },
+    {
+      "type": "library",
+      "name": "format",
+      "version": "1",
+      "purl": "pkg:npm/format@1",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "packages/tool/node_modules/@org/alias"
+        }
+      ],
+      "bom-ref": "z"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "x",
+      "dependsOn": []
+    },
+    {
+      "ref": "a",
+      "dependsOn": [
+        "x"
+      ]
+    },
+    {
+      "ref": "y",
+      "dependsOn": []
+    },
+    {
+      "ref": "b",
+      "dependsOn": [
+        "y"
+      ]
+    },
+    {
+      "ref": "z",
+      "provides": [
+        "x"
+      ]
+    }
+  ]
+}

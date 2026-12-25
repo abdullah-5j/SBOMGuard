@@ -8,7 +8,7 @@
   <a href="#research">Research</a> ·
   <a href="#check-your-own-merge">CLI guide</a> ·
   <a href="examples/README.md">Examples</a> ·
-  <a href="paper/SBOMGuard-RC7.pdf">Paper (PDF)</a>
+  <a href="paper/SBOMGuard-1.0.0.pdf">Paper (PDF)</a>
 </p>
 
 SBOMGuard checks whether a merge preserved the dependencies declared in two software bills of materials (SBOMs). Give it the two source files and the merged file. It follows each application’s paths through the merged graph and shows you the JSON entries behind each change.
@@ -57,29 +57,19 @@ Open [checkout](examples/phase04/a.json) and [catalog](examples/phase04/b.json).
 
 ## Research
 
-### What survives a real merge?
+### Would it catch a change in a project it had never seen?
 
-We paired **100 SBOMs** from npm, Python, Go, Rust and Linux containers. The [input manifest](validation/phase13-sources.json) includes `actions/setup-java`, Starlette, Lip Gloss, xsv and the Caddy Alpine image. We used CycloneDX npm, Syft and Trivy to generate the inventories.
+We froze RC10 before choosing [100 new Go, Rust, Python and npm projects](validation/phase25-sources.json). For each pair we worked out which packages each application could reach before running the verifier. The versioned 1.0.0 build returned the same reports and policy decisions in all 2,280 cases.
 
-We ran 50 pairs in both input orders across seven modes in CycloneDX CLI 0.33.1, sbomasm 2.1.3 and cdx-ev 1.2.8. That produced **700 merged files**. For each application, we independently traced which versioned packages it could reach. We could compare 699 graphs with the RC5 and RC6 reports. One graph had ambiguous references, so we excluded it from path scoring.
+- **1,200 deliberate changes.** SBOMGuard found all 7,254 gains and losses in package reachability. It reported no extra paths and raised no path alerts on 360 controls.
+- **720 actual merges.** We saw 26 lost paths in 20 outputs. They came from ten pairs run in two sbomasm modes. [Case 69](docs/phase-25.md) shows why a missing package matters to a specific application.
+- **Identity checks.** All 477,893 assignments in the controlled cases agreed with the planted references. The verifier left 13,234 source occurrences unassigned, including deliberately removed packages.
 
-[Study design and results](docs/phase-13.md) · [Replay instructions](validation/phase13-replay.md)
+### Should a finding stop a build?
 
-### How do we measure missed paths and false alarms?
+A path alert and a failed CI job answer different questions. The default policy blocked 669 of the 1,200 mutations. Graph and assembly stopped every mutation, but they also stopped 698 and 302 of the 700 merger outputs with unchanged reachability. Try the [one-edge redirect](examples/phase22/) and inspect the decision reason before choosing a policy.
 
-We froze RC7 before selecting [150 new projects](validation/phase15-sources.json), including Gitleaks, Ratatui and yt-dlp. We then removed links, removed components and added links between applications. We recorded the expected paths before running SBOMGuard.
-
-- Across **2,000 controlled mutations**, RC7 reported all 11,883 labeled path changes.
-- Across **600 controls**, it raised no false path alerts.
-- **Review volume remains the main limitation.** With `--strict=graph`, uncertainty about component identity blocked 82 of 200 clean merges even though their paths were preserved.
-
-These numbers describe the controlled study. To recount the published results with Python 3.11 or newer, run the following from the repository root.
-
-```sh
-python -B validation/audit15.py
-```
-
-[Read the paper](paper/SBOMGuard-RC7.pdf) · [Inspect the case ledger](validation/phase15-cases.json) · [Rebuild the study](validation/phase15-replay.md) · [Browse all research](docs/README.md)
+[Read the paper](paper/SBOMGuard-1.0.0.pdf) · [Inspect the ledger](validation/phase25-cases.csv) · [Check the counts](validation/phase25-replay.md) · [Earlier studies](docs/README.md)
 
 ## Check your own merge
 
@@ -94,6 +84,8 @@ sbomguard verify a.json b.json merged.json --json > report.json
 
 Use `sbomguard inspect a.json` to check one inventory. Each source needs a nonempty inventory and resolvable references. If both sources declare application roots, they must be distinct.
 
+To check repeated rows, conflicting declarations and duplicate targets, try `sbomguard inspect examples/phase21/merged.json`. The [declaration guide](docs/phase-21.md) covers the three checks and the change to SG011 in JSON report v5.
+
 For CI, start with the [exit codes and review policies](examples/README.md#using-sbomguard-in-ci). **Review exits 0 by default.** Add `--strict` to block every review.
 
 SBOMGuard checks declared relationships. It cannot tell you what ran in production or whether the source inventories were complete. Check `coverage` and `skipped_links` in the JSON report before relying on a pass.
@@ -102,4 +94,6 @@ SBOMGuard checks declared relationships. It cannot tell you what ran in producti
 
 [Contributing](CONTRIBUTING.md) · [Report a problem](SECURITY.md) · [Citation](CITATION.cff)
 
-`0.1.0-rc.7` is an unsigned evaluation candidate. [Release notes](CHANGELOG.md) · [MIT license](LICENSE)
+Version 1.0.0 uses JSON report v5. If you filter by finding code, check the [migration notes](docs/phase-21.md) before upgrading from RC7.
+
+[Release notes](CHANGELOG.md) · [MIT license](LICENSE)

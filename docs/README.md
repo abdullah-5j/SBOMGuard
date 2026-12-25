@@ -1,5 +1,15 @@
 # Research and implementation
 
+Start with the [final holdout](phase-25.md) and [paper](../paper/SBOMGuard-1.0.0.pdf). They explain the evidence behind 1.0.0 and how a correct path report can still leave a merge under review.
+
+The [Phase 24 replay](phase-24.md) compares RC9 and RC10 on 20,066 cases. It explains the Python root and assembly checks and follows 12 lost package URL qualifiers through two sbomasm builds.
+
+The [Phase 23 holdout](phase-23.md) tests frozen RC9 on 250 new projects. It covers 3,000 controlled mutations, 900 controls and 1,800 real merger outputs. The report separates missed path changes, incorrect assignments and CI failures.
+
+The [Phase 22 replay](phase-22.md) checks which identity reviews can safely pass a graph-only CI gate. Try redirecting a dependency between two installed copies of a single npm version.
+
+The [Phase 21 replay](phase-21.md) compares RC7 and RC8 on repeated dependency rows and targets. It includes a small reproducible example and the JSON v5 migration notes.
+
 SBOMGuard asks whether the same applications still reach the same packages after two SBOMs are merged. A package can survive in the inventory while a dependency points to the wrong build or moves to another application.
 
 [Read the four-page paper](../paper/SBOMGuard-RC7.pdf) · [Run the examples](../examples/README.md) · [Cite the software](../CITATION.cff)

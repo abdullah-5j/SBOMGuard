@@ -45,6 +45,7 @@ impl Hop<'_> {
 }
 
 pub(crate) struct Graph<'d> {
+    pub document: &'d Document,
     pub role: Role,
     pub root: Option<&'d Occurrence>,
     pub locations: BTreeMap<&'d Package, Vec<&'d Occurrence>>,
@@ -58,10 +59,12 @@ pub(crate) struct Graph<'d> {
 impl<'d> Graph<'d> {
     pub fn build(doc: &'d Document, role: Role) -> Self {
         let mut g = Self {
+            document: doc,
             role,
             root: doc.root(),
             locations: BTreeMap::new(),
-            problems: doc.reference_findings(),
+            // Row diagnostics do not make a resolvable inventory ambiguous.
+            problems: doc.inventory_findings(),
             hops: vec![],
             unresolved: vec![],
             duplicate_keys: BTreeSet::new(),

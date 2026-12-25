@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-25T00:01:51.121213+00:00",
+  "version": "sbomguard 0.1.0-rc.10",
+  "protocol": "7b2ed303f6545fdf575f7aecf88c66c16a8a750fe7582ae5d9aa248265bc7331",
+  "sha256": {
+    "sbomguard-0.1.0-rc.10-source.zip": "0e4d19d734951194456f7d2fc35ee4ad6f6d7a7e795f945f420f0426e5a5e925",
+    "sbomguard-0.1.0-rc.10-x86_64-pc-windows-msvc.zip": "e91485df173e8efe311e4a437ab67b0df4d1724d626e00246b5cb61339080ab3",
+    "sbomguard.exe": "d6e14232da57968770d9ff700eb9c9d04928150abd98f57ad5cfc12e5af26112"
+  }
+}

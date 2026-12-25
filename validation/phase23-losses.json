@@ -1,0 +1,272 @@
+[
+  {
+    "pair": 136,
+    "mode": "asm-flat",
+    "source": "remotestorage/remotestorage.js@master",
+    "difference": "group",
+    "lost": "pkg:npm/mdurl@2.0.0",
+    "retained": "pkg:npm/%40types/mdurl@2.0.0",
+    "file": "npm-1052694_rust-90471343_asm-flat.json"
+  },
+  {
+    "pair": 136,
+    "mode": "asm-hier",
+    "source": "remotestorage/remotestorage.js@master",
+    "difference": "group",
+    "lost": "pkg:npm/mdurl@2.0.0",
+    "retained": "pkg:npm/%40types/mdurl@2.0.0",
+    "file": "npm-1052694_rust-90471343_asm-hier.json"
+  },
+  {
+    "pair": 171,
+    "mode": "asm-flat",
+    "source": "remotestorage/remotestorage.js@master",
+    "difference": "group",
+    "lost": "pkg:npm/mdurl@2.0.0",
+    "retained": "pkg:npm/%40types/mdurl@2.0.0",
+    "file": "go-530237068_npm-1052694_asm-flat.json"
+  },
+  {
+    "pair": 171,
+    "mode": "asm-hier",
+    "source": "remotestorage/remotestorage.js@master",
+    "difference": "group",
+    "lost": "pkg:npm/mdurl@2.0.0",
+    "retained": "pkg:npm/%40types/mdurl@2.0.0",
+    "file": "go-530237068_npm-1052694_asm-hier.json"
+  },
+  {
+    "pair": 216,
+    "mode": "asm-flat",
+    "source": "remotestorage/remotestorage.js@master",
+    "difference": "group",
+    "lost": "pkg:npm/mdurl@2.0.0",
+    "retained": "pkg:npm/%40types/mdurl@2.0.0",
+    "file": "go-404135384_npm-1052694_asm-flat.json"
+  },
+  {
+    "pair": 216,
+    "mode": "asm-hier",
+    "source": "remotestorage/remotestorage.js@master",
+    "difference": "group",
+    "lost": "pkg:npm/mdurl@2.0.0",
+    "retained": "pkg:npm/%40types/mdurl@2.0.0",
+    "file": "go-404135384_npm-1052694_asm-hier.json"
+  },
+  {
+    "pair": 247,
+    "mode": "asm-flat",
+    "source": "codetheweb/tuyapi@master",
+    "difference": "group",
+    "lost": "pkg:npm/retry@0.12.0",
+    "retained": "pkg:npm/%40types/retry@0.12.0",
+    "file": "npm-108283797_go-260986040_asm-flat.json"
+  },
+  {
+    "pair": 247,
+    "mode": "asm-hier",
+    "source": "codetheweb/tuyapi@master",
+    "difference": "group",
+    "lost": "pkg:npm/retry@0.12.0",
+    "retained": "pkg:npm/%40types/retry@0.12.0",
+    "file": "npm-108283797_go-260986040_asm-hier.json"
+  },
+  {
+    "pair": 250,
+    "mode": "asm-flat",
+    "source": "zhaohongxuan/obsidian-weread-plugin@main",
+    "difference": "group",
+    "lost": "pkg:npm/http-cache-semantics@4.2.0?download_url=https%3A%2F%2Fregistry.npmmirror.com%2Fhttp-cache-semantics%2F-%2Fhttp-cache-semantics-4.2.0.tgz",
+    "retained": "pkg:npm/%40types/http-cache-semantics@4.2.0?download_url=https%3A%2F%2Fregistry.npmmirror.com%2F%40types%2Fhttp-cache-semantics%2F-%2Fhttp-cache-semantics-4.2.0.tgz",
+    "file": "npm-489844065_python-1005961842_asm-flat.json"
+  },
+  {
+    "pair": 250,
+    "mode": "asm-hier",
+    "source": "zhaohongxuan/obsidian-weread-plugin@main",
+    "difference": "group",
+    "lost": "pkg:npm/http-cache-semantics@4.2.0?download_url=https%3A%2F%2Fregistry.npmmirror.com%2Fhttp-cache-semantics%2F-%2Fhttp-cache-semantics-4.2.0.tgz",
+    "retained": "pkg:npm/%40types/http-cache-semantics@4.2.0?download_url=https%3A%2F%2Fregistry.npmmirror.com%2F%40types%2Fhttp-cache-semantics%2F-%2Fhttp-cache-semantics-4.2.0.tgz",
+    "file": "npm-489844065_python-1005961842_asm-hier.json"
+  },
+  {
+    "pair": 255,
+    "mode": "asm-flat",
+    "source": "daimon3332/address@main",
+    "difference": "download_url",
+    "lost": "pkg:npm/%40emnapi/core@1.11.1?download_url=https%3A%2F%2Fregistry.npmmirror.com%2F%40emnapi%2Fcore%2F-%2Fcore-1.11.1.tgz",
+    "retained": "pkg:npm/%40emnapi/core@1.11.1",
+    "file": "python-1305498575_npm-1301041197_asm-flat.json"
+  },
+  {
+    "pair": 255,
+    "mode": "asm-flat",
+    "source": "daimon3332/address@main",
+    "difference": "download_url",
+    "lost": "pkg:npm/%40emnapi/runtime@1.11.1?download_url=https%3A%2F%2Fregistry.npmmirror.com%2F%40emnapi%2Fruntime%2F-%2Fruntime-1.11.1.tgz",
+    "retained": "pkg:npm/%40emnapi/runtime@1.11.1",
+    "file": "python-1305498575_npm-1301041197_asm-flat.json"
+  },
+  {
+    "pair": 255,
+    "mode": "asm-flat",
+    "source": "daimon3332/address@main",
+    "difference": "download_url",
+    "lost": "pkg:npm/semver@7.8.5",
+    "retained": "pkg:npm/semver@7.8.5?download_url=https%3A%2F%2Fregistry.npmmirror.com%2Fsemver%2F-%2Fsemver-7.8.5.tgz",
+    "file": "python-1305498575_npm-1301041197_asm-flat.json"
+  },
+  {
+    "pair": 255,
+    "mode": "asm-hier",
+    "source": "daimon3332/address@main",
+    "difference": "download_url",
+    "lost": "pkg:npm/%40emnapi/core@1.11.1?download_url=https%3A%2F%2Fregistry.npmmirror.com%2F%40emnapi%2Fcore%2F-%2Fcore-1.11.1.tgz",
+    "retained": "pkg:npm/%40emnapi/core@1.11.1",
+    "file": "python-1305498575_npm-1301041197_asm-hier.json"
+  },
+  {
+    "pair": 255,
+    "mode": "asm-hier",
+    "source": "daimon3332/address@main",
+    "difference": "download_url",
+    "lost": "pkg:npm/%40emnapi/runtime@1.11.1?download_url=https%3A%2F%2Fregistry.npmmirror.com%2F%40emnapi%2Fruntime%2F-%2Fruntime-1.11.1.tgz",
+    "retained": "pkg:npm/%40emnapi/runtime@1.11.1",
+    "file": "python-1305498575_npm-1301041197_asm-hier.json"
+  },
+  {
+    "pair": 255,
+    "mode": "asm-hier",
+    "source": "daimon3332/address@main",
+    "difference": "download_url",
+    "lost": "pkg:npm/semver@7.8.5",
+    "retained": "pkg:npm/semver@7.8.5?download_url=https%3A%2F%2Fregistry.npmmirror.com%2Fsemver%2F-%2Fsemver-7.8.5.tgz",
+    "file": "python-1305498575_npm-1301041197_asm-hier.json"
+  },
+  {
+    "pair": 262,
+    "mode": "asm-flat",
+    "source": "BretFisher/node-docker-good-defaults@main",
+    "difference": "group",
+    "lost": "pkg:npm/webidl-conversions@7.0.0",
+    "retained": "pkg:npm/%40types/webidl-conversions@7.0.0",
+    "file": "rust-82634530_npm-55176340_asm-flat.json"
+  },
+  {
+    "pair": 262,
+    "mode": "asm-hier",
+    "source": "BretFisher/node-docker-good-defaults@main",
+    "difference": "group",
+    "lost": "pkg:npm/webidl-conversions@7.0.0",
+    "retained": "pkg:npm/%40types/webidl-conversions@7.0.0",
+    "file": "rust-82634530_npm-55176340_asm-hier.json"
+  },
+  {
+    "pair": 286,
+    "mode": "asm-flat",
+    "source": "codetheweb/tuyapi@master",
+    "difference": "group",
+    "lost": "pkg:npm/retry@0.12.0",
+    "retained": "pkg:npm/%40types/retry@0.12.0",
+    "file": "npm-108283797_rust-72286208_asm-flat.json"
+  },
+  {
+    "pair": 286,
+    "mode": "asm-hier",
+    "source": "codetheweb/tuyapi@master",
+    "difference": "group",
+    "lost": "pkg:npm/retry@0.12.0",
+    "retained": "pkg:npm/%40types/retry@0.12.0",
+    "file": "npm-108283797_rust-72286208_asm-hier.json"
+  },
+  {
+    "pair": 287,
+    "mode": "asm-flat",
+    "source": "zhaohongxuan/obsidian-weread-plugin@main",
+    "difference": "group",
+    "lost": "pkg:npm/http-cache-semantics@4.2.0?download_url=https%3A%2F%2Fregistry.npmmirror.com%2Fhttp-cache-semantics%2F-%2Fhttp-cache-semantics-4.2.0.tgz",
+    "retained": "pkg:npm/%40types/http-cache-semantics@4.2.0?download_url=https%3A%2F%2Fregistry.npmmirror.com%2F%40types%2Fhttp-cache-semantics%2F-%2Fhttp-cache-semantics-4.2.0.tgz",
+    "file": "rust-328027219_npm-489844065_asm-flat.json"
+  },
+  {
+    "pair": 287,
+    "mode": "asm-hier",
+    "source": "zhaohongxuan/obsidian-weread-plugin@main",
+    "difference": "group",
+    "lost": "pkg:npm/http-cache-semantics@4.2.0?download_url=https%3A%2F%2Fregistry.npmmirror.com%2Fhttp-cache-semantics%2F-%2Fhttp-cache-semantics-4.2.0.tgz",
+    "retained": "pkg:npm/%40types/http-cache-semantics@4.2.0?download_url=https%3A%2F%2Fregistry.npmmirror.com%2F%40types%2Fhttp-cache-semantics%2F-%2Fhttp-cache-semantics-4.2.0.tgz",
+    "file": "rust-328027219_npm-489844065_asm-hier.json"
+  },
+  {
+    "pair": 288,
+    "mode": "asm-flat",
+    "source": "daimon3332/address@main",
+    "difference": "download_url",
+    "lost": "pkg:npm/%40emnapi/core@1.11.1?download_url=https%3A%2F%2Fregistry.npmmirror.com%2F%40emnapi%2Fcore%2F-%2Fcore-1.11.1.tgz",
+    "retained": "pkg:npm/%40emnapi/core@1.11.1",
+    "file": "rust-776413718_npm-1301041197_asm-flat.json"
+  },
+  {
+    "pair": 288,
+    "mode": "asm-flat",
+    "source": "daimon3332/address@main",
+    "difference": "download_url",
+    "lost": "pkg:npm/%40emnapi/runtime@1.11.1?download_url=https%3A%2F%2Fregistry.npmmirror.com%2F%40emnapi%2Fruntime%2F-%2Fruntime-1.11.1.tgz",
+    "retained": "pkg:npm/%40emnapi/runtime@1.11.1",
+    "file": "rust-776413718_npm-1301041197_asm-flat.json"
+  },
+  {
+    "pair": 288,
+    "mode": "asm-flat",
+    "source": "daimon3332/address@main",
+    "difference": "download_url",
+    "lost": "pkg:npm/semver@7.8.5",
+    "retained": "pkg:npm/semver@7.8.5?download_url=https%3A%2F%2Fregistry.npmmirror.com%2Fsemver%2F-%2Fsemver-7.8.5.tgz",
+    "file": "rust-776413718_npm-1301041197_asm-flat.json"
+  },
+  {
+    "pair": 288,
+    "mode": "asm-hier",
+    "source": "daimon3332/address@main",
+    "difference": "download_url",
+    "lost": "pkg:npm/%40emnapi/core@1.11.1?download_url=https%3A%2F%2Fregistry.npmmirror.com%2F%40emnapi%2Fcore%2F-%2Fcore-1.11.1.tgz",
+    "retained": "pkg:npm/%40emnapi/core@1.11.1",
+    "file": "rust-776413718_npm-1301041197_asm-hier.json"
+  },
+  {
+    "pair": 288,
+    "mode": "asm-hier",
+    "source": "daimon3332/address@main",
+    "difference": "download_url",
+    "lost": "pkg:npm/%40emnapi/runtime@1.11.1?download_url=https%3A%2F%2Fregistry.npmmirror.com%2F%40emnapi%2Fruntime%2F-%2Fruntime-1.11.1.tgz",
+    "retained": "pkg:npm/%40emnapi/runtime@1.11.1",
+    "file": "rust-776413718_npm-1301041197_asm-hier.json"
+  },
+  {
+    "pair": 288,
+    "mode": "asm-hier",
+    "source": "daimon3332/address@main",
+    "difference": "download_url",
+    "lost": "pkg:npm/semver@7.8.5",
+    "retained": "pkg:npm/semver@7.8.5?download_url=https%3A%2F%2Fregistry.npmmirror.com%2Fsemver%2F-%2Fsemver-7.8.5.tgz",
+    "file": "rust-776413718_npm-1301041197_asm-hier.json"
+  },
+  {
+    "pair": 289,
+    "mode": "asm-flat",
+    "source": "BretFisher/node-docker-good-defaults@main",
+    "difference": "group",
+    "lost": "pkg:npm/webidl-conversions@7.0.0",
+    "retained": "pkg:npm/%40types/webidl-conversions@7.0.0",
+    "file": "python-33660820_npm-55176340_asm-flat.json"
+  },
+  {
+    "pair": 289,
+    "mode": "asm-hier",
+    "source": "BretFisher/node-docker-good-defaults@main",
+    "difference": "group",
+    "lost": "pkg:npm/webidl-conversions@7.0.0",
+    "retained": "pkg:npm/%40types/webidl-conversions@7.0.0",
+    "file": "python-33660820_npm-55176340_asm-hier.json"
+  }
+]

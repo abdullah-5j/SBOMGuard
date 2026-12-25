@@ -14,6 +14,42 @@ fn call(args: &[&str]) -> (i32, String, String) {
 }
 
 #[test]
+fn declaration_diagnostics_reach_inspect_verify_and_html() {
+    let a = "../../examples/phase21/a.json";
+    let b = "../../examples/phase21/b.json";
+    let m = "../../examples/phase21/merged.json";
+    let (exit, out, _) = call(&["inspect", m, "--json"]);
+    assert_eq!(exit, 1);
+    let doc: serde_json::Value = serde_json::from_str(&out).unwrap();
+    assert_eq!(doc["report_version"], 5);
+    assert_eq!(doc["dependencies"].as_array().unwrap().len(), 4);
+    let issues = doc["reference_findings"].as_array().unwrap();
+    assert_eq!(issues.len(), 3);
+    let target = issues.iter().find(|i| i["code"] == "SG012").unwrap();
+    assert_eq!(target["target"], "y");
+    assert_eq!(target["relation"], "dependsOn");
+    assert_eq!(target["paths"][1], "/dependencies/3/dependsOn/1");
+
+    for output in ["--json", "--html", ""] {
+        let mut args = vec!["verify", a, b, m];
+        if !output.is_empty() {
+            args.push(output);
+        }
+        let (status, body, _) = call(&args);
+        assert_eq!(status, 1);
+        for expected in ["SG010", "SG011", "SG012", "/dependencies/3/dependsOn/1"] {
+            assert!(body.contains(expected), "{output} missing {expected}");
+        }
+        if output == "--json" {
+            let report: serde_json::Value = serde_json::from_str(&body).unwrap();
+            assert_eq!(report["verdict"], "Inconsistent");
+            assert_eq!(report["edges_checked"], true);
+            assert_eq!(report["findings"].as_array().unwrap().len(), 3);
+        }
+    }
+}
+
+#[test]
 fn clean_exit() {
     let (code, out, _) = call(&[
         "verify",
@@ -118,7 +154,7 @@ fn verification_json_is_stable_and_includes_witnesses() {
     assert!(err.is_empty());
     assert_eq!(raw, phase04(&["--json"]).1);
     let r: serde_json::Value = serde_json::from_str(&raw).unwrap();
-    assert_eq!(r["report_version"], 4);
+    assert_eq!(r["report_version"], 5);
     assert_eq!(r["coverage"]["status"], "complete");
     assert_eq!(r["coverage"]["percent"], 100.0);
     assert_eq!(r["documents"]["source_b"], "../../examples/phase04/b.json");
@@ -285,7 +321,7 @@ fn provisional_paths_are_review_only_and_include_both_sources() {
     let (exit, out, _) = run("--json");
     assert_eq!(exit, 0);
     let doc: serde_json::Value = serde_json::from_str(&out).unwrap();
-    assert_eq!(doc["report_version"], 4);
+    assert_eq!(doc["report_version"], 5);
     assert_eq!(doc["verdict"], "Review");
     let gains: Vec<_> = doc["findings"]
         .as_array()

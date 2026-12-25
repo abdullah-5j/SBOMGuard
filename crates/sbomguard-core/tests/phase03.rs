@@ -181,7 +181,7 @@ fn provides_is_not_a_dependency() {
     let r = verify_documents(&parse(a), &parse(inventory(vec![other()])), &parse(m)).unwrap();
     assert_eq!(
         r.findings.iter().map(Finding::code).collect::<Vec<_>>(),
-        ["SG011", "SG006"]
+        ["SG013", "SG006"]
     );
 }
 #[test]
@@ -203,7 +203,7 @@ fn malformed_fields_have_paths() {
 }
 #[test]
 fn invalid_dependency_targets_are_located() {
-    for ids in [json!(["r", "r"]), json!(["r", ""]), json!(["r", false])] {
+    for ids in [json!(["r", ""]), json!(["r", false])] {
         let mut v = inventory(vec![lib("x", "r")]);
         v["dependencies"] = json!([{"ref":"r","dependsOn":ids}]);
         let e = Document::parse(&v.to_string()).unwrap_err();

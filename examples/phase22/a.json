@@ -1,0 +1,58 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "catalog",
+      "bom-ref": "root"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "format",
+      "version": "1",
+      "purl": "pkg:npm/format@1",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/format"
+        }
+      ],
+      "bom-ref": "dep"
+    },
+    {
+      "type": "library",
+      "name": "format",
+      "version": "1",
+      "purl": "pkg:npm/format@1",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "packages/tool/node_modules/@org/alias"
+        }
+      ],
+      "bom-ref": "nested"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "root",
+      "dependsOn": [
+        "dep"
+      ]
+    },
+    {
+      "ref": "dep",
+      "dependsOn": []
+    },
+    {
+      "ref": "nested",
+      "provides": [
+        "dep"
+      ]
+    }
+  ]
+}

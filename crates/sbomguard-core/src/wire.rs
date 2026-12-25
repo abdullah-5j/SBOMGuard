@@ -5,6 +5,18 @@ fn present<'de, D: Deserializer<'de>, T: Deserialize<'de>>(d: D) -> Result<Optio
     T::deserialize(d).map(Some)
 }
 
+// Properties are optional evidence. Ignore unrelated or unusable metadata
+// without turning a graph-policy restriction into a document parse error.
+fn npm_installation<'de, D: Deserializer<'de>>(d: D) -> Result<Option<String>, D::Error> {
+    let value = serde_json::Value::deserialize(d)?;
+    let Some(props) = value.as_array() else {
+        return Ok(None);
+    };
+    let mut paths = props.iter().filter(|p| p["name"] == "cdx:npm:package:path");
+    let path = paths.next().and_then(|p| p["value"].as_str());
+    Ok(path.filter(|_| paths.next().is_none()).map(str::to_owned))
+}
+
 #[derive(Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub(crate) struct Bom {
@@ -47,6 +59,8 @@ pub(crate) struct Component {
     pub cpe: Option<String>,
     #[serde(default)]
     pub hashes: Vec<Hash>,
+    #[serde(default, rename = "properties", deserialize_with = "npm_installation")]
+    pub npm_installation: Option<String>,
     #[serde(default)]
     pub components: Vec<Component>,
 }

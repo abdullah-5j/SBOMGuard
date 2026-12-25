@@ -1,0 +1,164 @@
+[
+  {
+    "case": "p022-00-clean.json",
+    "synthetic_digests": false,
+    "added_root_version": false,
+    "expected": 0,
+    "hits": 0,
+    "unexpected": 0,
+    "graph": 1
+  },
+  {
+    "case": "p022-00-clean.json",
+    "synthetic_digests": true,
+    "added_root_version": false,
+    "expected": 0,
+    "hits": 0,
+    "unexpected": 0,
+    "graph": 0
+  },
+  {
+    "case": "p022-11-gain.json",
+    "synthetic_digests": false,
+    "added_root_version": true,
+    "expected": 1,
+    "hits": 0,
+    "unexpected": 0,
+    "graph": 1
+  },
+  {
+    "case": "p022-11-gain.json",
+    "synthetic_digests": false,
+    "added_root_version": false,
+    "expected": 1,
+    "hits": 1,
+    "unexpected": 0,
+    "graph": 1
+  },
+  {
+    "case": "p022-11-gain.json",
+    "synthetic_digests": true,
+    "added_root_version": true,
+    "expected": 1,
+    "hits": 0,
+    "unexpected": 0,
+    "graph": 1
+  },
+  {
+    "case": "p022-11-gain.json",
+    "synthetic_digests": true,
+    "added_root_version": false,
+    "expected": 1,
+    "hits": 1,
+    "unexpected": 0,
+    "graph": 1
+  },
+  {
+    "case": "p068-00-clean.json",
+    "synthetic_digests": false,
+    "added_root_version": false,
+    "expected": 0,
+    "hits": 0,
+    "unexpected": 0,
+    "graph": 1
+  },
+  {
+    "case": "p068-00-clean.json",
+    "synthetic_digests": true,
+    "added_root_version": false,
+    "expected": 0,
+    "hits": 0,
+    "unexpected": 0,
+    "graph": 0
+  },
+  {
+    "case": "p068-11-gain.json",
+    "synthetic_digests": false,
+    "added_root_version": true,
+    "expected": 2,
+    "hits": 0,
+    "unexpected": 0,
+    "graph": 1
+  },
+  {
+    "case": "p068-11-gain.json",
+    "synthetic_digests": false,
+    "added_root_version": false,
+    "expected": 2,
+    "hits": 2,
+    "unexpected": 0,
+    "graph": 1
+  },
+  {
+    "case": "p068-11-gain.json",
+    "synthetic_digests": true,
+    "added_root_version": true,
+    "expected": 2,
+    "hits": 0,
+    "unexpected": 0,
+    "graph": 1
+  },
+  {
+    "case": "p068-11-gain.json",
+    "synthetic_digests": true,
+    "added_root_version": false,
+    "expected": 2,
+    "hits": 2,
+    "unexpected": 0,
+    "graph": 1
+  },
+  {
+    "case": "p110-00-clean.json",
+    "synthetic_digests": false,
+    "added_root_version": false,
+    "expected": 0,
+    "hits": 0,
+    "unexpected": 0,
+    "graph": 1
+  },
+  {
+    "case": "p110-00-clean.json",
+    "synthetic_digests": true,
+    "added_root_version": false,
+    "expected": 0,
+    "hits": 0,
+    "unexpected": 0,
+    "graph": 0
+  },
+  {
+    "case": "p110-11-gain.json",
+    "synthetic_digests": false,
+    "added_root_version": true,
+    "expected": 2,
+    "hits": 0,
+    "unexpected": 0,
+    "graph": 1
+  },
+  {
+    "case": "p110-11-gain.json",
+    "synthetic_digests": false,
+    "added_root_version": false,
+    "expected": 2,
+    "hits": 2,
+    "unexpected": 0,
+    "graph": 1
+  },
+  {
+    "case": "p110-11-gain.json",
+    "synthetic_digests": true,
+    "added_root_version": true,
+    "expected": 2,
+    "hits": 0,
+    "unexpected": 0,
+    "graph": 1
+  },
+  {
+    "case": "p110-11-gain.json",
+    "synthetic_digests": true,
+    "added_root_version": false,
+    "expected": 2,
+    "hits": 2,
+    "unexpected": 0,
+    "graph": 1
+  }
+]
