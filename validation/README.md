@@ -8,6 +8,7 @@ For the [RC7 paper](../paper/README.md), run `python -B validation/audit15.py` f
 
 | Study | Results | Reproduction |
 | --- | --- | --- |
+| 100 new projects, 1,200 mutations and 720 merger outputs | [1.0.0](../docs/phase-25.md) | [Recount](audit25.py) · [Methods](phase25-replay.md) |
 | 20,066 paired cases and npm qualifier investigation | [RC10](../docs/phase-24.md) | [Recount](audit24.py) · [Ledger](phase24-cases.csv) |
 | 250 new projects, 3,000 mutations and 1,800 merger outputs | [RC9](../docs/phase-23.md) | [Recount and methods](phase23-replay.md) |
 | Controlled mutations on 150 held-out projects | [RC7](../docs/phase-15.md) | [Audit and replay](phase15-replay.md) |

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="272" viewBox="0 0 1120 272" role="img" aria-labelledby="title desc">
+  <title id="title">SBOMGuard</title>
+  <desc id="desc">Two copies of transport. Checkout lost its path to receipt and catalog gained it after a merge.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".28">
+      <stop stop-color="#0b1323"/>
+      <stop offset=".58" stop-color="#101d31"/>
+      <stop offset="1" stop-color="#0a1422"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#1d526c" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#1d526c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="red" x2=".55" y2="1">
+      <stop stop-color="#ff8970"/>
+      <stop offset=".61" stop-color="#ff4b42"/>
+      <stop offset="1" stop-color="#f92f42"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#94b3dd" opacity=".23"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".53" stop-color="white"/>
+    </linearGradient>
+    <mask id="grid"><rect width="1120" height="272" rx="18" fill="url(#fade)"/></mask>
+    <clipPath id="panel"><rect width="1120" height="272" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="1120" height="272" fill="url(#bg)"/>
+    <ellipse cx="760" cy="166" rx="465" ry="255" fill="url(#halo)"/>
+    <rect width="1120" height="272" fill="url(#dots)" mask="url(#grid)"/>
+    <g stroke="#6080a2" fill="none" opacity=".22" stroke-width="1.5">
+      <path d="M352 -4h80l86 85h69M326 -4h74l84 85h34M382 280h56l90-89h56M396 280h90l68-68h54"/>
+      <path d="M645 -4v15l44 44h105l39 39h38M667 -4l42 42h93l38 38h94l82-82M873 280l40-40h54l62-62h90M913 280l22-22h57l62-62h67"/>
+      <circle cx="608" cy="212" r="4"/><circle cx="871" cy="94" r="4"/>
+    </g>
+    <g transform="translate(44 82)">
+      <path d="M5 42A47 47 0 0 1 84 19L93 10 97 41 66 38 75 29A34 34 0 0 0 19 42ZM5 61H19Q23 79 51 92Q79 79 83 61H97Q92 87 51 107Q10 87 5 61Z" fill="url(#red)"/>
+      <path d="M28 51H48L64 66H76M48 51L62 38" stroke="#f5f9ff" stroke-width="5" fill="none"/>
+      <g fill="#f5f9ff"><circle cx="27" cy="51" r="6.5"/><circle cx="48" cy="51" r="5.5"/><circle cx="62" cy="38" r="5.5"/><circle cx="76" cy="66" r="6"/></g>
+    </g>
+    <g font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
+      <text x="162" y="142" font-weight="750" font-size="56" letter-spacing="-2.6" fill="#f6faff">SBOMGuard</text>
+      <text x="165" y="174" font-size="21" font-weight="500" fill="#b3c7df" letter-spacing=".1">CycloneDX merge verification</text>
+    </g>
+    <g fill="#122337" stroke="#53708d" stroke-width="1.6">
+      <rect x="499" y="55" width="135" height="52" rx="12"/>
+      <rect x="499" y="165" width="135" height="52" rx="12"/>
+      <rect x="690" y="55" width="148" height="52" rx="12"/>
+      <rect x="690" y="165" width="148" height="52" rx="12"/>
+      <rect x="954" y="108" width="130" height="56" rx="12" fill="#1b334c" stroke="#88a9ca"/>
+    </g>
+    <g fill="none" stroke-width="3">
+      <path d="M634 81H681M634 191H681" stroke="#8ba6bf"/>
+      <path d="M838 81H893Q908 81 908 96V110Q908 126 924 126H946" stroke="#ff796c" stroke-dasharray="6 5"/>
+      <path d="M838 191H893Q908 191 908 176V162Q908 146 924 146H946" stroke="#4ce1bc"/>
+    </g>
+    <path d="M678 75l10 6-10 6ZM678 185l10 6-10 6Z" fill="#8ba6bf"/>
+    <path d="M942 120l10 6-10 6Z" fill="#ff796c"/>
+    <path d="M942 140l10 6-10 6Z" fill="#4ce1bc"/>
+    <circle cx="872" cy="81" r="14" fill="#ff796c"/>
+    <circle cx="872" cy="191" r="14" fill="#4ce1bc"/>
+    <path d="M865 81H879M865 191H879M872 184V198" stroke="#0a1625" stroke-width="3.5"/>
+    <g text-anchor="middle" fill="#f3f7ff" font-family="Consolas,Menlo,monospace" font-size="21">
+      <text x="566" y="88">checkout</text>
+      <text x="566" y="198">catalog</text>
+      <text x="764" y="88">transport</text>
+      <text x="764" y="198">transport</text>
+      <text x="1019" y="143">receipt</text>
+    </g>
+  </g>
+</svg>

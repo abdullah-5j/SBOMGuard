@@ -1,6 +1,6 @@
 # Reading an SBOMGuard report
 
-[Install the CLI](../README.md#check-your-own-merge) and run these commands from the repository root. The examples use synthetic inventories. The directory numbers match the studies that introduced them.
+[Install the CLI](../README.md#try-it) and run these commands from the repository root. The examples use synthetic inventories. The directory numbers match the studies that introduced them.
 
 ## Trace a dependency
 

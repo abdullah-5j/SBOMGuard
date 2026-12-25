@@ -10,7 +10,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ("Cargo.toml", "Cargo.lock", "LICENSE", "README.md", "CHANGELOG.md",
            "CONTRIBUTING.md", "SECURITY.md", ".gitignore", ".gitattributes",
-           ".github/sbomguard.png", ".github/workflows/*.yml", ".github/ISSUE_TEMPLATE/*.md", ".github/pull_request_template.md",
+           ".github/sbomguard.svg", ".github/sbomguard-mobile.svg", ".github/workflows/*.yml", ".github/ISSUE_TEMPLATE/*.md", ".github/pull_request_template.md",
            "CITATION.cff", "paper/*.md", "paper/*.pdf", "paper/*.py", "paper/requirements.txt", "crates/*/Cargo.toml", "crates/*/src/*.rs",
            "crates/*/src/*.html", "crates/*/tests/*.rs", "docs/*.md", "examples/README.md", "examples/*/*.json",
            "scripts/*.py", "scripts/*.ps1", "benchmarks/*.py", "benchmarks/*.md",
@@ -93,7 +93,7 @@ def main():
            for pattern in SOURCES for p in ROOT.glob(pattern) if p.is_file() and not p.is_symlink()}
     binary = {name: src["SBOMGuard/" + name] for name in
               ("LICENSE", "README.md", "CHANGELOG.md", "SECURITY.md", "examples/README.md", "docs/README.md", "docs/phase-04.md", "docs/phase-06.md", "docs/phase-07.md", "docs/phase-08.md", "docs/phase-09.md", "docs/phase-10.md", "docs/phase-11.md", "docs/phase-12.md", "docs/phase-13.md", "docs/phase-14.md", "docs/sbomasm-namespace.md", "docs/phase-15.md", "docs/phase-21.md", "docs/phase-22.md", "docs/phase-23.md", "docs/phase-24.md", "docs/phase-25.md",
-               ".github/sbomguard.png", "paper/SBOMGuard-1.0.0.pdf")}
+               ".github/sbomguard.svg", ".github/sbomguard-mobile.svg", "paper/SBOMGuard-1.0.0.pdf")}
     binary.update({name.removeprefix("SBOMGuard/"): data for name, data in src.items()
                    if name.startswith("SBOMGuard/examples/")})
     binary["sbomguard.exe"] = exe.read_bytes()

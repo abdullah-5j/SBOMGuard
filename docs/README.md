@@ -1,36 +1,31 @@
 # Research and implementation
 
-Start with the [final holdout](phase-25.md) and [paper](../paper/SBOMGuard-1.0.0.pdf). They explain the evidence behind 1.0.0 and how a correct path report can still leave a merge under review.
+[Paper (PDF)](../paper/SBOMGuard-1.0.0.pdf) · [CLI examples](../examples/README.md) · [Study archive](../validation/README.md) · [Cite SBOMGuard](../CITATION.cff)
 
-The [Phase 24 replay](phase-24.md) compares RC9 and RC10 on 20,066 cases. It explains the Python root and assembly checks and follows 12 lost package URL qualifiers through two sbomasm builds.
+## How reliable is version 1.0.0?
 
-The [Phase 23 holdout](phase-23.md) tests frozen RC9 on 250 new projects. It covers 3,000 controlled mutations, 900 controls and 1,800 real merger outputs. The report separates missed path changes, incorrect assignments and CI failures.
+The [final evaluation](phase-25.md) tested frozen RC10 on 100 previously unused projects. The v1.0.0 build produced the same reports and policy decisions across all 2,280 cases.
 
-The [Phase 22 replay](phase-22.md) checks which identity reviews can safely pass a graph-only CI gate. Try redirecting a dependency between two installed copies of a single npm version.
+SBOMGuard detected all 7,254 controlled path changes and all 26 losses in the merger outputs. It raised no extra path alerts in this sample. A correct report can still leave a merge under review. Graph mode blocked 698 of 700 merger outputs with unchanged reachability. Assembly mode blocked 302.
 
-The [Phase 21 replay](phase-21.md) compares RC7 and RC8 on repeated dependency rows and targets. It includes a small reproducible example and the JSON v5 migration notes.
+To recount the published results offline, run this from the repository root with Python 3.11 or newer.
 
-SBOMGuard asks whether the same applications still reach the same packages after two SBOMs are merged. A package can survive in the inventory while a dependency points to the wrong build or moves to another application.
+```sh
+python -B validation/audit25.py
+```
 
-[Read the four-page paper](../paper/SBOMGuard-RC7.pdf) · [Run the examples](../examples/README.md) · [Cite the software](../CITATION.cff)
+The audit checks the public case ledger and recorded hashes. The [replay guide](../validation/phase25-replay.md) explains which checks require the original inventories and reports.
 
 ## Evidence from real mergers
 
-Start with the [npm scope collision](sbomasm-namespace.md). The example uses two small files and explains why reversing the order of two libraries changes which package disappears.
+The [npm scope collision](sbomasm-namespace.md) uses two small files to show why reversing the order of two libraries changed which package disappeared. The [cross-ecosystem comparison](phase-09.md) and [multiple-generator study](phase-13.md) cover three mergers. Results apply to the versions tested.
 
-The [cross-ecosystem study](phase-09.md) compared outputs from three mergers. The [independent holdout](phase-11.md) tested a frozen verifier on new inputs. The [later comparison](phase-13.md) covered 100 more SBOMs from multiple generators. These studies record specific tool versions and policies.
+## How the verifier evolved
 
-## How reliable are the results?
-
-The [RC7 holdout](phase-15.md) used 150 previously unseen projects. We introduced known changes so we could count missed paths and false alarms. It also measured how often the verifier left a build unresolved and how many clean merges strict mode blocked.
-
-To check the published totals, run this from the repository root with Python 3.11 or newer. The script uses the standard library and the checked-in data.
-
-```sh
-python -B validation/audit15.py
-```
-
-The audit recounts the labels and results. Regenerating the inputs and checking the original path evidence are separate steps in the [replay guide](../validation/phase15-replay.md). See [all reproduction instructions](../validation/README.md) and [benchmark methodology](../benchmarks/README.md).
+- [RC10 replay](phase-24.md) recovered five path changes missed in the [RC9 holdout](phase-23.md) and investigated twelve lost package URL qualifiers.
+- [Graph policies](phase-22.md) distinguish changes to npm installation paths from uncertainty about build identity.
+- [Declaration checks](phase-21.md) explain repeated rows, conflicting target sets, duplicate targets and the SG011 migration in JSON v5.
+- [RC7 holdout](phase-15.md) measured path detection, false alerts and review volume on 150 new projects. The [original paper](../paper/SBOMGuard-RC7.pdf) describes that earlier version.
 
 ## How the verifier works
 

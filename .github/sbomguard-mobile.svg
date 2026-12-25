@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="508" height="164" viewBox="0 0 508 164" role="img" aria-labelledby="title">
+  <title id="title">SBOMGuard · CycloneDX merge verification</title>
+  <defs>
+    <linearGradient id="red" x2=".55" y2="1">
+      <stop stop-color="#ff8970"/>
+      <stop offset=".61" stop-color="#ff4b42"/>
+      <stop offset="1" stop-color="#f92f42"/>
+    </linearGradient>
+  </defs>
+  <rect width="508" height="164" rx="16" fill="#101d31"/>
+  <g transform="translate(0 -54)">
+    <g transform="translate(44 82)">
+      <path d="M5 42A47 47 0 0 1 84 19L93 10 97 41 66 38 75 29A34 34 0 0 0 19 42ZM5 61H19Q23 79 51 92Q79 79 83 61H97Q92 87 51 107Q10 87 5 61Z" fill="url(#red)"/>
+      <path d="M28 51H48L64 66H76M48 51L62 38" stroke="#f5f9ff" stroke-width="5" fill="none"/>
+      <g fill="#f5f9ff"><circle cx="27" cy="51" r="6.5"/><circle cx="48" cy="51" r="5.5"/><circle cx="62" cy="38" r="5.5"/><circle cx="76" cy="66" r="6"/></g>
+    </g>
+    <g font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
+      <text x="162" y="142" font-weight="750" font-size="56" letter-spacing="-2.6" fill="#f6faff">SBOMGuard</text>
+      <text x="165" y="174" font-size="21" font-weight="500" fill="#b3c7df" letter-spacing=".1">CycloneDX merge verification</text>
+    </g>
+  </g>
+</svg>

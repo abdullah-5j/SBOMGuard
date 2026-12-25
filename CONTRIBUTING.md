@@ -23,6 +23,6 @@ To build the unsigned Windows x64 archives, use the MSVC toolchain and Python 3.
 
 ## Research changes
 
-Run `python validation/audit15.py` to check the published holdout counts. Preserve the original release and locked study scripts when developing a new candidate.
+Run `python -B validation/audit25.py` with Python 3.11 or newer to check the v1.0.0 holdout counts. CI also checks the earlier ledgers with `audit15.py`, `audit23.py` and `audit24.py`. Preserve the original release and locked study scripts when developing a new candidate.
 
 Use [the replay instructions](validation/README.md) for changes to the external study. Keep the associated SHA-256 values and provenance for each input. Include performance measurements when changing graph traversal or matching. For sensitive issues see [SECURITY.md](SECURITY.md). Original code is licensed under [MIT](LICENSE).
