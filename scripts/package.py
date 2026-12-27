@@ -12,6 +12,7 @@ SOURCES = ("Cargo.toml", "Cargo.lock", "LICENSE", "README.md", "CHANGELOG.md",
            "CONTRIBUTING.md", "SECURITY.md", ".gitignore", ".gitattributes",
            ".github/sbomguard.svg", ".github/sbomguard-mobile.svg", ".github/workflows/*.yml", ".github/ISSUE_TEMPLATE/*.md", ".github/pull_request_template.md",
            "CITATION.cff", "paper/*.md", "paper/*.pdf", "paper/*.py", "paper/requirements.txt", "crates/*/Cargo.toml", "crates/*/src/*.rs",
+           "Dockerfile", "Dockerfile.dockerignore", "crates/*/fixtures/*.json", "crates/*/LICENSE", "crates/*/README.md",
            "crates/*/src/*.html", "crates/*/tests/*.rs", "docs/*.md", "examples/README.md", "examples/*/*.json",
            "scripts/*.py", "scripts/*.ps1", "benchmarks/*.py", "benchmarks/*.md",
            "benchmarks/*.json", "benchmarks/requirements.txt", "validation/*.py", "validation/phase21_batch.rs",
@@ -83,7 +84,7 @@ def main():
         raise SystemExit("This binary package currently targets native Windows x64 MSVC only.")
     cargo("build", "--locked", "--release", "--workspace")
     metadata = json.loads(cargo("metadata", "--locked", "--format-version", "1"))
-    version = next(p["version"] for p in metadata["packages"] if p["name"] == "sbomguard-cli")
+    version = next(p["version"] for p in metadata["packages"] if p["name"] in ("sbomguard", "sbomguard-cli"))
     exe = Path(metadata["target_directory"]) / "release/sbomguard.exe"
     if subprocess.check_output([exe, "--version"], text=True).strip() != "sbomguard " + version:
         raise RuntimeError("Executable version differs from the Cargo manifest")

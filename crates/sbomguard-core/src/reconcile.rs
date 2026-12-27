@@ -8,9 +8,9 @@ use std::collections::{BTreeMap, BTreeSet};
 ///
 /// ```
 /// use sbomguard_core::{reconcile, Verdict};
-/// # let a = include_str!("../../../examples/phase04/a.json");
-/// # let b = include_str!("../../../examples/phase04/b.json");
-/// # let merged = include_str!("../../../examples/phase04/merged.json");
+/// # let a = include_str!("../fixtures/a.json");
+/// # let b = include_str!("../fixtures/b.json");
+/// # let merged = include_str!("../fixtures/merged.json");
 /// let report = reconcile(a, b, merged)?;
 /// for finding in &report.findings {
 ///     println!("{} {}", finding.code, finding.reason);

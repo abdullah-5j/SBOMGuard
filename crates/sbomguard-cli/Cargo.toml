@@ -1,9 +1,14 @@
 [package]
-name = "sbomguard-cli"
+name = "sbomguard"
 version.workspace = true
 license.workspace = true
 edition.workspace = true
 publish.workspace = true
+repository.workspace = true
+readme = "README.md"
+keywords = ["sbom", "cyclonedx", "supply-chain", "dependencies"]
+categories = ["development-tools", "parsing"]
+include = ["src/**", "fixtures/**", "README.md", "LICENSE"]
 description = "Inspect and compare CycloneDX 1.6 inventories"
 
 [[bin]]

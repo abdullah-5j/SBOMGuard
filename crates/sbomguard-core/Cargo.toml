@@ -4,6 +4,11 @@ version.workspace = true
 license.workspace = true
 edition.workspace = true
 publish.workspace = true
+repository.workspace = true
+readme = "README.md"
+keywords = ["sbom", "cyclonedx", "supply-chain", "dependencies"]
+categories = ["development-tools", "parsing"]
+include = ["src/**", "fixtures/**", "README.md", "LICENSE"]
 description = "Parse CycloneDX 1.6 JSON and verify merge relationships"
 
 [dependencies]

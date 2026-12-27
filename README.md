@@ -57,6 +57,19 @@ SG009  checkout@1 no longer reaches receipt@1
 
 Expect the two findings above. **Review exits 0 by default.** Add `--strict` to block the same merge with exit code 1.
 
+**Docker (Linux x86_64 and ARM64)**
+
+```sh
+docker pull ghcr.io/abdullah-5j/sbomguard:1.0.0
+docker run --rm ghcr.io/abdullah-5j/sbomguard:1.0.0 --version
+```
+
+Open Bash or PowerShell in the directory containing your three JSON files. This mounts the directory read-only and disables networking during verification. The container runs as UID 65532 and needs read access to the files.
+
+```sh
+docker run --rm --network none --read-only --mount "type=bind,source=${PWD},target=/data,readonly" ghcr.io/abdullah-5j/sbomguard:1.0.0 verify a.json b.json merged.json
+```
+
 <details>
 <summary>Build from source with stable Rust and Git</summary>
 

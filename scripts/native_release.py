@@ -107,7 +107,7 @@ def package(folder, tag, target):
     rust = output("rustc", "-vV")
     require("host: " + target in rust.splitlines(), "Rust host mismatch")
     metadata = json.loads(output("cargo", "metadata", "--locked", "--format-version", "1"))
-    version = next(p["version"] for p in metadata["packages"] if p["name"] == "sbomguard-cli")
+    version = next(p["version"] for p in metadata["packages"] if p["name"] in ("sbomguard", "sbomguard-cli"))
     require(tag == "v" + version, "Cargo version does not match release tag")
     commit = output("git", "rev-parse", "HEAD")
     require(output("git", "rev-parse", f"refs/tags/{tag}^{{commit}}") == commit, "Wrong tag")

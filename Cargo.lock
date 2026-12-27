@@ -49,7 +49,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "sbomguard-cli"
+name = "sbomguard"
 version = "1.0.0"
 dependencies = [
  "sbomguard-core",

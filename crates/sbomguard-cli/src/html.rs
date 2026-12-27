@@ -296,11 +296,9 @@ mod tests {
     use super::*;
     #[test]
     fn report_escapes_inventory_text_and_file_names() {
-        let a = include_str!("../../../examples/phase04/a.json").replace("checkout", "<checkout&>");
-        let m = include_str!("../../../examples/phase04/merged.json")
-            .replace("checkout", "<checkout&>");
-        let r = sbomguard_core::reconcile(&a, include_str!("../../../examples/phase04/b.json"), &m)
-            .unwrap();
+        let a = include_str!("../fixtures/a.json").replace("checkout", "<checkout&>");
+        let m = include_str!("../fixtures/merged.json").replace("checkout", "<checkout&>");
+        let r = sbomguard_core::reconcile(&a, include_str!("../fixtures/b.json"), &m).unwrap();
         let page = render(
             &r,
             ["<file>", "B", "merged"],
