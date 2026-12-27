@@ -1,0 +1,40 @@
+name: Publish SBOMGuard container
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    if: github.repository == 'abdullah-5j/SBOMGuard' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      packages: write
+    env:
+      IMAGE: ghcr.io/abdullah-5j/sbomguard
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Download the tagged Linux archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download v1.0.0 --pattern 'sbomguard-1.0.0-*-unknown-linux-gnu.tar.gz' --dir dist
+      - name: Build and test before publishing
+        run: |
+          docker buildx create --use
+          docker buildx build --platform linux/amd64 --load -t sbomguard:test .
+          python3 scripts/container_test.py sbomguard:test
+      - name: Publish amd64 and arm64
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker buildx build --platform linux/amd64,linux/arm64 --push \
+            -t "$IMAGE:1.0.0" -t "$IMAGE:latest" .
+          docker buildx imagetools inspect "$IMAGE:1.0.0"
+          docker pull "$IMAGE:1.0.0"
+          python3 scripts/container_test.py "$IMAGE:1.0.0"
